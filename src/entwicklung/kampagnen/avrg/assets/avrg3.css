@@ -244,3 +244,7 @@
 @media (prefers-reduced-motion: reduce) {
   .n3-schritte .n3-note { transform: none !important; }
 }
+
+/* Nach der Black Week (Daniel, 06.12.2026): Preiskarte im Kopf ohne Uhr – keine Trennlinie, gleichmäßiger Rand */
+.n3 .av9n-angebot__karte { padding: 1rem 1.6rem; }
+.n3 .av9n-angebot__preis:only-child { padding: 0; border: 0; }

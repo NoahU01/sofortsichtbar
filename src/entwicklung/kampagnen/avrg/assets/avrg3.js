@@ -113,25 +113,3 @@
   k.querySelectorAll('[data-b2-stil]').forEach(function (b) { b.addEventListener('click', function () { stil = b.getAttribute('data-b2-stil'); laden(); zeige(); }); });
   laden(); zeige();
 })();
-
-/* Black-Week-Countdown bis 04.12.2026, 23:59:59 (deutsche Zeit); danach Normalpreis 89 € ohne Aktion */
-(function () {
-  var ende = new Date('2026-12-04T23:59:59+01:00').getTime();
-  function zwei(n) { return (n < 10 ? '0' : '') + n; }
-  function tick() {
-    var rest = ende - Date.now();
-    if (rest <= 0) {
-      document.querySelectorAll('#n3 [data-av9-uhr], #n3 [data-n3-aktion]').forEach(function (u) { u.hidden = true; });
-      document.querySelectorAll('#n3 [data-av9-preis2]').forEach(function (p) { p.innerHTML = '<small>AVRG-Vertriebsstrecke</small><b>89 €</b><span>im Monat</span>'; });
-      document.querySelectorAll('#n3 [data-n3-betrag]').forEach(function (p) { p.innerHTML = '<b>89 €</b><span>pro Monat</span>'; });
-      document.querySelectorAll('#n3 .n3-preis__marke').forEach(function (m) { m.textContent = 'AVRG-Vertriebsstrecke'; });
-      return;
-    }
-    var t = Math.floor(rest / 864e5), s = Math.floor(rest % 864e5 / 36e5), mi = Math.floor(rest % 36e5 / 6e4), se = Math.floor(rest % 6e4 / 1e3);
-    document.querySelectorAll('#n3 [data-av9-uhr]').forEach(function (u) {
-      u.querySelector('[data-t]').textContent = t; u.querySelector('[data-s]').textContent = zwei(s); u.querySelector('[data-m]').textContent = zwei(mi); u.querySelector('[data-sek]').textContent = zwei(se);
-    });
-    setTimeout(tick, 1000 - Date.now() % 1000);
-  }
-  tick();
-})();

@@ -16,10 +16,7 @@
   marke: '<path d="M12 3.2 19.6 7.6v8.8L12 20.8l-7.6-4.4V7.6Z"/><path d="M12 12v8.6M12 12l7.4-4.3M12 12 4.6 7.7"/>'
 } %}
 {%- macro icon(n) %}<svg class="n3-icon" viewBox="0 0 24 24" aria-hidden="true">{{ ic[n] | safe }}</svg>{% endmacro %}
-{%- macro uhr(klein=false) -%}
-<div class="av9n-angebot__uhr{% if klein %} n3-uhr--klein{% endif %}" data-av9-uhr aria-label="Das Angebot endet am 04.12.2026"><span class="av9n-uhr__l">Angebot endet in</span><div class="av9n-angebot__felder"><span class="av9n-uhr__f"><b data-t>–</b><small>Tage</small></span><span class="av9n-uhr__f"><b data-s>–</b><small>Std</small></span><span class="av9n-uhr__f"><b data-m>–</b><small>Min</small></span><span class="av9n-uhr__f"><b data-sek>–</b><small>Sek</small></span></div></div>
-{%- endmacro %}
-<link rel="stylesheet" href="{{ AV }}/avrg3.css?v=1">
+<link rel="stylesheet" href="{{ AV }}/avrg3.css?v=3">
 <main class="s9 av9 n3" id="n3">
 
   {#- ============ Kopf (Variante 1 aus Daniels Entwurf, Text in Richtung „Das Depot kommt“) ============ -#}
@@ -29,7 +26,7 @@
       <h1 class="s9-h1 n3-h1">Das Altersvorsorgedepot startet.<br><span class="s7-wort">Deine Beratungstermine auch.</span></h1>
       <p class="s9-lead av9-einleitung">Deine Kunden brauchen jemanden, der Klarheit in die neue Altersvorsorge bringt. Mit der digitalen AVRG-Vertriebsstrecke bist du das: Landingpage, Postings und Mailings an deine Bestandskunden, sofort einsetzbar.</p>
       <div class="s9-knoepfe"><a class="s7-knopf" href="{{ H7 }}/kontakt/">Termin auswählen {{ pfeil | safe }}</a><a class="s9-link" href="#paket">Was du bekommst ›</a></div>
-      <div class="av9n-angebot" data-av9-angebot><i class="av9n-angebot__glow" aria-hidden="true"></i><div class="av9n-angebot__karte"><div class="av9n-angebot__preis" data-av9-preis2><small>Black Week</small><b>39 €</b><span>statt <s>89 €</s> im Monat</span></div>{{ uhr() }}</div></div>
+      <div class="av9n-angebot" data-av9-angebot><i class="av9n-angebot__glow" aria-hidden="true"></i><div class="av9n-angebot__karte"><div class="av9n-angebot__preis"><small>AVRG-Vertriebsstrecke</small><b>89 €</b><span>im Monat</span></div></div></div>
     </div>
   </section>
 
@@ -52,7 +49,6 @@
             </ul></div></div>
           <figcaption><span class="n3-teil__marke">{{ icon("mail") }}3 Mailings</span><b>Bestandskunden aktivieren.</b>Du meldest dich, bevor es Bank oder Portal tun. Mit einer Mail an alle, einer an deine Riester-Kunden und einem Follow-up bist du der, der sich kümmert, und holst sie zum Termin.</figcaption></figure>
       </div>
-      <div class="n3-bw"><a class="s7-knopf n3-bw-knopf" href="{{ H7 }}/kontakt/" data-n3-aktion aria-label="Black Week: 39 € statt 89 € im Monat, Angebot endet am 04.12.2026. Termin auswählen"><span class="n3-bw-knopf__marke">Black Week</span><span class="n3-bw-knopf__uhr" data-av9-uhr aria-hidden="true"><b data-t>–</b><small>T</small><b data-s>–</b><small>Std</small><b data-m>–</b><small>Min</small><b data-sek>–</b><small>Sek</small></span>{{ pfeil | safe }}</a></div>
     </div>
   </section>
 
@@ -140,7 +136,7 @@
     <div class="s7-wrap">
       <div class="av9-kopf">
         <h2 class="s9-h2">Deine AVRG-Vertriebsstrecke.</h2>
-        <p class="s9-lead n3-lead">Landingpage, 40 Postings und 3 Mailings, fertig eingerichtet für deinen Auftritt. Buche bis zum 04.12.2026 und zahle 39 € statt 89 € im Monat.</p>
+        <p class="s9-lead n3-lead">Landingpage, 40 Postings und 3 Mailings, fertig eingerichtet für deinen Auftritt. Für 89&nbsp;€ im Monat.</p>
       </div>
       <div class="b2-preis n3-preis">
         <i class="av9n-angebot__glow" aria-hidden="true"></i>
@@ -155,11 +151,10 @@
             </ul>
           </div>
           <div class="n3-preis__angebot">
-            <div class="n3-preis__kopf"><span class="n3-preis__marke">Black Week</span></div>
-            <div class="n3-preis__betrag" data-n3-betrag><b>39 €</b><span><s>89 €</s>pro Monat</span></div>
-            {{ uhr(true) }}
+            <div class="n3-preis__kopf"><span class="n3-preis__marke">AVRG-Vertriebsstrecke</span></div>
+            <div class="n3-preis__betrag"><b>89 €</b><span>pro Monat</span></div>
             <a class="s7-knopf n3-knopf" href="{{ H7 }}/kontakt/">Termin auswählen {{ pfeil | safe }}</a>
-            <p class="n3-preis__fein">Inklusive Mehrwertsteuer. Mindestlaufzeit drei Monate, danach monatlich zum Monatsende kündbar. Der Aktionspreis gilt bei Buchung bis einschließlich 04.12.2026.</p>
+            <p class="n3-preis__fein">Inklusive Mehrwertsteuer. Mindestlaufzeit drei Monate, danach monatlich zum Monatsende kündbar.</p>
           </div>
         </div>
       </div>
@@ -171,7 +166,7 @@
     <div class="s7-wrap s7-kontakt">
       <div>
         <h2 class="s7-h2">Sprechen wir über die neue <span class="s7-wort s7-nowrap">Altersvorsorge.</span></h2>
-        <p class="s7-lead">Buche dir deinen Beratungstermin. Wir zeigen dir ganz unverbindlich, was in unserem Angebot für dich steckt und wie alles funktioniert. Danach steht dir völlig frei, ob du mit uns arbeiten willst oder nicht. Bis zum 04.12. zahlst du 39 € statt 89 € im Monat.</p>
+        <p class="s7-lead">Buche dir deinen Beratungstermin. Wir zeigen dir ganz unverbindlich, was in unserem Angebot für dich steckt und wie alles funktioniert. Danach steht dir völlig frei, ob du mit uns arbeiten willst oder nicht.</p>
       </div>
       <div class="s7-kontakt__wege n3-kontakt__wege">
         <p class="s7-kontakt__team"><span aria-hidden="true">{% for n in ["kerstin", "daniel", "noah"] %}<img src="{{ B6 }}/assets/img/ansprechpartner-{{ n }}.webp" alt="" width="480" height="480" loading="lazy">{% endfor %}</span>{{ S.kontakt.team_satz }}</p>
@@ -183,4 +178,4 @@
   </section>
 
 </main>
-<script src="{{ AV }}/avrg3.js?v=1" defer></script>
+<script src="{{ AV }}/avrg3.js?v=3" defer></script>
