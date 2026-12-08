@@ -248,3 +248,14 @@
 /* Nach der Black Week (Daniel, 06.12.2026): Preiskarte im Kopf ohne Uhr – keine Trennlinie, gleichmäßiger Rand */
 .n3 .av9n-angebot__karte { padding: 1rem 1.6rem; }
 .n3 .av9n-angebot__preis:only-child { padding: 0; border: 0; }
+
+/* Konfigurator (Daniel, 09.12.2026): ganze Landingpage läuft im MacBook und im iPhone durch, Bühne auf Farbverlauf statt Weiß.
+   Drei Vorschau-Iframes je Gerät übereinander, nur das gewählte ist sichtbar (sofortiger Wechsel). */
+#n3 .b2-live iframe{opacity:0;visibility:hidden;transition:none}
+#n3 .b2-live iframe.ist-an{opacity:1;visibility:visible}
+.n3 .n3-konfig .b2-konfig__buehne{padding:clamp(1.6rem,3.5vw,2.8rem) 16% clamp(2.4rem,5vw,3.6rem) clamp(1.2rem,3vw,2.2rem);border-radius:28px;background:radial-gradient(60% 80% at 75% 25%,rgba(255,255,255,.2),transparent 60%),linear-gradient(120deg,#0b9fbd,#8613a1);box-shadow:0 40px 80px -40px rgba(134,19,161,.55)}
+.n3 .n3-konfig .b2-konfig__buehne::before{display:none}
+.n3-phone{position:absolute;z-index:2;right:3.5%;bottom:clamp(1rem,4%,1.8rem);width:21%;padding:2.2%;border-radius:15%/7%;background:#0e0e10;box-shadow:0 0 0 2px #2a2a2e inset,0 30px 60px -20px rgba(0,0,0,.55)}
+.n3-phone__schirm{position:relative;overflow:hidden;aspect-ratio:390/844;border-radius:12%/5.6%;background:#fff}
+.n3-phone__schirm img{display:block;width:100%;height:100%;object-fit:cover;object-position:top}
+#n3 .n3-phone__schirm iframe{width:390px;height:844px}

@@ -8,7 +8,8 @@
   ziele.forEach(function (z) { io.observe(z); });
 })();
 
-/* Konfigurator: echte Landingpage live im MacBook. Farbe per Hex-Code oder Farbfeld. */
+/* Konfigurator: echte Landingpage live im MacBook und im iPhone, sie läuft langsam von oben nach unten durch (Daniel, 09.12.2026).
+   Farbe per Hex-Code oder Farbfeld. */
 (function () {
   var k = document.querySelector('[data-n3-konfig]'); if (!k) return;
   var feld = k.querySelector('[data-n3-feld]'), punkt = k.querySelector('[data-n3-punkt]'), hexFeld = k.querySelector('[data-n3-hex]');
@@ -48,25 +49,69 @@
       d.querySelectorAll('img[src*="logo-platzhalter"]').forEach(function (i) { i.src = '/entwicklung/kampagnen/avrg/assets/black-week/dein-logo.svg'; });
       var w = d.createTreeWalker(d.body, NodeFilter.SHOW_TEXT), n; while ((n = w.nextNode())) n.nodeValue = n.nodeValue.replace(/15(\s| )Minuten/g, '30$1Minuten');
       var st = d.createElement('style'); st.textContent = 'html,body{overflow:hidden!important}*{scroll-behavior:auto!important}'; d.head.appendChild(st);
-      var kappen = function () {
-        var nr = (fr.getAttribute('src').match(/landingpage-(\d)/) || [])[1];
-        if (nr !== '1') d.querySelectorAll('section').forEach(function (sec) { var t = sec.getBoundingClientRect().top; if (t > 120 && t < 900) sec.style.visibility = 'hidden'; });
-        d.querySelectorAll('body *').forEach(function (el) { var r = el.getBoundingClientRect(); if (r.top > 830 && r.top < 900 && r.height > 40) el.style.visibility = 'hidden'; });
-      };
-      kappen(); setTimeout(kappen, 800);
     } catch (e) {}
-    faerben(fr); fr.parentNode.classList.add('ist-bereit');
+    faerben(fr); fr.classList.add('ist-geladen'); sichtbar();
   }
-  var rahmen = [];
+  /* Alle drei Designs werden je Gerät einmal geladen und liegen übereinander. Ein Klick schaltet nur um – ohne Nachladen.
+     Bis eine Seite geladen ist, steht das Standbild im Bildschirm. Geladen wird erst, wenn der Abschnitt in die Nähe kommt. */
+  var rahmen = [], boxen = [], NR = ['1', '2', '3'];
   document.querySelectorAll('#n3 [data-b2-live]').forEach(function (box) {
-    var fr = document.createElement('iframe');
-    fr.setAttribute('title', 'Vorschau der Landingpage'); fr.setAttribute('aria-hidden', 'true'); fr.setAttribute('tabindex', '-1');
-    fr.addEventListener('load', function () { vorbereiten(fr); });
-    box.appendChild(fr); rahmen.push(fr);
-    var passen = function () { fr.style.transform = 'scale(' + (box.clientWidth / 1440) + ')'; };
+    var breite = +(box.getAttribute('data-b2-breite') || 1440);
+    var b = { box: box, breite: breite, img: box.querySelector('img'), frames: {}, dauer: breite < 800 ? 38000 : 46000, versatz: breite < 800 ? 6000 : 0 };
+    NR.forEach(function (nr) {
+      var fr = document.createElement('iframe');
+      fr.setAttribute('title', 'Vorschau der Landingpage'); fr.setAttribute('aria-hidden', 'true'); fr.setAttribute('tabindex', '-1');
+      fr.style.width = breite + 'px'; fr.style.height = (breite < 800 ? 844 : 900) + 'px';
+      fr.addEventListener('load', function () { if (fr.getAttribute('src')) vorbereiten(fr); });
+      box.appendChild(fr); rahmen.push(fr); b.frames[nr] = fr;
+    });
+    var passen = function () { var sk = 'scale(' + (box.clientWidth / breite) + ')'; NR.forEach(function (nr) { b.frames[nr].style.transform = sk; }); };
     if (window.ResizeObserver) new ResizeObserver(passen).observe(box); passen();
+    boxen.push(b);
   });
-  function laden() { rahmen.forEach(function (fr) { fr.parentNode.classList.remove('ist-bereit'); fr.src = LP + stil + '/?farbe=sofort&vorschau'; }); }
+  function sichtbar() {
+    boxen.forEach(function (b) {
+      if (b.img) { var bild = b.img.getAttribute('src').replace(/lp\d-sofort/, 'lp' + stil + '-sofort'); if (b.img.getAttribute('src') !== bild) b.img.setAttribute('src', bild); }
+      NR.forEach(function (nr) { var fr = b.frames[nr]; fr.classList.toggle('ist-an', nr === stil && fr.classList.contains('ist-geladen')); });
+    });
+  }
+  /* Gewähltes Design zuerst (MacBook und iPhone), die anderen beiden direkt danach */
+  var geladen = false;
+  function laden() {
+    if (geladen) return; geladen = true;
+    var reihe = [stil].concat(NR.filter(function (nr) { return nr !== stil; }));
+    boxen.forEach(function (b) { reihe.forEach(function (nr, i) {
+      var fr = b.frames[nr];
+      var los = function () { fr.src = LP + nr + '/?farbe=sofort&vorschau'; };
+      if (i === 0) los(); else b.frames[reihe[0]].addEventListener('load', los, { once: true });
+    }); });
+    sichtbar();
+  }
+  /* Durchlauf: die sichtbare Seite rollt langsam nach unten und wieder hoch, oben und unten kurz Pause */
+  var laeuft = false, start = 0;
+  function lage(t, dauer) {
+    var p = (t % (2 * dauer)) / dauer, halt = .08;              /* 0–1 runter, 1–2 hoch */
+    var x = p <= 1 ? p : 2 - p;
+    x = Math.max(0, Math.min(1, (x - halt) / (1 - 2 * halt)));
+    return x < .5 ? 2 * x * x : 1 - Math.pow(-2 * x + 2, 2) / 2;
+  }
+  function schritt(jetzt) {
+    if (!laeuft) return;
+    boxen.forEach(function (b) {
+      var fr = b.frames[stil];
+      try { var d = fr.contentDocument, w = fr.contentWindow; if (!d || !fr.classList.contains('ist-geladen')) return;
+        var max = d.documentElement.scrollHeight - w.innerHeight; if (max > 0) w.scrollTo(0, Math.round(max * lage(jetzt - start + b.versatz, b.dauer))); } catch (e) {}
+    });
+    requestAnimationFrame(schritt);
+  }
+  var reduziert = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if ('IntersectionObserver' in window) {
+    new IntersectionObserver(function (e) { e.forEach(function (x) { if (x.isIntersecting) laden(); }); }, { rootMargin: '900px 0px' }).observe(k);
+    new IntersectionObserver(function (e) { e.forEach(function (x) {
+      if (x.isIntersecting && !laeuft && !reduziert) { laeuft = true; if (!start) start = performance.now(); requestAnimationFrame(schritt); }
+      else if (!x.isIntersecting) laeuft = false;
+    }); }).observe(k);
+  } else { laden(); }
 
   function zeige(quelle) {
     var v = vars();
@@ -110,6 +155,6 @@
   });
   hexFeld.addEventListener('blur', function () { hexFeld.value = vars().hex; hexFeld.classList.remove('ist-falsch'); });
 
-  k.querySelectorAll('[data-b2-stil]').forEach(function (b) { b.addEventListener('click', function () { stil = b.getAttribute('data-b2-stil'); laden(); zeige(); }); });
-  laden(); zeige();
+  k.querySelectorAll('[data-b2-stil]').forEach(function (b) { b.addEventListener('click', function () { stil = b.getAttribute('data-b2-stil'); sichtbar(); zeige(); }); });
+  zeige();
 })();
