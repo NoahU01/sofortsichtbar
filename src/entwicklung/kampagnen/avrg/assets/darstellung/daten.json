@@ -1,0 +1,193 @@
+{
+ "1": {
+  "hoehe_lang": 3681,
+  "teile": [
+   {
+    "rolle": "Einstieg",
+    "satz": "Mitnehmen oder abhaken",
+    "oben": 0.0,
+    "unten": 9.16,
+    "b": 640,
+    "h": 337
+   },
+   {
+    "rolle": "Problem",
+    "satz": "Viel Gerede, wenig Klarheit",
+    "oben": 9.16,
+    "unten": 20.71,
+    "b": 640,
+    "h": 426
+   },
+   {
+    "rolle": "Lösung",
+    "satz": "Drei Fragen, mehr nicht",
+    "oben": 20.71,
+    "unten": 29.86,
+    "b": 640,
+    "h": 336
+   },
+   {
+    "rolle": "Ergebnis",
+    "satz": "Zwei Ausgänge, beide gut",
+    "oben": 29.86,
+    "unten": 40.02,
+    "b": 640,
+    "h": 374
+   },
+   {
+    "rolle": "Rechner",
+    "satz": "Was der Staat dazulegt",
+    "oben": 40.02,
+    "unten": 56.98,
+    "b": 640,
+    "h": 550
+   },
+   {
+    "rolle": "Ablauf",
+    "satz": "So kommst du zu Klarheit",
+    "oben": 56.98,
+    "unten": 65.29,
+    "b": 640,
+    "h": 306
+   },
+   {
+    "rolle": "Termin",
+    "satz": "Direkt auf der Seite buchen",
+    "oben": 65.29,
+    "unten": 77.75,
+    "b": 640,
+    "h": 458
+   },
+   {
+    "rolle": "Fragen",
+    "satz": "Häufige Fragen",
+    "oben": 77.75,
+    "unten": 100.0,
+    "b": 640,
+    "h": 550
+   }
+  ]
+ },
+ "2": {
+  "hoehe_lang": 2624,
+  "teile": [
+   {
+    "rolle": "Einstieg",
+    "satz": "Betrifft mich das?",
+    "oben": 0.0,
+    "unten": 18.2,
+    "b": 640,
+    "h": 478
+   },
+   {
+    "rolle": "Gespräch",
+    "satz": "30 Minuten, dann weißt du es",
+    "oben": 18.2,
+    "unten": 31.1,
+    "b": 640,
+    "h": 338
+   },
+   {
+    "rolle": "Versprechen",
+    "satz": "Was du bekommst und was nicht",
+    "oben": 31.1,
+    "unten": 45.8,
+    "b": 640,
+    "h": 386
+   },
+   {
+    "rolle": "Rechner",
+    "satz": "Spiele es kurz durch",
+    "oben": 45.8,
+    "unten": 64.34,
+    "b": 640,
+    "h": 486
+   },
+   {
+    "rolle": "Termin",
+    "satz": "Direkt auf der Seite buchen",
+    "oben": 64.34,
+    "unten": 81.82,
+    "b": 640,
+    "h": 458
+   },
+   {
+    "rolle": "Fragen",
+    "satz": "Häufige Fragen",
+    "oben": 81.82,
+    "unten": 100.0,
+    "b": 640,
+    "h": 477
+   }
+  ]
+ },
+ "3": {
+  "hoehe_lang": 3986,
+  "teile": [
+   {
+    "rolle": "Einstieg",
+    "satz": "Das Klarheits-Ticket",
+    "oben": 0.0,
+    "unten": 10.81,
+    "b": 640,
+    "h": 431
+   },
+   {
+    "rolle": "Gespräch",
+    "satz": "Hier wird dir nichts verkauft",
+    "oben": 10.81,
+    "unten": 20.48,
+    "b": 640,
+    "h": 386
+   },
+   {
+    "rolle": "Rechner",
+    "satz": "Spiele es kurz durch",
+    "oben": 20.48,
+    "unten": 33.39,
+    "b": 640,
+    "h": 514
+   },
+   {
+    "rolle": "Zielgruppen",
+    "satz": "Fünf Leben, eine Frage",
+    "oben": 33.39,
+    "unten": 45.8,
+    "b": 640,
+    "h": 494
+   },
+   {
+    "rolle": "Ablauf",
+    "satz": "In drei Schritten zur Klarheit",
+    "oben": 45.8,
+    "unten": 54.54,
+    "b": 640,
+    "h": 348
+   },
+   {
+    "rolle": "Ergebnis",
+    "satz": "Zwei Ausgänge, beide gut",
+    "oben": 54.54,
+    "unten": 67.29,
+    "b": 640,
+    "h": 508
+   },
+   {
+    "rolle": "Termin",
+    "satz": "Löse dein Ticket ein",
+    "oben": 67.29,
+    "unten": 81.28,
+    "b": 640,
+    "h": 550
+   },
+   {
+    "rolle": "Fragen",
+    "satz": "Kurz beantwortet",
+    "oben": 81.28,
+    "unten": 100.0,
+    "b": 640,
+    "h": 550
+   }
+  ]
+ }
+}
