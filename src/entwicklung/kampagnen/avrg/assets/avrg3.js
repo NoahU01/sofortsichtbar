@@ -50,22 +50,25 @@
       var w = d.createTreeWalker(d.body, NodeFilter.SHOW_TEXT), n; while ((n = w.nextNode())) n.nodeValue = n.nodeValue.replace(/15(\s| )Minuten/g, '30$1Minuten');
       var st = d.createElement('style'); st.textContent = 'html,body{overflow:hidden!important}*{scroll-behavior:auto!important}'; d.head.appendChild(st);
     } catch (e) {}
-    faerben(fr); fr.classList.add('ist-geladen'); sichtbar();
+    faerben(fr); hoehe(fr); setTimeout(function () { hoehe(fr); }, 1500); fr.classList.add('ist-geladen'); sichtbar();
   }
   /* Alle drei Designs werden je Gerät einmal geladen und liegen übereinander. Ein Klick schaltet nur um – ohne Nachladen.
      Bis eine Seite geladen ist, steht das Standbild im Bildschirm. Geladen wird erst, wenn der Abschnitt in die Nähe kommt. */
   var rahmen = [], boxen = [], NR = ['1', '2', '3'];
+  /* Jede Vorschau bekommt ihre volle Inhaltshöhe und wird im Gerät nach oben geschoben (statt in ihr zu scrollen).
+     So zeigen Safari auf dem iPhone, Chrome und Firefox dasselbe – Safari zieht eingebettete Seiten sonst selbst auf volle Höhe. */
+  function hoehe(fr) { try { var h = fr.contentDocument.documentElement.scrollHeight; if (h > 0) fr.style.height = h + 'px'; } catch (e) {} }
   document.querySelectorAll('#n3 [data-b2-live]').forEach(function (box) {
     var breite = +(box.getAttribute('data-b2-breite') || 1440);
-    var b = { box: box, breite: breite, img: box.querySelector('img'), frames: {}, dauer: breite < 800 ? 38000 : 46000, versatz: breite < 800 ? 6000 : 0 };
+    var b = { box: box, breite: breite, sicht: breite < 800 ? 844 : 900, sk: 1, img: box.querySelector('img'), frames: {}, dauer: breite < 800 ? 22000 : 24000, versatz: breite < 800 ? 4000 : 0 };
     NR.forEach(function (nr) {
       var fr = document.createElement('iframe');
-      fr.setAttribute('title', 'Vorschau der Landingpage'); fr.setAttribute('aria-hidden', 'true'); fr.setAttribute('tabindex', '-1');
+      fr.setAttribute('title', 'Vorschau der Landingpage'); fr.setAttribute('aria-hidden', 'true'); fr.setAttribute('tabindex', '-1'); fr.setAttribute('scrolling', 'no');
       fr.style.width = breite + 'px'; fr.style.height = (breite < 800 ? 844 : 900) + 'px';
       fr.addEventListener('load', function () { if (fr.getAttribute('src')) vorbereiten(fr); });
       box.appendChild(fr); rahmen.push(fr); b.frames[nr] = fr;
     });
-    var passen = function () { var sk = 'scale(' + (box.clientWidth / breite) + ')'; NR.forEach(function (nr) { b.frames[nr].style.transform = sk; }); };
+    var passen = function () { b.sk = box.clientWidth / breite; NR.forEach(function (nr) { b.frames[nr].style.transform = 'scale(' + b.sk + ') translateY(' + (-(b.frames[nr].y || 0)) + 'px)'; }); };
     if (window.ResizeObserver) new ResizeObserver(passen).observe(box); passen();
     boxen.push(b);
   });
@@ -99,8 +102,10 @@
     if (!laeuft) return;
     boxen.forEach(function (b) {
       var fr = b.frames[stil];
-      try { var d = fr.contentDocument, w = fr.contentWindow; if (!d || !fr.classList.contains('ist-geladen')) return;
-        var max = d.documentElement.scrollHeight - w.innerHeight; if (max > 0) w.scrollTo(0, Math.round(max * lage(jetzt - start + b.versatz, b.dauer))); } catch (e) {}
+      if (!fr.classList.contains('ist-geladen')) return;
+      var max = fr.offsetHeight - b.sicht; if (max <= 0) return;
+      fr.y = Math.round(max * lage(jetzt - start + b.versatz, b.dauer));
+      fr.style.transform = 'scale(' + b.sk + ') translateY(' + (-fr.y) + 'px)';
     });
     requestAnimationFrame(schritt);
   }

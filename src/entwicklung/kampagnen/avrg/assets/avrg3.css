@@ -249,13 +249,13 @@
 .n3 .av9n-angebot__karte { padding: 1rem 1.6rem; }
 .n3 .av9n-angebot__preis:only-child { padding: 0; border: 0; }
 
-/* Konfigurator (Daniel, 09.12.2026): ganze Landingpage läuft im MacBook und im iPhone durch, Bühne auf Farbverlauf statt Weiß.
+/* Konfigurator (Daniel, 09.12.2026): ganze Landingpage läuft im MacBook und im iPhone durch, Bühne ohne Farbfläche (Daniel, 09.12.2026: bunter Hintergrund muss weg).
    Drei Vorschau-Iframes je Gerät übereinander, nur das gewählte ist sichtbar (sofortiger Wechsel). */
 #n3 .b2-live iframe{opacity:0;visibility:hidden;transition:none}
 #n3 .b2-live iframe.ist-an{opacity:1;visibility:visible}
-.n3 .n3-konfig .b2-konfig__buehne{padding:clamp(1.6rem,3.5vw,2.8rem) 16% clamp(2.4rem,5vw,3.6rem) clamp(1.2rem,3vw,2.2rem);border-radius:28px;background:radial-gradient(60% 80% at 75% 25%,rgba(255,255,255,.2),transparent 60%),linear-gradient(120deg,#0b9fbd,#8613a1);box-shadow:0 40px 80px -40px rgba(134,19,161,.55)}
+.n3 .n3-konfig .b2-konfig__buehne{padding:1rem 13% 1.6rem 0}
 .n3 .n3-konfig .b2-konfig__buehne::before{display:none}
-.n3-phone{position:absolute;z-index:2;right:3.5%;bottom:clamp(1rem,4%,1.8rem);width:21%;padding:clamp(3px,.42vw,6px);border-radius:17%/8%;background:#1d1d1f;box-shadow:inset 0 0 0 1px #4a4a4e,0 30px 60px -20px rgba(0,0,0,.55)}
+.n3-phone{position:absolute;z-index:2;right:0;bottom:.6rem;width:21%;padding:clamp(3px,.42vw,6px);border-radius:17%/8%;background:#1d1d1f;box-shadow:inset 0 0 0 1px #4a4a4e,0 30px 60px -20px rgba(0,0,0,.55)}
 .n3-phone::before{content:"";position:absolute;z-index:3;left:50%;top:3.4%;width:28%;height:2.6%;border-radius:99px;background:#000;transform:translateX(-50%)}
 .n3-phone__schirm{position:relative;overflow:hidden;aspect-ratio:390/844;border-radius:15.5%/7.2%;background:#fff}
 .n3-phone__schirm img{display:block;width:100%;height:100%;object-fit:cover;object-position:top}
@@ -270,3 +270,4 @@
 .n3-preis__angebot{align-content:center}
 .s7-fuss span:last-child a:first-child{margin-left:0}
 .n3-einrichten{width:min(78%,18rem)}
+#n3 .b2-live iframe{will-change:transform}
