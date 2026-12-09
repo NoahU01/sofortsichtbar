@@ -50,7 +50,7 @@
       var w = d.createTreeWalker(d.body, NodeFilter.SHOW_TEXT), n; while ((n = w.nextNode())) n.nodeValue = n.nodeValue.replace(/15(\s| )Minuten/g, '30$1Minuten');
       var st = d.createElement('style'); st.textContent = 'html,body{overflow:hidden!important}*{scroll-behavior:auto!important}'; d.head.appendChild(st);
     } catch (e) {}
-    faerben(fr); hoehe(fr); setTimeout(function () { hoehe(fr); }, 1500); fr.classList.add('ist-geladen'); sichtbar();
+    faerben(fr); hoehe(fr); setTimeout(function () { hoehe(fr); }, 1500); fr.classList.add('ist-geladen'); if (boxen.some(function (b) { return b.frames[stil] === fr; }) && start) vonVorn(); sichtbar();
   }
   /* Alle drei Designs werden je Gerät einmal geladen und liegen übereinander. Ein Klick schaltet nur um – ohne Nachladen.
      Bis eine Seite geladen ist, steht das Standbild im Bildschirm. Geladen wird erst, wenn der Abschnitt in die Nähe kommt. */
@@ -60,7 +60,7 @@
   function hoehe(fr) { try { var h = fr.contentDocument.documentElement.scrollHeight; if (h > 0) fr.style.height = h + 'px'; } catch (e) {} }
   document.querySelectorAll('#n3 [data-b2-live]').forEach(function (box) {
     var breite = +(box.getAttribute('data-b2-breite') || 1440);
-    var b = { box: box, breite: breite, sicht: breite < 800 ? 844 : 900, sk: 1, img: box.querySelector('img'), frames: {}, tempo: breite < 800 ? .22 : .3, versatz: breite < 800 ? 4000 : 0 };   /* tempo: Bildschirmhöhen pro Sekunde */
+    var b = { box: box, breite: breite, sicht: breite < 800 ? 844 : 900, sk: 1, img: box.querySelector('img'), frames: {}, tempo: breite < 800 ? .22 : .3, versatz: 0 };   /* tempo: Bildschirmhöhen pro Sekunde */
     NR.forEach(function (nr) {
       var fr = document.createElement('iframe');
       fr.setAttribute('title', 'Vorschau der Landingpage'); fr.setAttribute('aria-hidden', 'true'); fr.setAttribute('tabindex', '-1'); fr.setAttribute('scrolling', 'no');
@@ -92,6 +92,11 @@
   }
   /* Durchlauf: die sichtbare Seite rollt langsam nach unten und wieder hoch, oben und unten kurz Pause */
   var laeuft = false, start = 0;
+  /* Neues Design: Durchlauf beginnt oben, damit man sieht, dass eine andere Seite da ist (Daniel, 09.12.2026) */
+  function vonVorn() {
+    start = performance.now();
+    boxen.forEach(function (b) { NR.forEach(function (nr) { var fr = b.frames[nr]; fr.y = 0; fr.style.transform = 'scale(' + b.sk + ') translateY(0px)'; }); });
+  }
   function lage(t, dauer) {
     var p = (t % (2 * dauer)) / dauer, halt = .08;              /* 0–1 runter, 1–2 hoch */
     var x = p <= 1 ? p : 2 - p;
@@ -161,6 +166,6 @@
   });
   hexFeld.addEventListener('blur', function () { hexFeld.value = vars().hex; hexFeld.classList.remove('ist-falsch'); });
 
-  k.querySelectorAll('[data-b2-stil]').forEach(function (b) { b.addEventListener('click', function () { stil = b.getAttribute('data-b2-stil'); sichtbar(); zeige(); }); });
+  k.querySelectorAll('[data-b2-stil]').forEach(function (b) { b.addEventListener('click', function () { stil = b.getAttribute('data-b2-stil'); vonVorn(); sichtbar(); zeige(); }); });
   zeige();
 })();
