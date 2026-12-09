@@ -16,7 +16,7 @@
   marke: '<path d="M12 3.2 19.6 7.6v8.8L12 20.8l-7.6-4.4V7.6Z"/><path d="M12 12v8.6M12 12l7.4-4.3M12 12 4.6 7.7"/>'
 } %}
 {%- macro icon(n) %}<svg class="n3-icon" viewBox="0 0 24 24" aria-hidden="true">{{ ic[n] | safe }}</svg>{% endmacro %}
-<link rel="stylesheet" href="{{ AV }}/avrg3.css?v=5">
+<link rel="stylesheet" href="{{ AV }}/avrg3.css?v=7">
 <main class="s9 av9 n3" id="n3">
 
   {#- ============ Kopf (Variante 1 aus Daniels Entwurf, Text in Richtung „Das Depot kommt“) ============ -#}
@@ -171,8 +171,8 @@
       <div class="s7-kontakt__wege n3-kontakt__wege">
         <p class="s7-kontakt__team"><span aria-hidden="true">{% for n in ["kerstin", "daniel", "noah"] %}<img src="{{ B6 }}/assets/img/ansprechpartner-{{ n }}.webp" alt="" width="480" height="480" loading="lazy">{% endfor %}</span>{{ S.kontakt.team_satz }}</p>
         <a class="s7-knopf" href="{{ H7 }}/kontakt/">Termin auswählen {{ pfeil | safe }}</a>
-        <a class="n3-weg" href="tel:{{ S.kontakt.tel | replace(' ', '') }}"><span class="n3-weg__icon">{{ icon("tel") }}</span><span><small>Ruf uns an</small>{{ S.kontakt.tel }}</span></a>
-        <a class="n3-weg" href="mailto:{{ S.kontakt.mail }}"><span class="n3-weg__icon">{{ icon("mail") }}</span><span><small>Schreib uns</small>{{ S.kontakt.mail }}</span></a>
+        <a class="n3-weg" href="tel:{{ S.kontakt.tel | replace(' ', '') }}"><span class="n3-weg__icon">{{ icon("tel") }}</span><span><small>Rufe uns an</small>{{ S.kontakt.tel }}</span></a>
+        <a class="n3-weg" href="mailto:{{ S.kontakt.mail }}"><span class="n3-weg__icon">{{ icon("mail") }}</span><span><small>Schreibe uns</small>{{ S.kontakt.mail }}</span></a>
       </div>
     </div>
   </section>
