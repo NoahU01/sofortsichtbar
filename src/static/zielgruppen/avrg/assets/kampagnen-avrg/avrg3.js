@@ -60,7 +60,7 @@
   function hoehe(fr) { try { var h = fr.contentDocument.documentElement.scrollHeight; if (h > 0) fr.style.height = h + 'px'; } catch (e) {} }
   document.querySelectorAll('#n3 [data-b2-live]').forEach(function (box) {
     var breite = +(box.getAttribute('data-b2-breite') || 1440);
-    var b = { box: box, breite: breite, sicht: breite < 800 ? 844 : 900, sk: 1, img: box.querySelector('img'), frames: {}, dauer: breite < 800 ? 22000 : 24000, versatz: breite < 800 ? 4000 : 0 };
+    var b = { box: box, breite: breite, sicht: breite < 800 ? 844 : 900, sk: 1, img: box.querySelector('img'), frames: {}, tempo: breite < 800 ? .22 : .3, versatz: breite < 800 ? 4000 : 0 };   /* tempo: Bildschirmhöhen pro Sekunde */
     NR.forEach(function (nr) {
       var fr = document.createElement('iframe');
       fr.setAttribute('title', 'Vorschau der Landingpage'); fr.setAttribute('aria-hidden', 'true'); fr.setAttribute('tabindex', '-1'); fr.setAttribute('scrolling', 'no');
@@ -104,7 +104,8 @@
       var fr = b.frames[stil];
       if (!fr.classList.contains('ist-geladen')) return;
       var max = fr.offsetHeight - b.sicht; if (max <= 0) return;
-      fr.y = Math.round(max * lage(jetzt - start + b.versatz, b.dauer));
+      var dauer = Math.max(8000, max / b.sicht / b.tempo * 1000);   /* gleich ruhig, egal wie lang die Seite ist */
+      fr.y = Math.round(max * lage(jetzt - start + b.versatz, dauer));
       fr.style.transform = 'scale(' + b.sk + ') translateY(' + (-fr.y) + 'px)';
     });
     requestAnimationFrame(schritt);
