@@ -441,7 +441,7 @@
         "k": "ig",
         "name": "Instagram",
         "zeit": "19:30",
-        "id": "r2"
+        "id": "r5"
        }
       ]
      },
@@ -479,13 +479,13 @@
         "k": "li",
         "name": "LinkedIn",
         "zeit": "7:45",
-        "id": "r1"
+        "id": "r4"
        },
        {
         "k": "fb",
         "name": "Facebook",
         "zeit": "12:15",
-        "id": "r2"
+        "id": "r5"
        },
        {
         "k": "ig",
@@ -541,7 +541,7 @@
         "k": "ig",
         "name": "Instagram",
         "zeit": "10:30",
-        "id": "r3"
+        "id": "r6"
        }
       ]
      }
@@ -561,7 +561,7 @@
         "k": "li",
         "name": "LinkedIn",
         "zeit": "7:45",
-        "id": "r2"
+        "id": "r5"
        },
        {
         "k": "fb",
@@ -592,7 +592,7 @@
         "k": "fb",
         "name": "Facebook",
         "zeit": "12:15",
-        "id": "r3"
+        "id": "r6"
        },
        {
         "k": "ig",
@@ -623,7 +623,7 @@
         "k": "ig",
         "name": "Instagram",
         "zeit": "19:30",
-        "id": "p45"
+        "id": "r7"
        }
       ]
      },
@@ -648,7 +648,7 @@
         "k": "ig",
         "name": "Instagram",
         "zeit": "19:30",
-        "id": "p46"
+        "id": "p45"
        }
       ]
      },
@@ -661,19 +661,19 @@
         "k": "li",
         "name": "LinkedIn",
         "zeit": "7:45",
-        "id": "r3"
+        "id": "r6"
        },
        {
         "k": "fb",
         "name": "Facebook",
         "zeit": "12:15",
-        "id": "p45"
+        "id": "r7"
        },
        {
         "k": "ig",
         "name": "Instagram",
         "zeit": "19:30",
-        "id": "p47"
+        "id": "p46"
        }
       ]
      },
@@ -692,13 +692,13 @@
         "k": "fb",
         "name": "Facebook",
         "zeit": "10:00",
-        "id": "p46"
+        "id": "p45"
        },
        {
         "k": "ig",
         "name": "Instagram",
         "zeit": "10:30",
-        "id": "p48"
+        "id": "p47"
        }
       ]
      },
@@ -717,13 +717,13 @@
         "k": "fb",
         "name": "Facebook",
         "zeit": "10:00",
-        "id": "p47"
+        "id": "p46"
        },
        {
         "k": "ig",
         "name": "Instagram",
         "zeit": "10:30",
-        "id": "p49"
+        "id": "r8"
        }
       ]
      }
@@ -743,24 +743,49 @@
         "k": "li",
         "name": "LinkedIn",
         "zeit": "7:45",
+        "id": "r7"
+       },
+       {
+        "k": "fb",
+        "name": "Facebook",
+        "zeit": "12:15",
+        "id": "p47"
+       },
+       {
+        "k": "ig",
+        "name": "Instagram",
+        "zeit": "19:30",
+        "id": "p48"
+       }
+      ]
+     },
+     {
+      "datum": "Di 12.01.",
+      "leer": false,
+      "status": "offen",
+      "kanaele": [
+       {
+        "k": "li",
+        "name": "LinkedIn",
+        "zeit": "7:45",
         "id": "p45"
        },
        {
         "k": "fb",
         "name": "Facebook",
         "zeit": "12:15",
-        "id": "p48"
+        "id": "r8"
        },
        {
         "k": "ig",
         "name": "Instagram",
         "zeit": "19:30",
-        "id": "p50"
+        "id": "p49"
        }
       ]
      },
      {
-      "datum": "Di 12.01.",
+      "datum": "Mi 13.01.",
       "leer": false,
       "status": "offen",
       "kanaele": [
@@ -774,18 +799,18 @@
         "k": "fb",
         "name": "Facebook",
         "zeit": "12:15",
-        "id": "p49"
+        "id": "p48"
        },
        {
         "k": "ig",
         "name": "Instagram",
         "zeit": "19:30",
-        "id": "p51"
+        "id": "r9"
        }
       ]
      },
      {
-      "datum": "Mi 13.01.",
+      "datum": "Do 14.01.",
       "leer": false,
       "status": "offen",
       "kanaele": [
@@ -799,38 +824,13 @@
         "k": "fb",
         "name": "Facebook",
         "zeit": "12:15",
+        "id": "p49"
+       },
+       {
+        "k": "ig",
+        "name": "Instagram",
+        "zeit": "19:30",
         "id": "p50"
-       },
-       {
-        "k": "ig",
-        "name": "Instagram",
-        "zeit": "19:30",
-        "id": "p52"
-       }
-      ]
-     },
-     {
-      "datum": "Do 14.01.",
-      "leer": false,
-      "status": "offen",
-      "kanaele": [
-       {
-        "k": "li",
-        "name": "LinkedIn",
-        "zeit": "7:45",
-        "id": "p48"
-       },
-       {
-        "k": "fb",
-        "name": "Facebook",
-        "zeit": "12:15",
-        "id": "p51"
-       },
-       {
-        "k": "ig",
-        "name": "Instagram",
-        "zeit": "19:30",
-        "id": "p53"
        }
       ]
      },
@@ -843,19 +843,19 @@
         "k": "li",
         "name": "LinkedIn",
         "zeit": "7:45",
-        "id": "p49"
+        "id": "r8"
        },
        {
         "k": "fb",
         "name": "Facebook",
         "zeit": "12:15",
-        "id": "p52"
+        "id": "r9"
        },
        {
         "k": "ig",
         "name": "Instagram",
         "zeit": "19:30",
-        "id": "p54"
+        "id": "p51"
        }
       ]
      },
@@ -868,19 +868,19 @@
         "k": "li",
         "name": "LinkedIn",
         "zeit": "9:30",
-        "id": "p50"
+        "id": "p48"
        },
        {
         "k": "fb",
         "name": "Facebook",
         "zeit": "10:00",
-        "id": "p53"
+        "id": "p50"
        },
        {
         "k": "ig",
         "name": "Instagram",
         "zeit": "10:30",
-        "id": "p55"
+        "id": "p52"
        }
       ]
      },
@@ -893,19 +893,19 @@
         "k": "li",
         "name": "LinkedIn",
         "zeit": "9:30",
-        "id": "p51"
+        "id": "p49"
        },
        {
         "k": "fb",
         "name": "Facebook",
         "zeit": "10:00",
-        "id": "p54"
+        "id": "p51"
        },
        {
         "k": "ig",
         "name": "Instagram",
         "zeit": "10:30",
-        "id": "p56"
+        "id": "r10"
        }
       ]
      }
@@ -925,19 +925,19 @@
         "k": "li",
         "name": "LinkedIn",
         "zeit": "7:45",
-        "id": "p52"
+        "id": "r9"
        },
        {
         "k": "fb",
         "name": "Facebook",
         "zeit": "12:15",
-        "id": "p55"
+        "id": "p52"
        },
        {
         "k": "ig",
         "name": "Instagram",
         "zeit": "19:30",
-        "id": "p57"
+        "id": "p53"
        }
       ]
      },
@@ -950,19 +950,19 @@
         "k": "li",
         "name": "LinkedIn",
         "zeit": "7:45",
-        "id": "p53"
+        "id": "p50"
        },
        {
         "k": "fb",
         "name": "Facebook",
         "zeit": "12:15",
-        "id": "p56"
+        "id": "r10"
        },
        {
         "k": "ig",
         "name": "Instagram",
         "zeit": "19:30",
-        "id": "p58"
+        "id": "p54"
        }
       ]
      },
@@ -975,19 +975,19 @@
         "k": "li",
         "name": "LinkedIn",
         "zeit": "7:45",
-        "id": "p54"
+        "id": "p51"
        },
        {
         "k": "fb",
         "name": "Facebook",
         "zeit": "12:15",
-        "id": "p57"
+        "id": "p53"
        },
        {
         "k": "ig",
         "name": "Instagram",
         "zeit": "19:30",
-        "id": "p59"
+        "id": "r11"
        }
       ]
      },
@@ -1000,19 +1000,19 @@
         "k": "li",
         "name": "LinkedIn",
         "zeit": "7:45",
-        "id": "p55"
+        "id": "p52"
        },
        {
         "k": "fb",
         "name": "Facebook",
         "zeit": "12:15",
-        "id": "p58"
+        "id": "p54"
        },
        {
         "k": "ig",
         "name": "Instagram",
         "zeit": "19:30",
-        "id": "p60"
+        "id": "p55"
        }
       ]
      },
@@ -1025,19 +1025,19 @@
         "k": "li",
         "name": "LinkedIn",
         "zeit": "7:45",
-        "id": "p56"
+        "id": "r10"
        },
        {
         "k": "fb",
         "name": "Facebook",
         "zeit": "12:15",
-        "id": "p59"
+        "id": "r11"
        },
        {
         "k": "ig",
         "name": "Instagram",
         "zeit": "19:30",
-        "id": "p61"
+        "id": "p56"
        }
       ]
      },
@@ -1050,19 +1050,19 @@
         "k": "li",
         "name": "LinkedIn",
         "zeit": "9:30",
-        "id": "p57"
+        "id": "p53"
        },
        {
         "k": "fb",
         "name": "Facebook",
         "zeit": "10:00",
-        "id": "p60"
+        "id": "p55"
        },
        {
         "k": "ig",
         "name": "Instagram",
         "zeit": "10:30",
-        "id": "p62"
+        "id": "p57"
        }
       ]
      },
@@ -1075,19 +1075,19 @@
         "k": "li",
         "name": "LinkedIn",
         "zeit": "9:30",
-        "id": "p58"
+        "id": "p54"
        },
        {
         "k": "fb",
         "name": "Facebook",
         "zeit": "10:00",
-        "id": "p61"
+        "id": "p56"
        },
        {
         "k": "ig",
         "name": "Instagram",
         "zeit": "10:30",
-        "id": "p63"
+        "id": "r12"
        }
       ]
      }
@@ -1107,19 +1107,19 @@
         "k": "li",
         "name": "LinkedIn",
         "zeit": "7:45",
-        "id": "p59"
+        "id": "r11"
        },
        {
         "k": "fb",
         "name": "Facebook",
         "zeit": "12:15",
-        "id": "p62"
+        "id": "p57"
        },
        {
         "k": "ig",
         "name": "Instagram",
         "zeit": "19:30",
-        "id": "p64"
+        "id": "p58"
        }
       ]
      },
@@ -1132,19 +1132,19 @@
         "k": "li",
         "name": "LinkedIn",
         "zeit": "7:45",
-        "id": "p60"
+        "id": "p55"
        },
        {
         "k": "fb",
         "name": "Facebook",
         "zeit": "12:15",
-        "id": "p63"
+        "id": "r12"
        },
        {
         "k": "ig",
         "name": "Instagram",
         "zeit": "19:30",
-        "id": "p65"
+        "id": "p59"
        }
       ]
      },
@@ -1157,19 +1157,19 @@
         "k": "li",
         "name": "LinkedIn",
         "zeit": "7:45",
-        "id": "p61"
+        "id": "p56"
        },
        {
         "k": "fb",
         "name": "Facebook",
         "zeit": "12:15",
-        "id": "p64"
+        "id": "p58"
        },
        {
         "k": "ig",
         "name": "Instagram",
         "zeit": "19:30",
-        "id": "p66"
+        "id": "r13"
        }
       ]
      },
@@ -1182,19 +1182,19 @@
         "k": "li",
         "name": "LinkedIn",
         "zeit": "7:45",
-        "id": "p62"
+        "id": "p57"
        },
        {
         "k": "fb",
         "name": "Facebook",
         "zeit": "12:15",
-        "id": "p65"
+        "id": "p59"
        },
        {
         "k": "ig",
         "name": "Instagram",
         "zeit": "19:30",
-        "id": "p67"
+        "id": "p60"
        }
       ]
      },
@@ -1207,19 +1207,19 @@
         "k": "li",
         "name": "LinkedIn",
         "zeit": "7:45",
-        "id": "p63"
+        "id": "r12"
        },
        {
         "k": "fb",
         "name": "Facebook",
         "zeit": "12:15",
-        "id": "p66"
+        "id": "r13"
        },
        {
         "k": "ig",
         "name": "Instagram",
         "zeit": "19:30",
-        "id": "p68"
+        "id": "p61"
        }
       ]
      },
@@ -1232,19 +1232,19 @@
         "k": "li",
         "name": "LinkedIn",
         "zeit": "9:30",
-        "id": "p64"
+        "id": "p58"
        },
        {
         "k": "fb",
         "name": "Facebook",
         "zeit": "10:00",
-        "id": "p67"
+        "id": "p60"
        },
        {
         "k": "ig",
         "name": "Instagram",
         "zeit": "10:30",
-        "id": "p69"
+        "id": "p62"
        }
       ]
      },
@@ -1257,19 +1257,19 @@
         "k": "li",
         "name": "LinkedIn",
         "zeit": "9:30",
-        "id": "p65"
+        "id": "p59"
        },
        {
         "k": "fb",
         "name": "Facebook",
         "zeit": "10:00",
-        "id": "p68"
+        "id": "p61"
        },
        {
         "k": "ig",
         "name": "Instagram",
         "zeit": "10:30",
-        "id": "p70"
+        "id": "r1"
        }
       ]
      }
@@ -1289,24 +1289,256 @@
         "k": "li",
         "name": "LinkedIn",
         "zeit": "7:45",
+        "id": "r13"
+       },
+       {
+        "k": "fb",
+        "name": "Facebook",
+        "zeit": "12:15",
+        "id": "p62"
+       },
+       {
+        "k": "ig",
+        "name": "Instagram",
+        "zeit": "19:30",
+        "id": "p63"
+       }
+      ]
+     },
+     {
+      "datum": "Di 02.02.",
+      "leer": false,
+      "status": "offen",
+      "kanaele": [
+       {
+        "k": "li",
+        "name": "LinkedIn",
+        "zeit": "7:45",
+        "id": "p60"
+       },
+       {
+        "k": "fb",
+        "name": "Facebook",
+        "zeit": "12:15",
+        "id": "r1"
+       },
+       {
+        "k": "ig",
+        "name": "Instagram",
+        "zeit": "19:30",
+        "id": "p64"
+       }
+      ]
+     },
+     {
+      "datum": "Mi 03.02.",
+      "leer": false,
+      "status": "offen",
+      "kanaele": [
+       {
+        "k": "li",
+        "name": "LinkedIn",
+        "zeit": "7:45",
+        "id": "p61"
+       },
+       {
+        "k": "fb",
+        "name": "Facebook",
+        "zeit": "12:15",
+        "id": "p63"
+       },
+       {
+        "k": "ig",
+        "name": "Instagram",
+        "zeit": "19:30",
+        "id": "r2"
+       }
+      ]
+     },
+     {
+      "datum": "Do 04.02.",
+      "leer": false,
+      "status": "offen",
+      "kanaele": [
+       {
+        "k": "li",
+        "name": "LinkedIn",
+        "zeit": "7:45",
+        "id": "p62"
+       },
+       {
+        "k": "fb",
+        "name": "Facebook",
+        "zeit": "12:15",
+        "id": "p64"
+       },
+       {
+        "k": "ig",
+        "name": "Instagram",
+        "zeit": "19:30",
+        "id": "p65"
+       }
+      ]
+     },
+     {
+      "datum": "Fr 05.02.",
+      "leer": false,
+      "status": "offen",
+      "kanaele": [
+       {
+        "k": "li",
+        "name": "LinkedIn",
+        "zeit": "7:45",
+        "id": "r1"
+       },
+       {
+        "k": "fb",
+        "name": "Facebook",
+        "zeit": "12:15",
+        "id": "r2"
+       },
+       {
+        "k": "ig",
+        "name": "Instagram",
+        "zeit": "19:30",
+        "id": "p66"
+       }
+      ]
+     },
+     {
+      "datum": "Sa 06.02.",
+      "leer": false,
+      "status": "offen",
+      "kanaele": [
+       {
+        "k": "li",
+        "name": "LinkedIn",
+        "zeit": "9:30",
+        "id": "p63"
+       },
+       {
+        "k": "fb",
+        "name": "Facebook",
+        "zeit": "10:00",
+        "id": "p65"
+       },
+       {
+        "k": "ig",
+        "name": "Instagram",
+        "zeit": "10:30",
+        "id": "p67"
+       }
+      ]
+     },
+     {
+      "datum": "So 07.02.",
+      "leer": false,
+      "status": "offen",
+      "kanaele": [
+       {
+        "k": "li",
+        "name": "LinkedIn",
+        "zeit": "9:30",
+        "id": "p64"
+       },
+       {
+        "k": "fb",
+        "name": "Facebook",
+        "zeit": "10:00",
+        "id": "p66"
+       },
+       {
+        "k": "ig",
+        "name": "Instagram",
+        "zeit": "10:30",
+        "id": "r3"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "kw": "KW 6",
+    "spanne": "08.02.–14.02.",
+    "jahr": 2027,
+    "tage": [
+     {
+      "datum": "Mo 08.02.",
+      "leer": false,
+      "status": "offen",
+      "kanaele": [
+       {
+        "k": "li",
+        "name": "LinkedIn",
+        "zeit": "7:45",
+        "id": "r2"
+       },
+       {
+        "k": "fb",
+        "name": "Facebook",
+        "zeit": "12:15",
+        "id": "p67"
+       },
+       {
+        "k": "ig",
+        "name": "Instagram",
+        "zeit": "19:30",
+        "id": "p68"
+       }
+      ]
+     },
+     {
+      "datum": "Di 09.02.",
+      "leer": false,
+      "status": "offen",
+      "kanaele": [
+       {
+        "k": "li",
+        "name": "LinkedIn",
+        "zeit": "7:45",
+        "id": "p65"
+       },
+       {
+        "k": "fb",
+        "name": "Facebook",
+        "zeit": "12:15",
+        "id": "r3"
+       },
+       {
+        "k": "ig",
+        "name": "Instagram",
+        "zeit": "19:30",
+        "id": "p69"
+       }
+      ]
+     },
+     {
+      "datum": "Mi 10.02.",
+      "leer": false,
+      "status": "offen",
+      "kanaele": [
+       {
+        "k": "li",
+        "name": "LinkedIn",
+        "zeit": "7:45",
         "id": "p66"
        },
        {
         "k": "fb",
         "name": "Facebook",
         "zeit": "12:15",
-        "id": "p69"
+        "id": "p68"
        },
        {
         "k": "ig",
         "name": "Instagram",
         "zeit": "19:30",
-        "id": "p36"
+        "id": "p70"
        }
       ]
      },
      {
-      "datum": "Di 02.02.",
+      "datum": "Do 11.02.",
       "leer": false,
       "status": "offen",
       "kanaele": [
@@ -1320,6 +1552,31 @@
         "k": "fb",
         "name": "Facebook",
         "zeit": "12:15",
+        "id": "p69"
+       },
+       {
+        "k": "ig",
+        "name": "Instagram",
+        "zeit": "19:30",
+        "id": "p36"
+       }
+      ]
+     },
+     {
+      "datum": "Fr 12.02.",
+      "leer": false,
+      "status": "offen",
+      "kanaele": [
+       {
+        "k": "li",
+        "name": "LinkedIn",
+        "zeit": "7:45",
+        "id": "r3"
+       },
+       {
+        "k": "fb",
+        "name": "Facebook",
+        "zeit": "12:15",
         "id": "p70"
        },
        {
@@ -1331,57 +1588,64 @@
       ]
      },
      {
-      "datum": "Mi 03.02.",
+      "datum": "Sa 13.02.",
       "leer": false,
       "status": "offen",
       "kanaele": [
        {
         "k": "li",
         "name": "LinkedIn",
-        "zeit": "7:45",
+        "zeit": "9:30",
         "id": "p68"
        },
        {
         "k": "fb",
         "name": "Facebook",
-        "zeit": "12:15",
+        "zeit": "10:00",
         "id": "p36"
        },
        {
         "k": "ig",
         "name": "Instagram",
-        "zeit": "19:30",
-        "id": "r1"
+        "zeit": "10:30",
+        "id": "r4"
        }
       ]
      },
      {
-      "datum": "Do 04.02.",
+      "datum": "So 14.02.",
       "leer": false,
       "status": "offen",
       "kanaele": [
        {
         "k": "li",
         "name": "LinkedIn",
-        "zeit": "7:45",
+        "zeit": "9:30",
         "id": "p69"
        },
        {
         "k": "fb",
         "name": "Facebook",
-        "zeit": "12:15",
+        "zeit": "10:00",
         "id": "p37"
        },
        {
         "k": "ig",
         "name": "Instagram",
-        "zeit": "19:30",
+        "zeit": "10:30",
         "id": "p38"
        }
       ]
-     },
+     }
+    ]
+   },
+   {
+    "kw": "KW 7",
+    "spanne": "15.02.–21.02.",
+    "jahr": 2027,
+    "tage": [
      {
-      "datum": "Fr 05.02.",
+      "datum": "Mo 15.02.",
       "leer": false,
       "status": "offen",
       "kanaele": [
@@ -1395,7 +1659,7 @@
         "k": "fb",
         "name": "Facebook",
         "zeit": "12:15",
-        "id": "r1"
+        "id": "r4"
        },
        {
         "k": "ig",
@@ -1406,13 +1670,37 @@
       ]
      },
      {
-      "datum": "Sa 06.02.",
+      "datum": "Di 16.02.",
       "leer": true,
       "status": null,
       "kanaele": []
      },
      {
-      "datum": "So 07.02.",
+      "datum": "Mi 17.02.",
+      "leer": true,
+      "status": null,
+      "kanaele": []
+     },
+     {
+      "datum": "Do 18.02.",
+      "leer": true,
+      "status": null,
+      "kanaele": []
+     },
+     {
+      "datum": "Fr 19.02.",
+      "leer": true,
+      "status": null,
+      "kanaele": []
+     },
+     {
+      "datum": "Sa 20.02.",
+      "leer": true,
+      "status": null,
+      "kanaele": []
+     },
+     {
+      "datum": "So 21.02.",
       "leer": true,
       "status": null,
       "kanaele": []
@@ -1420,7 +1708,554 @@
     ]
    }
   ],
-  "archiv": [],
+  "archiv": [
+   {
+    "kw": "KW 50",
+    "spanne": "07.12.–13.12.",
+    "jahr": 2026,
+    "tage": [
+     {
+      "datum": "Mo 07.12.",
+      "leer": false,
+      "status": "archiv",
+      "kanaele": [
+       {
+        "k": "li",
+        "name": "LinkedIn",
+        "zeit": "7:45",
+        "id": "p2"
+       },
+       {
+        "k": "fb",
+        "name": "Facebook",
+        "zeit": "12:15",
+        "id": "p10"
+       },
+       {
+        "k": "ig",
+        "name": "Instagram",
+        "zeit": "19:30",
+        "id": "p9"
+       }
+      ]
+     },
+     {
+      "datum": "Di 08.12.",
+      "leer": false,
+      "status": "archiv",
+      "kanaele": [
+       {
+        "k": "li",
+        "name": "LinkedIn",
+        "zeit": "7:45",
+        "id": "p16"
+       },
+       {
+        "k": "fb",
+        "name": "Facebook",
+        "zeit": "12:15",
+        "id": "p6"
+       },
+       {
+        "k": "ig",
+        "name": "Instagram",
+        "zeit": "19:30",
+        "id": "p18"
+       }
+      ]
+     },
+     {
+      "datum": "Mi 09.12.",
+      "leer": false,
+      "status": "archiv",
+      "kanaele": [
+       {
+        "k": "li",
+        "name": "LinkedIn",
+        "zeit": "7:45",
+        "id": "p14"
+       },
+       {
+        "k": "fb",
+        "name": "Facebook",
+        "zeit": "12:15",
+        "id": "p19"
+       },
+       {
+        "k": "ig",
+        "name": "Instagram",
+        "zeit": "19:30",
+        "id": "p10"
+       }
+      ]
+     },
+     {
+      "datum": "Do 10.12.",
+      "leer": false,
+      "status": "archiv",
+      "kanaele": [
+       {
+        "k": "li",
+        "name": "LinkedIn",
+        "zeit": "7:45",
+        "id": "p5"
+       },
+       {
+        "k": "fb",
+        "name": "Facebook",
+        "zeit": "12:15",
+        "id": "p11"
+       },
+       {
+        "k": "ig",
+        "name": "Instagram",
+        "zeit": "19:30",
+        "id": "p7"
+       }
+      ]
+     },
+     {
+      "datum": "Fr 11.12.",
+      "leer": false,
+      "status": "archiv",
+      "kanaele": [
+       {
+        "k": "li",
+        "name": "LinkedIn",
+        "zeit": "7:45",
+        "id": "p20"
+       },
+       {
+        "k": "fb",
+        "name": "Facebook",
+        "zeit": "12:15",
+        "id": "p18"
+       },
+       {
+        "k": "ig",
+        "name": "Instagram",
+        "zeit": "19:30",
+        "id": "p1"
+       }
+      ]
+     },
+     {
+      "datum": "Sa 12.12.",
+      "leer": false,
+      "status": "archiv",
+      "kanaele": [
+       {
+        "k": "li",
+        "name": "LinkedIn",
+        "zeit": "9:30",
+        "id": "p21"
+       },
+       {
+        "k": "fb",
+        "name": "Facebook",
+        "zeit": "10:00",
+        "id": "p14"
+       },
+       {
+        "k": "ig",
+        "name": "Instagram",
+        "zeit": "10:30",
+        "id": "p2"
+       }
+      ]
+     },
+     {
+      "datum": "So 13.12.",
+      "leer": false,
+      "status": "archiv",
+      "kanaele": [
+       {
+        "k": "li",
+        "name": "LinkedIn",
+        "zeit": "9:30",
+        "id": "p6"
+       },
+       {
+        "k": "fb",
+        "name": "Facebook",
+        "zeit": "10:00",
+        "id": "p16"
+       },
+       {
+        "k": "ig",
+        "name": "Instagram",
+        "zeit": "10:30",
+        "id": "p4"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "kw": "KW 49",
+    "spanne": "30.11.–06.12.",
+    "jahr": 2026,
+    "tage": [
+     {
+      "datum": "Mo 30.11.",
+      "leer": false,
+      "status": "archiv",
+      "kanaele": [
+       {
+        "k": "li",
+        "name": "LinkedIn",
+        "zeit": "7:45",
+        "id": "p11"
+       },
+       {
+        "k": "fb",
+        "name": "Facebook",
+        "zeit": "12:15",
+        "id": "p3"
+       },
+       {
+        "k": "ig",
+        "name": "Instagram",
+        "zeit": "19:30",
+        "id": "p14"
+       }
+      ]
+     },
+     {
+      "datum": "Di 01.12.",
+      "leer": false,
+      "status": "archiv",
+      "kanaele": [
+       {
+        "k": "li",
+        "name": "LinkedIn",
+        "zeit": "7:45",
+        "id": "p8"
+       },
+       {
+        "k": "fb",
+        "name": "Facebook",
+        "zeit": "12:15",
+        "id": "p20"
+       },
+       {
+        "k": "ig",
+        "name": "Instagram",
+        "zeit": "19:30",
+        "id": "p21"
+       }
+      ]
+     },
+     {
+      "datum": "Mi 02.12.",
+      "leer": false,
+      "status": "archiv",
+      "kanaele": [
+       {
+        "k": "li",
+        "name": "LinkedIn",
+        "zeit": "7:45",
+        "id": "p9"
+       },
+       {
+        "k": "fb",
+        "name": "Facebook",
+        "zeit": "12:15",
+        "id": "p15"
+       },
+       {
+        "k": "ig",
+        "name": "Instagram",
+        "zeit": "19:30",
+        "id": "p12"
+       }
+      ]
+     },
+     {
+      "datum": "Do 03.12.",
+      "leer": false,
+      "status": "archiv",
+      "kanaele": [
+       {
+        "k": "li",
+        "name": "LinkedIn",
+        "zeit": "7:45",
+        "id": "p7"
+       },
+       {
+        "k": "fb",
+        "name": "Facebook",
+        "zeit": "12:15",
+        "id": "p13"
+       },
+       {
+        "k": "ig",
+        "name": "Instagram",
+        "zeit": "19:30",
+        "id": "p3"
+       }
+      ]
+     },
+     {
+      "datum": "Fr 04.12.",
+      "leer": false,
+      "status": "archiv",
+      "kanaele": [
+       {
+        "k": "li",
+        "name": "LinkedIn",
+        "zeit": "7:45",
+        "id": "p10"
+       },
+       {
+        "k": "fb",
+        "name": "Facebook",
+        "zeit": "12:15",
+        "id": "p5"
+       },
+       {
+        "k": "ig",
+        "name": "Instagram",
+        "zeit": "19:30",
+        "id": "p15"
+       }
+      ]
+     },
+     {
+      "datum": "Sa 05.12.",
+      "leer": false,
+      "status": "archiv",
+      "kanaele": [
+       {
+        "k": "li",
+        "name": "LinkedIn",
+        "zeit": "9:30",
+        "id": "p19"
+       },
+       {
+        "k": "fb",
+        "name": "Facebook",
+        "zeit": "10:00",
+        "id": "p21"
+       },
+       {
+        "k": "ig",
+        "name": "Instagram",
+        "zeit": "10:30",
+        "id": "p17"
+       }
+      ]
+     },
+     {
+      "datum": "So 06.12.",
+      "leer": false,
+      "status": "archiv",
+      "kanaele": [
+       {
+        "k": "li",
+        "name": "LinkedIn",
+        "zeit": "9:30",
+        "id": "p18"
+       },
+       {
+        "k": "fb",
+        "name": "Facebook",
+        "zeit": "10:00",
+        "id": "p7"
+       },
+       {
+        "k": "ig",
+        "name": "Instagram",
+        "zeit": "10:30",
+        "id": "p11"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "kw": "KW 48",
+    "spanne": "23.11.–29.11.",
+    "jahr": 2026,
+    "tage": [
+     {
+      "datum": "Mo 23.11.",
+      "leer": false,
+      "status": "archiv",
+      "kanaele": [
+       {
+        "k": "li",
+        "name": "LinkedIn",
+        "zeit": "7:45",
+        "id": "p1"
+       },
+       {
+        "k": "fb",
+        "name": "Facebook",
+        "zeit": "12:15",
+        "id": "p2"
+       },
+       {
+        "k": "ig",
+        "name": "Instagram",
+        "zeit": "19:30",
+        "id": "p6"
+       }
+      ]
+     },
+     {
+      "datum": "Di 24.11.",
+      "leer": false,
+      "status": "archiv",
+      "kanaele": [
+       {
+        "k": "li",
+        "name": "LinkedIn",
+        "zeit": "7:45",
+        "id": "p13"
+       },
+       {
+        "k": "fb",
+        "name": "Facebook",
+        "zeit": "12:15",
+        "id": "p12"
+       },
+       {
+        "k": "ig",
+        "name": "Instagram",
+        "zeit": "19:30",
+        "id": "p19"
+       }
+      ]
+     },
+     {
+      "datum": "Mi 25.11.",
+      "leer": false,
+      "status": "archiv",
+      "kanaele": [
+       {
+        "k": "li",
+        "name": "LinkedIn",
+        "zeit": "7:45",
+        "id": "p3"
+       },
+       {
+        "k": "fb",
+        "name": "Facebook",
+        "zeit": "12:15",
+        "id": "p17"
+       },
+       {
+        "k": "ig",
+        "name": "Instagram",
+        "zeit": "19:30",
+        "id": "p5"
+       }
+      ]
+     },
+     {
+      "datum": "Do 26.11.",
+      "leer": false,
+      "status": "archiv",
+      "kanaele": [
+       {
+        "k": "li",
+        "name": "LinkedIn",
+        "zeit": "7:45",
+        "id": "p4"
+       },
+       {
+        "k": "fb",
+        "name": "Facebook",
+        "zeit": "12:15",
+        "id": "p9"
+       },
+       {
+        "k": "ig",
+        "name": "Instagram",
+        "zeit": "19:30",
+        "id": "p8"
+       }
+      ]
+     },
+     {
+      "datum": "Fr 27.11.",
+      "leer": false,
+      "status": "archiv",
+      "kanaele": [
+       {
+        "k": "li",
+        "name": "LinkedIn",
+        "zeit": "7:45",
+        "id": "p17"
+       },
+       {
+        "k": "fb",
+        "name": "Facebook",
+        "zeit": "12:15",
+        "id": "p1"
+       },
+       {
+        "k": "ig",
+        "name": "Instagram",
+        "zeit": "19:30",
+        "id": "p20"
+       }
+      ]
+     },
+     {
+      "datum": "Sa 28.11.",
+      "leer": false,
+      "status": "archiv",
+      "kanaele": [
+       {
+        "k": "li",
+        "name": "LinkedIn",
+        "zeit": "9:30",
+        "id": "p15"
+       },
+       {
+        "k": "fb",
+        "name": "Facebook",
+        "zeit": "10:00",
+        "id": "p4"
+       },
+       {
+        "k": "ig",
+        "name": "Instagram",
+        "zeit": "10:30",
+        "id": "p16"
+       }
+      ]
+     },
+     {
+      "datum": "So 29.11.",
+      "leer": false,
+      "status": "archiv",
+      "kanaele": [
+       {
+        "k": "li",
+        "name": "LinkedIn",
+        "zeit": "9:30",
+        "id": "p12"
+       },
+       {
+        "k": "fb",
+        "name": "Facebook",
+        "zeit": "10:00",
+        "id": "p8"
+       },
+       {
+        "k": "ig",
+        "name": "Instagram",
+        "zeit": "10:30",
+        "id": "p13"
+       }
+      ]
+     }
+    ]
+   }
+  ],
   "bausteine": {
    "p1": {
     "id": "p1",
@@ -2370,8 +3205,138 @@
     "bild": "/entwicklung/kampagnen/avrg/assets/black-week/reels/reel-3-ins-gesicht-gesagt.jpg",
     "thumb": "/entwicklung/kampagnen/avrg/assets/redaktionsplan/r03.webp?v=1797157323",
     "serie": 1
+   },
+   "r4": {
+    "id": "r4",
+    "art": "reel",
+    "nr": 4,
+    "titel": "22:47",
+    "li": "Wann hat dein Kunde Zeit, sich um seine Altersvorsorge zu kümmern? Selten zwischen neun und fünf.\n\nEr sitzt abends auf dem Sofa, liest etwas über das neue Altersvorsorgedepot und will wissen, ob ihn das betrifft. Dein Telefon ist dann aus.\n\nMit einer eigenen Seite und Terminwahl bucht er genau in diesem Moment. Morgens findest du den Termin in deinem Kalender.",
+    "fb": "Dein Kunde denkt abends über seine Altersvorsorge nach, und dein Büro hat zu.\n\nMit deiner eigenen Seite und Terminwahl bucht er trotzdem, wann es ihm passt.",
+    "ko": "Die meisten Termine entstehen nach Feierabend, nur meistens bei jemand anderem.\n\nhttps://www.sofortsichtbar.de/zielgruppen/avrg",
+    "video": "/entwicklung/kampagnen/avrg/assets/reels-2/reel-04-22-47.mp4",
+    "bild": "/entwicklung/kampagnen/avrg/assets/reels-2/reel-04-22-47.jpg",
+    "thumb": "/entwicklung/kampagnen/avrg/assets/redaktionsplan/r04.webp?v=1797159631",
+    "serie": 2
+   },
+   "r5": {
+    "id": "r5",
+    "art": "reel",
+    "nr": 5,
+    "titel": "Mail-Pingpong",
+    "li": "Du kennst diese Mails zur Terminabsprache. Dienstag geht nicht, Mittwoch auch nicht, und am Donnerstag nur nachmittags.\n\nJede Runde kostet einen Tag, und mit jedem Tag sinkt die Lust deines Kunden auf das Gespräch.\n\nGib ihm die Wahl. Er sieht deine freien Zeiten, klickt einmal, und der Termin steht.\n\nDas spart dir die Mails und ihm die Geduld.",
+    "fb": "Sieben Mails für einen einzigen Termin kosten dich Tage.\n\nMit Terminwahl auf deiner eigenen Seite bucht dein Kunde mit einem Klick.",
+    "ko": "Jede Mail mehr ist eine Chance für deinen Kunden, es sich anders zu überlegen.\n\nhttps://www.sofortsichtbar.de/zielgruppen/avrg",
+    "video": "/entwicklung/kampagnen/avrg/assets/reels-2/reel-05-mail-pingpong.mp4",
+    "bild": "/entwicklung/kampagnen/avrg/assets/reels-2/reel-05-mail-pingpong.jpg",
+    "thumb": "/entwicklung/kampagnen/avrg/assets/redaktionsplan/r05.webp?v=1797159631",
+    "serie": 2
+   },
+   "r6": {
+    "id": "r6",
+    "art": "reel",
+    "nr": 6,
+    "titel": "Du sagst, er hört",
+    "li": "Förderung klingt für dich nach Geld vom Staat. Dein Kunde denkt an Formulare.\n\nZulage, Günstigerprüfung, Förderquote. Jeder dieser Fachbegriffe ist ein Grund, das Gespräch auf später zu schieben.\n\nDein Kunde will wissen, was am Ende für ihn übrig bleibt. Wenn du ihm das in seinen Worten sagst, hört er zu.",
+    "fb": "Für dich ist es Förderung, für deinen Kunden ein Formular.\n\nSage ihm in klaren Worten, was er vom Altersvorsorgedepot hat.",
+    "ko": "Wer Fachbegriffe erklärt, verliert den Kunden, bevor es um sein Geld geht.\n\nhttps://www.sofortsichtbar.de/zielgruppen/avrg",
+    "video": "/entwicklung/kampagnen/avrg/assets/reels-2/reel-06-du-sagst-er-hoert.mp4",
+    "bild": "/entwicklung/kampagnen/avrg/assets/reels-2/reel-06-du-sagst-er-hoert.jpg",
+    "thumb": "/entwicklung/kampagnen/avrg/assets/redaktionsplan/r06.webp?v=1797159631",
+    "serie": 2
+   },
+   "r7": {
+    "id": "r7",
+    "art": "reel",
+    "nr": 7,
+    "titel": "Erinnere mich später",
+    "li": "Bei vielen deiner Kunden steht die Altersvorsorge seit Jahren auf der Liste. Jedes Jahr wird es wieder verschoben.\n\nDas liegt selten an fehlendem Interesse. Es fehlt ein Anlass und ein klarer erster Schritt.\n\nDie Reform zum Altersvorsorgedepot ist der Anlass. Ein Termin über 30 Minuten ist der erste Schritt, und den bucht dein Kunde mit einem Klick.",
+    "fb": "Viele deiner Kunden verschieben ihre Altersvorsorge seit Jahren.\n\nGib ihnen einen Anlass und einen Termin über 30 Minuten, den sie mit einem Klick buchen.",
+    "ko": "Später ist der Termin, den dein Kunde am häufigsten bucht.\n\nhttps://www.sofortsichtbar.de/zielgruppen/avrg",
+    "video": "/entwicklung/kampagnen/avrg/assets/reels-2/reel-07-erinnere-mich-spaeter.mp4",
+    "bild": "/entwicklung/kampagnen/avrg/assets/reels-2/reel-07-erinnere-mich-spaeter.jpg",
+    "thumb": "/entwicklung/kampagnen/avrg/assets/redaktionsplan/r07.webp?v=1797159632",
+    "serie": 2
+   },
+   "r8": {
+    "id": "r8",
+    "art": "reel",
+    "nr": 8,
+    "titel": "14 Tabs",
+    "li": "Dein Kunde liest gerade Vergleichsportale, Foren und Rechner zum Altersvorsorgedepot. Am Ende hat er viele Tabs offen und mehr Fragen als vorher.\n\nDabei will er nur eins wissen. Betrifft mich das?\n\nDiese Antwort gibst du ihm in 30 Minuten. Mit einer eigenen Seite, auf der er direkt einen Termin bei dir bucht.",
+    "fb": "Dein Kunde sucht in vielen Tabs nach einer Antwort zum Altersvorsorgedepot.\n\nMit deiner eigenen Seite bekommt er sie bei dir, in 30 Minuten.",
+    "ko": "Jeder offene Tab ist ein Berater, der nicht du bist.\n\nhttps://www.sofortsichtbar.de/zielgruppen/avrg",
+    "video": "/entwicklung/kampagnen/avrg/assets/reels-2/reel-08-vierzehn-tabs.mp4",
+    "bild": "/entwicklung/kampagnen/avrg/assets/reels-2/reel-08-vierzehn-tabs.jpg",
+    "thumb": "/entwicklung/kampagnen/avrg/assets/redaktionsplan/r08.webp?v=1797159632",
+    "serie": 2
+   },
+   "r9": {
+    "id": "r9",
+    "art": "reel",
+    "nr": 9,
+    "titel": "Der Schwager",
+    "li": "Über das Altersvorsorgedepot wird gerade in vielen Familien gesprochen. Beim Sonntagskaffee, im Familienchat, am Telefon.\n\nOft hat einer eine schnelle Meinung, und das bist selten du.\n\nDabei kennst du die Familie seit Jahren und hast den Riester-Vertrag damals mit abgeschlossen.\n\nSorge dafür, dass in diesen Gesprächen dein Name fällt. Mit regelmäßigen Beiträgen, Mails an deinen Bestand und einer Seite, die man weiterschicken kann.",
+    "fb": "In vielen Familien wird gerade über die Rente gesprochen, und der Schwager hat eine Meinung.\n\nSorge dafür, dass dein Name fällt, mit Beiträgen, Mails und deiner eigenen Seite.",
+    "ko": "Wenn du nicht im Familienchat vorkommst, berät dort der Schwager.\n\nhttps://www.sofortsichtbar.de/zielgruppen/avrg",
+    "video": "/entwicklung/kampagnen/avrg/assets/reels-2/reel-09-der-schwager.mp4",
+    "bild": "/entwicklung/kampagnen/avrg/assets/reels-2/reel-09-der-schwager.jpg",
+    "thumb": "/entwicklung/kampagnen/avrg/assets/redaktionsplan/r09.webp?v=1797159632",
+    "serie": 2
+   },
+   "r10": {
+    "id": "r10",
+    "art": "reel",
+    "nr": 10,
+    "titel": "Haben Sie Interesse?",
+    "li": "Wer seine Kunden nach Interesse am Altersvorsorgedepot fragt, hört fast immer Nein, danke.\n\nInteresse klingt nach Verkauf, und dein Kunde will sich nicht festlegen.\n\nFrage ihn lieber, ob ihn das neue Depot betrifft. Darauf weiß er keine Antwort, und genau die will er haben.\n\nSo wird aus einem Nein ein Termin über 30 Minuten.",
+    "fb": "Auf die Frage nach Interesse sagt dein Kunde Nein, danke.\n\nFrage ihn, ob ihn das Altersvorsorgedepot betrifft. Dann will er es wissen und bucht einen Termin.",
+    "ko": "Interesse hat keiner, betroffen sind viele.\n\nhttps://www.sofortsichtbar.de/zielgruppen/avrg",
+    "video": "/entwicklung/kampagnen/avrg/assets/reels-2/reel-10-haben-sie-interesse.mp4",
+    "bild": "/entwicklung/kampagnen/avrg/assets/reels-2/reel-10-haben-sie-interesse.jpg",
+    "thumb": "/entwicklung/kampagnen/avrg/assets/redaktionsplan/r10.webp?v=1797159632",
+    "serie": 2
+   },
+   "r11": {
+    "id": "r11",
+    "art": "reel",
+    "nr": 11,
+    "titel": "Visitenkarte",
+    "li": "Wie viele deiner Visitenkarten liegen gerade in Schubladen, Geldbörsen und Handschuhfächern? Die meisten haben eine leere Rückseite.\n\nDrucke dort einen Code darauf, der direkt auf deine Seite zum Altersvorsorgedepot führt.\n\nDein Kunde scannt, liest kurz nach und bucht seinen Termin. Ohne Anruf, ohne Mail, auch Jahre nach dem letzten Gespräch.",
+    "fb": "Die Rückseite deiner Visitenkarte ist meistens leer.\n\nMit einem Code darauf landet dein Kunde auf deiner Seite und bucht direkt einen Termin.",
+    "ko": "Deine Visitenkarte liegt bei hunderten Kunden in der Schublade und wartet auf einen Auftrag.\n\nhttps://www.sofortsichtbar.de/zielgruppen/avrg",
+    "video": "/entwicklung/kampagnen/avrg/assets/reels-2/reel-11-visitenkarte.mp4",
+    "bild": "/entwicklung/kampagnen/avrg/assets/reels-2/reel-11-visitenkarte.jpg",
+    "thumb": "/entwicklung/kampagnen/avrg/assets/redaktionsplan/r11.webp?v=1797159632",
+    "serie": 2
+   },
+   "r12": {
+    "id": "r12",
+    "art": "reel",
+    "nr": 12,
+    "titel": "Drei Mails",
+    "li": "Dein Bestand ist der kürzeste Weg zu Terminen rund um das Altersvorsorgedepot. Viele deiner Kunden haben einen Riester-Vertrag und wissen nicht, was die Reform für sie bedeutet.\n\nDrei Mails reichen, um das zu klären. Die erste fragt, ob es sie betrifft, die zweite erklärt die Folgen für ihren Vertrag, die dritte lässt sie entscheiden.\n\nWer mehr wissen will, bucht über deine Seite direkt einen Termin. Die Mails sind fertig geschrieben, du schickst sie mit deinem Namen.",
+    "fb": "Drei Mails an deinen Bestand, fertig geschrieben und mit deinem Namen.\n\nWer wissen will, ob ihn das Altersvorsorgedepot betrifft, bucht direkt einen Termin bei dir.",
+    "ko": "Deine Bestandskunden warten auf eine Mail von dir, und sie bekommen gerade welche von anderen.\n\nhttps://www.sofortsichtbar.de/zielgruppen/avrg",
+    "video": "/entwicklung/kampagnen/avrg/assets/reels-2/reel-12-drei-mails.mp4",
+    "bild": "/entwicklung/kampagnen/avrg/assets/reels-2/reel-12-drei-mails.jpg",
+    "thumb": "/entwicklung/kampagnen/avrg/assets/redaktionsplan/r12.webp?v=1797159632",
+    "serie": 2
+   },
+   "r13": {
+    "id": "r13",
+    "art": "reel",
+    "nr": 13,
+    "titel": "Wer zuerst schreibt",
+    "li": "Hausbank, Vergleichsportale und Online-Broker schreiben deinen Kunden gerade zum Altersvorsorgedepot. Die Mitteilungen landen auf demselben Handy, auf dem auch deine Nummer gespeichert ist.\n\nWer zuerst schreibt, wird zuerst gefragt.\n\nMit fertigen Mails, Beiträgen und einer eigenen Seite mit Terminwahl bist du vor den anderen da. Dein Kunde kennt dich und bucht lieber bei dir als bei einem Portal.",
+    "fb": "Banken und Portale schreiben deinen Kunden gerade zum Altersvorsorgedepot.\n\nMit fertigen Mails und deiner eigenen Seite bist du vor ihnen da.",
+    "ko": "Dein Kunde hat drei Angebote zum Altersvorsorgedepot bekommen, und keins davon war von dir.\n\nhttps://www.sofortsichtbar.de/zielgruppen/avrg",
+    "video": "/entwicklung/kampagnen/avrg/assets/reels-2/reel-13-wer-zuerst-schreibt.mp4",
+    "bild": "/entwicklung/kampagnen/avrg/assets/reels-2/reel-13-wer-zuerst-schreibt.jpg",
+    "thumb": "/entwicklung/kampagnen/avrg/assets/redaktionsplan/r13.webp?v=1797159632",
+    "serie": 2
    }
   },
-  "stand": "13.12.2026 11:30"
+  "stand": "13.12.2026 12:02"
  }
 }

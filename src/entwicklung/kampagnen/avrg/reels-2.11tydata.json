@@ -1,0 +1,369 @@
+{
+ "reels2": [
+  {
+   "nr": 4,
+   "titel": "22:47",
+   "kern": "Dein Büro hat zu, deine Seite nimmt Termine an. Ein Sperrbildschirm um 22:47 Uhr zeigt, wann deine Kunden wirklich Zeit haben.",
+   "dauer": 18,
+   "datei": "reel-04-22-47.mp4",
+   "datei_ohne": "reel-04-22-47-ohne-stimme.mp4",
+   "poster": "reel-04-22-47.jpg",
+   "sprecher": "Es ist 22 Uhr 47. Dein Büro hat seit Stunden zu, und deine Seite nimmt trotzdem Termine an. Deine Kunden buchen, wann es ihnen passt. Abends, früh am Morgen oder am Sonntag. Deine AVRG-Vertriebsstrecke, fertig eingerichtet für dich.",
+   "li": "Wann hat dein Kunde Zeit, sich um seine Altersvorsorge zu kümmern? Selten zwischen neun und fünf.\n\nEr sitzt abends auf dem Sofa, liest etwas über das neue Altersvorsorgedepot und will wissen, ob ihn das betrifft. Dein Telefon ist dann aus.\n\nMit einer eigenen Seite und Terminwahl bucht er genau in diesem Moment. Morgens findest du den Termin in deinem Kalender.",
+   "fb": "Dein Kunde denkt abends über seine Altersvorsorge nach, und dein Büro hat zu.\n\nMit deiner eigenen Seite und Terminwahl bucht er trotzdem, wann es ihm passt.",
+   "ko": "Die meisten Termine entstehen nach Feierabend, nur meistens bei jemand anderem.",
+   "stil": "Sperrbildschirm bei Nacht",
+   "ablauf": [
+    [
+     "0–4&nbsp;s",
+     "Sperrbildschirm bei Nacht, die Uhr springt von 22:44 auf 22:47. Oben fällt „Neuer Termin gebucht“ herein.",
+     "Ticken bei jeder Minute, dann der Mitteilungston"
+    ],
+    [
+     "4–8&nbsp;s",
+     "Unter der Mitteilung erscheint „Dein Büro hat zu. Deine Seite nimmt Termine an.“",
+     "Ruhiger Klangteppich"
+    ],
+    [
+     "8–13&nbsp;s",
+     "Die Uhr weicht, drei weitere Buchungen kommen dazu, Mittwoch um 06:48, Samstag um 13:05 und Sonntag um 19:12.",
+     "Drei leise Mitteilungstöne"
+    ],
+    [
+     "13–18&nbsp;s",
+     "Schlussbild „Gebucht, auch um 22:47.“ mit Adresse.",
+     "Schlag, Musik läuft aus"
+    ]
+   ],
+   "v": 1
+  },
+  {
+   "nr": 5,
+   "titel": "Mail-Pingpong",
+   "kern": "Ein Klick statt sieben Mails. Erst geht die Terminabsprache hin und her, dann wählt der Kunde selbst.",
+   "dauer": 15,
+   "datei": "reel-05-mail-pingpong.mp4",
+   "datei_ohne": "reel-05-mail-pingpong-ohne-stimme.mp4",
+   "poster": "reel-05-mail-pingpong.jpg",
+   "sprecher": "Sieben Mails, und noch immer kein Termin. Oder dein Kunde wählt selbst. Ein Klick, und schon steht der Termin in deinem Kalender. Deine AVRG-Vertriebsstrecke, mit Terminwahl auf deiner Seite.",
+   "li": "Du kennst diese Mails zur Terminabsprache. Dienstag geht nicht, Mittwoch auch nicht, und am Donnerstag nur nachmittags.\n\nJede Runde kostet einen Tag, und mit jedem Tag sinkt die Lust deines Kunden auf das Gespräch.\n\nGib ihm die Wahl. Er sieht deine freien Zeiten, klickt einmal, und der Termin steht.\n\nDas spart dir die Mails und ihm die Geduld.",
+   "fb": "Sieben Mails für einen einzigen Termin kosten dich Tage.\n\nMit Terminwahl auf deiner eigenen Seite bucht dein Kunde mit einem Klick.",
+   "ko": "Jede Mail mehr ist eine Chance für deinen Kunden, es sich anders zu überlegen.",
+   "stil": "Schrift und Oberfläche",
+   "ablauf": [
+    [
+     "0–5&nbsp;s",
+     "Mails fliegen hin und her, von Dienstag über Mittwoch bis nur nachmittags. Oben zählt eine große Zahl bis sieben.",
+     "Sendegeräusch bei jeder Mail, immer schneller"
+    ],
+    [
+     "5–10&nbsp;s",
+     "„Oder er wählt selbst.“ Terminwahl mit Tagen und Uhrzeiten, ein Tipp auf 16:30 Uhr, dann „Gebucht.“",
+     "Tippen, heller Bestätigungston"
+    ],
+    [
+     "10–15&nbsp;s",
+     "Schlussbild „Ein Klick statt sieben Mails.“ mit Adresse.",
+     "Schlag, Musik läuft aus"
+    ]
+   ],
+   "v": 1
+  },
+  {
+   "nr": 6,
+   "titel": "Du sagst, er hört",
+   "kern": "Sage ihm, was er davon hat. Fachbegriffe kippen um und zeigen, was beim Kunden ankommt.",
+   "dauer": 17,
+   "datei": "reel-06-du-sagst-er-hoert.mp4",
+   "datei_ohne": "reel-06-du-sagst-er-hoert-ohne-stimme.mp4",
+   "poster": "reel-06-du-sagst-er-hoert.jpg",
+   "sprecher": "Du sagst Förderung, und er hört Formular. Du sagst Zulage, und er hört Antrag. Du sagst Günstigerprüfung, und er hört Steuerkram. Er will nur wissen, was er davon hat. Also sage es ihm. Deine AVRG-Vertriebsstrecke, in klaren Worten für deine Kunden.",
+   "li": "Förderung klingt für dich nach Geld vom Staat. Dein Kunde denkt an Formulare.\n\nZulage, Günstigerprüfung, Förderquote. Jeder dieser Fachbegriffe ist ein Grund, das Gespräch auf später zu schieben.\n\nDein Kunde will wissen, was am Ende für ihn übrig bleibt. Wenn du ihm das in seinen Worten sagst, hört er zu.",
+   "fb": "Für dich ist es Förderung, für deinen Kunden ein Formular.\n\nSage ihm in klaren Worten, was er vom Altersvorsorgedepot hat.",
+   "ko": "Wer Fachbegriffe erklärt, verliert den Kunden, bevor es um sein Geld geht.",
+   "stil": "Schrift auf den Beat",
+   "ablauf": [
+    [
+     "0–3&nbsp;s",
+     "„Du sagst Förderung.“ Das Wort kippt um, und es heißt „Er hört Formular.“",
+     "Wusch beim Umkippen"
+    ],
+    [
+     "3–5&nbsp;s",
+     "Zulage kippt zu Antrag.",
+     "Wusch"
+    ],
+    [
+     "5–8&nbsp;s",
+     "Günstigerprüfung kippt zu Steuerkram.",
+     "Wusch"
+    ],
+    [
+     "8–12&nbsp;s",
+     "Auf Schwarz steht „Er will nur wissen“ und groß „Was habe ich davon?“",
+     "Dumpfer Schlag, Beat läuft weiter"
+    ],
+    [
+     "12–17&nbsp;s",
+     "Schlussbild „Sage ihm, was er davon hat.“ mit Adresse.",
+     "Schlag, Musik läuft aus"
+    ]
+   ],
+   "v": 1
+  },
+  {
+   "nr": 7,
+   "titel": "Erinnere mich später",
+   "kern": "Mache aus später einen Termin. Dieselbe Erinnerung wird Jahr für Jahr verschoben, bis ein Termin daraus wird.",
+   "dauer": 18,
+   "datei": "reel-07-erinnere-mich-spaeter.mp4",
+   "datei_ohne": "reel-07-erinnere-mich-spaeter-ohne-stimme.mp4",
+   "poster": "reel-07-erinnere-mich-spaeter.jpg",
+   "sprecher": "Altersvorsorge regeln? Erinnere mich später. Dein Kunde schiebt das seit Jahren vor sich her. Mache aus später einen Termin. 30 Minuten, und er weiß, ob ihn das betrifft. Deine AVRG-Vertriebsstrecke, fertig eingerichtet für dich.",
+   "li": "Bei vielen deiner Kunden steht die Altersvorsorge seit Jahren auf der Liste. Jedes Jahr wird es wieder verschoben.\n\nDas liegt selten an fehlendem Interesse. Es fehlt ein Anlass und ein klarer erster Schritt.\n\nDie Reform zum Altersvorsorgedepot ist der Anlass. Ein Termin über 30 Minuten ist der erste Schritt, und den bucht dein Kunde mit einem Klick.",
+   "fb": "Viele deiner Kunden verschieben ihre Altersvorsorge seit Jahren.\n\nGib ihnen einen Anlass und einen Termin über 30 Minuten, den sie mit einem Klick buchen.",
+   "ko": "Später ist der Termin, den dein Kunde am häufigsten bucht.",
+   "stil": "Oberfläche mit Jahreszahl",
+   "ablauf": [
+    [
+     "0–5&nbsp;s",
+     "Erinnerung „Altersvorsorge regeln“. Ein Tipp auf „Erinnere mich später“, die Jahreszahl springt von 2019 bis 2026.",
+     "Tippen bei jedem Jahr, immer schneller"
+    ],
+    [
+     "5–8&nbsp;s",
+     "Auf Schwarz steht „Seit 2019 später.“",
+     "Musik setzt aus"
+    ],
+    [
+     "8–13&nbsp;s",
+     "„Mache aus später einen Termin.“ Der Knopf heißt jetzt „Termin wählen“, ein Tipp, dann „Gebucht.“",
+     "Tippen, Bestätigungston"
+    ],
+    [
+     "13–18&nbsp;s",
+     "Schlussbild „Aus später wird ein Termin.“ mit Adresse.",
+     "Schlag, Musik läuft aus"
+    ]
+   ],
+   "v": 1
+  },
+  {
+   "nr": 8,
+   "titel": "14 Tabs",
+   "kern": "So sucht dein Kunde heute, in 14 Tabs und ohne Antwort. Eine Seite mit Terminwahl beantwortet die eine Frage.",
+   "dauer": 17,
+   "datei": "reel-08-vierzehn-tabs.mp4",
+   "datei_ohne": "reel-08-vierzehn-tabs-ohne-stimme.mp4",
+   "poster": "reel-08-vierzehn-tabs.jpg",
+   "sprecher": "So informiert sich dein Kunde gerade über das Altersvorsorgedepot. 14 Tabs, und keine Antwort. Dabei will er nur wissen, ob ihn das betrifft. Gib ihm die Antwort in 30 Minuten. Deine AVRG-Vertriebsstrecke, fertig eingerichtet für dich.",
+   "li": "Dein Kunde liest gerade Vergleichsportale, Foren und Rechner zum Altersvorsorgedepot. Am Ende hat er viele Tabs offen und mehr Fragen als vorher.\n\nDabei will er nur eins wissen. Betrifft mich das?\n\nDiese Antwort gibst du ihm in 30 Minuten. Mit einer eigenen Seite, auf der er direkt einen Termin bei dir bucht.",
+   "fb": "Dein Kunde sucht in vielen Tabs nach einer Antwort zum Altersvorsorgedepot.\n\nMit deiner eigenen Seite bekommt er sie bei dir, in 30 Minuten.",
+   "ko": "Jeder offene Tab ist ein Berater, der nicht du bist.",
+   "stil": "Browser-Aufnahme",
+   "ablauf": [
+    [
+     "0–4&nbsp;s",
+     "Ein Browser, Tabs öffnen sich bis 14: Riester kündigen, Zulage berechnen, ETF oder Versicherung. Unten zählt „14 Tabs offen.“",
+     "Klicken bei jedem Tab"
+    ],
+    [
+     "4–7&nbsp;s",
+     "Alle Tabs schließen sich, die Seite ist leer. „Und keine Antwort.“",
+     "Wusch, kurzes Klicken"
+    ],
+    [
+     "7–12&nbsp;s",
+     "Ein Tab bleibt mit „Betrifft mich das? Die Antwort in 30 Minuten.“ Tipp auf „Termin wählen“, dann „Gebucht.“",
+     "Tippen, Bestätigungston"
+    ],
+    [
+     "12–17&nbsp;s",
+     "Schlussbild „Eine Seite statt 14 Tabs.“ mit Adresse.",
+     "Schlag, Musik läuft aus"
+    ]
+   ],
+   "v": 1
+  },
+  {
+   "nr": 9,
+   "titel": "Der Schwager",
+   "kern": "Sorge dafür, dass dein Name fällt. Im Familienchat rät der Schwager zur App, bis jemand an dich denkt.",
+   "dauer": 19,
+   "datei": "reel-09-der-schwager.mp4",
+   "datei_ohne": "reel-09-der-schwager-ohne-stimme.mp4",
+   "poster": "reel-09-der-schwager.jpg",
+   "sprecher": "Im Familienchat geht es um die Rente. Und der Schwager rät zu einer App. Dabei kennst du die Familie seit Jahren, und den Riester-Vertrag von 2009 auch. Sorge dafür, dass dein Name fällt, bevor der Schwager sich meldet. Deine AVRG-Vertriebsstrecke. Beiträge, Mails und deine eigene Seite.",
+   "li": "Über das Altersvorsorgedepot wird gerade in vielen Familien gesprochen. Beim Sonntagskaffee, im Familienchat, am Telefon.\n\nOft hat einer eine schnelle Meinung, und das bist selten du.\n\nDabei kennst du die Familie seit Jahren und hast den Riester-Vertrag damals mit abgeschlossen.\n\nSorge dafür, dass in diesen Gesprächen dein Name fällt. Mit regelmäßigen Beiträgen, Mails an deinen Bestand und einer Seite, die man weiterschicken kann.",
+   "fb": "In vielen Familien wird gerade über die Rente gesprochen, und der Schwager hat eine Meinung.\n\nSorge dafür, dass dein Name fällt, mit Beiträgen, Mails und deiner eigenen Seite.",
+   "ko": "Wenn du nicht im Familienchat vorkommst, berät dort der Schwager.",
+   "stil": "Familienchat",
+   "ablauf": [
+    [
+     "0–5&nbsp;s",
+     "Familienchat. Mama fragt nach der Rentenreform, der Schwager tippt und rät zur App.",
+     "Nachrichtenton"
+    ],
+    [
+     "5–9&nbsp;s",
+     "Auf Schwarz steht „Wer kennt die Familie? Du.“ und darunter „Und du kennst auch den Riester-Vertrag von 2009.“",
+     "Zwei dumpfe Schläge"
+    ],
+    [
+     "9–14&nbsp;s",
+     "Im Chat schreibt Anna „Wir haben doch Herrn Kaya.“ Sie teilt seine Seite, Mama bucht.",
+     "Drei Nachrichtentöne"
+    ],
+    [
+     "14–19&nbsp;s",
+     "Schlussbild „Sorge dafür, dass dein Name fällt.“ mit Adresse.",
+     "Schlag, Musik läuft aus"
+    ]
+   ],
+   "v": 1
+  },
+  {
+   "nr": 10,
+   "titel": "Haben Sie Interesse?",
+   "kern": "Frage, ob es ihn betrifft. Bei derselben Sache bringt die eine Frage ein Nein und die andere einen Termin.",
+   "dauer": 18,
+   "datei": "reel-10-haben-sie-interesse.mp4",
+   "datei_ohne": "reel-10-haben-sie-interesse-ohne-stimme.mp4",
+   "poster": "reel-10-haben-sie-interesse.jpg",
+   "sprecher": "Haben Sie Interesse am neuen Altersvorsorgedepot? Und jetzt stellst du ihm eine andere Frage. Betrifft Sie das neue Altersvorsorgedepot? Jetzt will er es wissen, und er bucht 30 Minuten bei dir. Deine AVRG-Vertriebsstrecke, mit den passenden Fragen.",
+   "li": "Wer seine Kunden nach Interesse am Altersvorsorgedepot fragt, hört fast immer Nein, danke.\n\nInteresse klingt nach Verkauf, und dein Kunde will sich nicht festlegen.\n\nFrage ihn lieber, ob ihn das neue Depot betrifft. Darauf weiß er keine Antwort, und genau die will er haben.\n\nSo wird aus einem Nein ein Termin über 30 Minuten.",
+   "fb": "Auf die Frage nach Interesse sagt dein Kunde Nein, danke.\n\nFrage ihn, ob ihn das Altersvorsorgedepot betrifft. Dann will er es wissen und bucht einen Termin.",
+   "ko": "Interesse hat keiner, betroffen sind viele.",
+   "stil": "Schrift auf Schwarz",
+   "ablauf": [
+    [
+     "0–4&nbsp;s",
+     "„Haben Sie Interesse?“ Die Antwort kommt grau, „Nein, danke.“",
+     "Musik bricht ab, dumpfer Schlag"
+    ],
+    [
+     "4–9&nbsp;s",
+     "„Besser fragst du so“, darunter groß „Betrifft Sie das?“",
+     "Wusch, Musik kommt zurück"
+    ],
+    [
+     "9–13&nbsp;s",
+     "Jetzt antwortet er „Weiß ich nicht. Wie finde ich das raus?“ Danach fällt „Neuer Termin gebucht“ herein.",
+     "Bestätigungston"
+    ],
+    [
+     "13–18&nbsp;s",
+     "Schlussbild „Frage, ob es ihn betrifft.“ mit Adresse.",
+     "Schlag, Musik läuft aus"
+    ]
+   ],
+   "v": 1
+  },
+  {
+   "nr": 11,
+   "titel": "Visitenkarte",
+   "kern": "Aus der Karte wird ein Termin. Die Rückseite der Visitenkarte trägt einen Code, der auf deine Seite mit Terminwahl führt.",
+   "dauer": 17,
+   "datei": "reel-11-visitenkarte.mp4",
+   "datei_ohne": "reel-11-visitenkarte-ohne-stimme.mp4",
+   "poster": "reel-11-visitenkarte.jpg",
+   "sprecher": "Deine Visitenkarte hat eine Rückseite. Nutze sie. Dein Kunde scannt den Code und landet auf deiner eigenen Seite. Dort bucht er seinen Termin, ohne Anruf und ohne Mail. Deine AVRG-Vertriebsstrecke, fertig eingerichtet für dich.",
+   "li": "Wie viele deiner Visitenkarten liegen gerade in Schubladen, Geldbörsen und Handschuhfächern? Die meisten haben eine leere Rückseite.\n\nDrucke dort einen Code darauf, der direkt auf deine Seite zum Altersvorsorgedepot führt.\n\nDein Kunde scannt, liest kurz nach und bucht seinen Termin. Ohne Anruf, ohne Mail, auch Jahre nach dem letzten Gespräch.",
+   "fb": "Die Rückseite deiner Visitenkarte ist meistens leer.\n\nMit einem Code darauf landet dein Kunde auf deiner Seite und bucht direkt einen Termin.",
+   "ko": "Deine Visitenkarte liegt bei hunderten Kunden in der Schublade und wartet auf einen Auftrag.",
+   "stil": "Gegenstand in 3D",
+   "ablauf": [
+    [
+     "0–4&nbsp;s",
+     "Eine Visitenkarte dreht sich. Auf der Rückseite stehen ein Code und „Betrifft Sie das neue Altersvorsorgedepot?“",
+     "Wusch beim Umdrehen"
+    ],
+    [
+     "4–8&nbsp;s",
+     "Ein Handy fährt hoch und scannt den Code, die Landingpage öffnet sich.",
+     "Wusch, Klick beim Scannen"
+    ],
+    [
+     "8–12&nbsp;s",
+     "„Er scannt den Code und bucht seinen Termin.“ Oben kommt „Neuer Termin gebucht“.",
+     "Mitteilungston"
+    ],
+    [
+     "12–17&nbsp;s",
+     "Schlussbild mit den Worten Gescannt und Gebucht, darunter die Adresse.",
+     "Schlag, Musik läuft aus"
+    ]
+   ],
+   "v": 1
+  },
+  {
+   "nr": 12,
+   "titel": "Drei Mails",
+   "kern": "Drei Mails an deine Bestandskunden, fertig geschrieben. Wer es wissen will, bucht direkt einen Termin.",
+   "dauer": 15,
+   "datei": "reel-12-drei-mails.mp4",
+   "datei_ohne": "reel-12-drei-mails-ohne-stimme.mp4",
+   "poster": "reel-12-drei-mails.jpg",
+   "sprecher": "Drei Mails an deine Bestandskunden, fertig geschrieben und mit deinem Namen. Wer wissen will, ob ihn das betrifft, bucht direkt einen Termin bei dir. Deine AVRG-Vertriebsstrecke. Mails, Beiträge und deine eigene Seite.",
+   "li": "Dein Bestand ist der kürzeste Weg zu Terminen rund um das Altersvorsorgedepot. Viele deiner Kunden haben einen Riester-Vertrag und wissen nicht, was die Reform für sie bedeutet.\n\nDrei Mails reichen, um das zu klären. Die erste fragt, ob es sie betrifft, die zweite erklärt die Folgen für ihren Vertrag, die dritte lässt sie entscheiden.\n\nWer mehr wissen will, bucht über deine Seite direkt einen Termin. Die Mails sind fertig geschrieben, du schickst sie mit deinem Namen.",
+   "fb": "Drei Mails an deinen Bestand, fertig geschrieben und mit deinem Namen.\n\nWer wissen will, ob ihn das Altersvorsorgedepot betrifft, bucht direkt einen Termin bei dir.",
+   "ko": "Deine Bestandskunden warten auf eine Mail von dir, und sie bekommen gerade welche von anderen.",
+   "stil": "Posteingang und Kalender",
+   "ablauf": [
+    [
+     "0–5&nbsp;s",
+     "Ein Posteingang. Drei Mails der Agentur kommen nacheinander an, „Betrifft Sie das?“, „Ihr Riester-Vertrag und die Reform“, „Mitnehmen oder abhaken?“",
+     "Leiser Mitteilungston bei jeder Mail"
+    ],
+    [
+     "5–10&nbsp;s",
+     "„Wer es wissen will, bucht direkt einen Termin.“ Eine Kalenderwoche füllt sich mit Terminen.",
+     "Kurzes Ploppen bei jedem Termin"
+    ],
+    [
+     "10–15&nbsp;s",
+     "Schlussbild „Drei Mails, fertig geschrieben.“ mit Adresse.",
+     "Schlag, Musik läuft aus"
+    ]
+   ],
+   "v": 1
+  },
+  {
+   "nr": 13,
+   "titel": "Wer zuerst schreibt",
+   "kern": "Schreibe ihm zuerst. Dein Kunde bekommt Post zum Altersvorsorgedepot von Banken, Portalen und Brokern. Wer zuerst schreibt, bekommt den Termin.",
+   "dauer": 18,
+   "datei": "reel-13-wer-zuerst-schreibt.mp4",
+   "datei_ohne": "reel-13-wer-zuerst-schreibt-ohne-stimme.mp4",
+   "poster": "reel-13-wer-zuerst-schreibt.jpg",
+   "sprecher": "Dein Kunde bekommt gerade Post zum Altersvorsorgedepot. Von allen, nur von dir nicht. Wer zuerst schreibt, bekommt den Termin. Mit fertigen Mails und Postings bist du der Erste, der ihm schreibt. Deine AVRG-Vertriebsstrecke, fertig eingerichtet für dich.",
+   "li": "Hausbank, Vergleichsportale und Online-Broker schreiben deinen Kunden gerade zum Altersvorsorgedepot. Die Mitteilungen landen auf demselben Handy, auf dem auch deine Nummer gespeichert ist.\n\nWer zuerst schreibt, wird zuerst gefragt.\n\nMit fertigen Mails, Beiträgen und einer eigenen Seite mit Terminwahl bist du vor den anderen da. Dein Kunde kennt dich und bucht lieber bei dir als bei einem Portal.",
+   "fb": "Banken und Portale schreiben deinen Kunden gerade zum Altersvorsorgedepot.\n\nMit fertigen Mails und deiner eigenen Seite bist du vor ihnen da.",
+   "ko": "Dein Kunde hat drei Angebote zum Altersvorsorgedepot bekommen, und keins davon war von dir.",
+   "stil": "Mitteilungen",
+   "ablauf": [
+    [
+     "0–5&nbsp;s",
+     "„Dein Kunde bekommt Post von allen anderen.“ Mitteilungen von Hausbank, Vergleichsportal und Online-Broker. Darunter ein leeres Feld mit „Deine Agentur. Nichts.“",
+     "Mitteilungstöne, dann ein dumpfer Schlag, das Feld wackelt"
+    ],
+    [
+     "5–8&nbsp;s",
+     "Auf Schwarz steht „Wer zuerst schreibt, bekommt den Termin.“",
+     "Musik setzt aus"
+    ],
+    [
+     "8–13&nbsp;s",
+     "Die Mitteilung der eigenen Agentur steht oben, die anderen werden blass. Danach kommt „Neuer Termin gebucht“.",
+     "Mitteilungston, Bestätigungston"
+    ],
+    [
+     "13–18&nbsp;s",
+     "Schlussbild „Schreibe ihm zuerst.“ mit Adresse.",
+     "Schlag, Musik läuft aus"
+    ]
+   ],
+   "v": 1
+  }
+ ]
+}
