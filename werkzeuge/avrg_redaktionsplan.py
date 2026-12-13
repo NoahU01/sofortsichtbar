@@ -81,21 +81,60 @@ for i in range(13):
 for i in range(3):
     t = dt.date(2026, 12, 27) + dt.timedelta(days=i)
     setze(t.isoformat(), f"r{(i) % 3 + 1}", f"r{(i + 1) % 3 + 1}", f"r{(i + 2) % 3 + 1}", "buffer")
-# Vorschlag ab 30.12.: Serie 2 in Reihenfolge, Reels dazwischen (zwei pro Woche), Facebook +3, Instagram +5 Tage versetzt
-FOLGE = []
-REELS = [k for k in sorted((k for k in B if k.startswith("r")), key=lambda k: B[k]["nr"]) if B[k]["nr"] >= 4] + ["r1", "r2", "r3"]
+# Vorschlag ab 30.12. (Daniel, 13.12.2026): Serie 2 mit den zehn neuen Reels dazwischen (bis sie aufgebraucht sind zwei je Woche). Facebook und Instagram laufen um ein und
+# zwei Drittel der Folge versetzt, damit die Kanäle in einer Woche verschiedene Themen zeigen. Reel und Posting mit demselben
+# Gedanken (ZWILLING) liegen auf keinem Kanal näher als eine Woche beieinander.
+import itertools, random
+ZWILLING = {"r4": "p37", "r5": "p46", "r6": "p38", "r7": "p50", "r8": "p45", "r9": "p41", "r10": "p64", "r11": "p54", "r12": "p59", "r13": "p39",
+            "r1": "p2", "r2": "p8", "r3": "p7"}
 posts = [f"p{n}" for n in range(36, 71)]
-ri = 0
-while posts:
+REELS = [k for k in B if k.startswith("r") and B[k]["nr"] >= 4]   # Reels 1–3 liefen 27.–29.12., diese Runde nur die neuen
+schablone = []
+pi = 0
+while pi < len(posts):
     for slot in range(7):
-        if slot in (2, 5) and ri < len(REELS):
-            FOLGE.append(REELS[ri]); ri += 1
-        elif posts:
-            FOLGE.append(posts.pop(0))
-n = len(FOLGE)
+        if slot in (2, 5) and len([x for x in schablone if x == "R"]) < len(REELS): schablone.append("R")
+        elif pi < len(posts): schablone.append("P"); pi += 1
+n = len(schablone); VERSATZ = (0, n // 3, 2 * n // 3)
+def folge_aus(reihe, pz):
+    it = iter(reihe); ip = iter(pz)
+    return [next(it) if x == "R" else next(ip) for x in schablone]
+def abstand(f):
+    pos = {k: i for i, k in enumerate(f)}; m = 99
+    for r, pz in ZWILLING.items():
+        if r not in pos or pz not in pos: continue
+        for a in VERSATZ:
+            for b in VERSATZ:
+                d = ((pos[r] - a) - (pos[pz] - b)) % n; m = min(m, d, n - d)
+    return m
+# Suche: Reels und Postings tauschen (Posting 36 bleibt der Auftakt), bis Zwillinge möglichst weit auseinander liegen
+rnd = random.Random(13122026); r = REELS[:]; pz = posts[:]
+best = (abstand(folge_aus(r, pz)), r[:], pz[:])
+for _ in range(60000):
+    r2, p2 = best[1][:], best[2][:]
+    if rnd.random() < .5: i, j = rnd.sample(range(len(r2)), 2); r2[i], r2[j] = r2[j], r2[i]
+    else: i, j = rnd.sample(range(1, len(p2)), 2); p2[i], p2[j] = p2[j], p2[i]
+    a = abstand(folge_aus(r2, p2))
+    if a >= best[0]: best = (a, r2, p2)
+best = (best[0], folge_aus(best[1], best[2]))
+FOLGE = best[1]
+print("kleinster Abstand Zwillinge (Tage):", best[0])
 for i in range(n):
     t = dt.date(2026, 12, 30) + dt.timedelta(days=i)
-    setze(t.isoformat(), FOLGE[i], FOLGE[(i + 3) % n], FOLGE[(i + 5) % n], "offen")
+    setze(t.isoformat(), FOLGE[(i + VERSATZ[0]) % n], FOLGE[(i + VERSATZ[1]) % n], FOLGE[(i + VERSATZ[2]) % n], "offen")
+
+# ---------- Uhrzeiten ----------
+# Bis 29.12. feste Plätze in Buffer. Ab 30.12. (Daniel, 13.12.2026): Varianz, ungerade Minuten (nie :00/:15/:30/:45),
+# LinkedIn bleibt morgens, Facebook mittags, Instagram abends; am Wochenende etwas später.
+FENSTER = {"li": ((7, 5, 9, 25), (8, 50, 10, 40)), "fb": ((11, 20, 13, 10), (10, 5, 12, 20)), "ig": ((18, 20, 20, 40), (10, 35, 12, 50))}
+def uhrzeit(d, c):
+    if d < dt.date(2026, 12, 30): return ZEIT[c][1 if d.weekday() >= 5 else 0]
+    h1, m1, h2, m2 = FENSTER[c][1 if d.weekday() >= 5 else 0]
+    r = random.Random(f"{d.isoformat()}-{c}")
+    while True:
+        m = r.randint(h1 * 60 + m1, h2 * 60 + m2)
+        alt = [int(x.split(":")[0]) * 60 + int(x.split(":")[1]) for x in ZEIT[c]]
+        if m % 15 and all(abs(m - a) > 5 for a in alt): return f"{m // 60}:{m % 60:02d}"
 
 # ---------- Wochen ----------
 heute = dt.date.today()
@@ -111,7 +150,7 @@ for w in sorted(wochen):
         d = w + dt.timedelta(days=i); k = d.isoformat(); e = TAGE.get(k)
         we = d.weekday() >= 5
         tage.append(dict(datum=f"{WT[i]} {d:%d.%m.}", leer=not e, status=e["status"] if e else None,
-                         kanaele=[dict(k=c, name={"li": "LinkedIn", "fb": "Facebook", "ig": "Instagram"}[c], zeit=ZEIT[c][1 if we else 0], id=e[c]) for c in ("li", "fb", "ig")] if e else []))
+                         kanaele=[dict(k=c, name={"li": "LinkedIn", "fb": "Facebook", "ig": "Instagram"}[c], zeit=uhrzeit(d, c), id=e[c]) for c in ("li", "fb", "ig")] if e else []))
     alle = [x["status"] for x in tage if not x["leer"]]
     kw = w.isocalendar()[1]
     eintrag = dict(kw=f"KW {kw}", spanne=f"{w:%d.%m.}–{w + dt.timedelta(days=6):%d.%m.}", jahr=w.year, tage=tage)
