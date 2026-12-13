@@ -1,0 +1,25 @@
+{#- 68 Unscharf: Website-Kopf, der übliche Satz verschwommen, der klare Satz gestochen scharf. -#}
+<style>
+.m-unscharf .m-k .bw__v{display:block}
+.m-unscharf__fenster{position:absolute;left:7cqi;right:7cqi;top:38cqi;bottom:8cqi;border-radius:3.4cqi;overflow:hidden;background:#fff;color:var(--tinte);box-shadow:0 5cqi 12cqi -3cqi rgba(20,0,50,.5)}
+.m-unscharf__leiste{display:flex;align-items:center;gap:1.4cqi;height:8cqi;padding:0 3.4cqi;background:#f0f0f3}
+.m-unscharf__leiste i{width:2.2cqi;height:2.2cqi;border-radius:50%;background:#d1d1d6}
+.m-unscharf__adresse{flex:1;margin-left:3cqi;margin-right:9cqi;height:4.6cqi;border-radius:1.4cqi;background:#fff;display:grid;place-items:center;font:400 2.4cqi/1 "BW Inter",sans-serif;color:var(--grau)}
+.m-unscharf__nav{display:flex;align-items:center;gap:3cqi;padding:4cqi 5.4cqi 0}
+.m-unscharf__nav b{display:flex;align-items:center;gap:1.8cqi;margin-right:auto;font:600 2.8cqi/1 "BW Inter",sans-serif}
+.m-unscharf__nav b i{width:4cqi;height:4cqi;border-radius:1.1cqi;background:linear-gradient(135deg,#0b9fbd,#8613a1)}
+.m-unscharf__nav span{width:8cqi;height:1.4cqi;border-radius:1cqi;background:#e5e5ea}
+.m-unscharf__alt{margin:8cqi 5.4cqi 0;font:700 6.4cqi/1.05 "BW Tight",sans-serif;letter-spacing:-.03em;color:#8e8e96;filter:blur(.75cqi)}
+.m-unscharf__neu{position:absolute;left:5.4cqi;right:5.4cqi;bottom:6cqi;margin:0;padding-top:5cqi;border-top:.3cqi solid #ececf0;font:700 6.6cqi/1.04 "BW Tight",sans-serif;letter-spacing:-.03em}
+.m-unscharf__neu span{display:block;background:linear-gradient(100deg,#0b9fbd,#8613a1);-webkit-background-clip:text;background-clip:text;color:transparent}
+</style>
+<div class="po m m--tief m-unscharf" aria-label="Posting {{ x.nr }}">
+  <h3 class="m-k">{{ H | safe }}</h3>
+  <div class="m-unscharf__fenster" aria-hidden="true">
+    <div class="m-unscharf__leiste"><i></i><i></i><i></i><span class="m-unscharf__adresse">deine-agentur.de</span></div>
+    <div class="m-unscharf__nav"><b><i></i>Deine Agentur</b><span></span><span></span><span></span></div>
+    <p class="m-unscharf__alt">{{ D.unscharf }}</p>
+    {%- set t = D.scharf.split(", ") %}
+    <p class="m-unscharf__neu">{{ t[0] }}, <span>{{ t[1] }}</span></p>
+  </div>
+</div>

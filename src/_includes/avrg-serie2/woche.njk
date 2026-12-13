@@ -1,0 +1,31 @@
+{#- 69 Woche: Wochenplan Montag bis Sonntag, je Tag ein kleines Posting-Vorschaubild mit Häkchen „Geplant“. -#}
+<style>
+.m-woche .m-k .bw__v{display:block}
+.m-woche__plan{position:absolute;left:7cqi;right:7cqi;top:36cqi;bottom:7cqi;padding:1cqi 4.4cqi;border-radius:4cqi;background:#fff;color:var(--tinte);box-shadow:0 0 0 .3cqi rgba(29,29,31,.05),0 4cqi 10cqi -4cqi rgba(20,0,60,.3);display:grid;grid-template-rows:repeat(7,1fr)}
+.m-woche__tag{display:grid;grid-template-columns:8cqi 8cqi 1fr auto;align-items:center;column-gap:3.4cqi;border-bottom:.25cqi solid #ececf0}
+.m-woche__tag:last-child{border-bottom:0}
+.m-woche__tag > b{font:700 4cqi/1 "BW Tight",sans-serif;letter-spacing:-.02em}
+.m-woche__bild{position:relative;width:8cqi;height:10cqi;border-radius:1cqi;overflow:hidden;background:linear-gradient(150deg,#0b9fbd,#8613a1)}
+.m-woche__bild::before{content:"";position:absolute;left:1.1cqi;top:1.3cqi;width:5cqi;height:1cqi;border-radius:.4cqi;background:#fff;box-shadow:0 1.6cqi 0 -.05cqi #fff}
+.m-woche__bild::after{content:"";position:absolute;left:1.1cqi;right:1.1cqi;bottom:1.2cqi;height:3.4cqi;border-radius:.6cqi;background:rgba(255,255,255,.85)}
+.m-woche__bild--schwarz{background:#111}
+.m-woche__bild--schwarz::after{background:linear-gradient(100deg,#12c4ec,#a93fe8)}
+.m-woche__bild--hell{background:#ecebf4}
+.m-woche__bild--hell::before{background:#1d1d1f;box-shadow:0 1.6cqi 0 -.05cqi #1d1d1f}
+.m-woche__bild--hell::after{background:#fff;box-shadow:0 0 0 .2cqi #dcdce4}
+.m-woche__zeilen{display:grid;gap:1.3cqi}
+.m-woche__zeilen i{display:block;height:1.4cqi;border-radius:1cqi;background:#e8e8ed}
+.m-woche__zeilen i + i{width:64%}
+.m-woche__ok{display:flex;align-items:center;gap:1.4cqi;font:600 2.8cqi/1 "BW Inter",sans-serif;color:#3a3a3c}
+.m-woche__ok i{display:grid;place-items:center;width:4.6cqi;height:4.6cqi;border-radius:50%;background:linear-gradient(135deg,#0b9fbd,#8613a1)}
+.m-woche__ok svg{width:2.8cqi;height:2.8cqi;color:#fff}
+</style>
+<div class="po m m--hellmesh m-woche" aria-label="Posting {{ x.nr }}">
+  <h3 class="m-k">{{ H | safe }}</h3>
+  {%- set stile = ["", "--schwarz", "--hell", "", "--schwarz", "--hell", ""] %}
+  <div class="m-woche__plan" aria-hidden="true">
+    {%- for t in D.tage %}
+    <div class="m-woche__tag"><b>{{ t }}</b><i class="m-woche__bild{% if stile[loop.index0] %} m-woche__bild{{ stile[loop.index0] }}{% endif %}"></i><span class="m-woche__zeilen"><i></i><i></i></span><span class="m-woche__ok"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></i>Geplant</span></div>
+    {%- endfor %}
+  </div>
+</div>

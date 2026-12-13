@@ -1,0 +1,22 @@
+{#- 48 Anrede: hinten ein grauer, förmlicher Brief der Bank, vorne eine persönliche Nachricht an Anna mit kleinem Bild. -#}
+<style>
+.m-anrede .m-k{font-size:7.6cqi}
+.m-anrede .m-k .bw__v{display:block;background:none;color:#fff;-webkit-text-fill-color:#fff;text-decoration:underline;text-decoration-thickness:.075em;text-underline-offset:.13em;text-decoration-skip-ink:none}
+.m-anrede__brief{position:absolute;left:7cqi;right:16cqi;top:46cqi;padding:5cqi 5cqi 9cqi;border-radius:1.4cqi;background:#e9e9ee;color:#6e6e73;transform:rotate(-4deg);box-shadow:0 3cqi 8cqi -3cqi rgba(30,0,60,.4)}
+.m-anrede__brief small{display:block;margin-bottom:3cqi;font:600 2.3cqi/1 "BW Inter",sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#8e8e93}
+.m-anrede__brief p{margin:0;font:400 2.9cqi/1.45 "BW Inter",sans-serif}
+.m-anrede__nachricht{position:absolute;left:20cqi;right:7cqi;top:80cqi;padding:4.4cqi 4.6cqi 4.8cqi;border-radius:3.6cqi;background:#fff;color:var(--tinte);transform:rotate(1.5deg);box-shadow:0 5cqi 12cqi -3cqi rgba(30,0,60,.55)}
+.m-anrede__von{display:flex;align-items:center;gap:2.4cqi;margin-bottom:2.8cqi}
+.m-anrede__von i{width:7cqi;height:7cqi;border-radius:50%;background:radial-gradient(circle at 50% 38%,#f0d2bd 0 22%,transparent 23%),radial-gradient(ellipse 70% 46% at 50% 100%,#3d6f86 0 98%,transparent 100%),linear-gradient(160deg,#cfe9f1,#e6d5f0)}
+.m-anrede__von b{display:block;font:600 3cqi/1.1 "BW Inter",sans-serif}
+.m-anrede__von small{display:block;margin-top:.6cqi;font:400 2.3cqi/1 "BW Inter",sans-serif;color:var(--grau)}
+.m-anrede__nachricht p{margin:0;font:400 3.3cqi/1.4 "BW Inter",sans-serif}
+.m-anrede__nachricht p strong{font-weight:600}
+</style>
+<div class="po m m--verlauf m-anrede" aria-label="Posting {{ x.nr }}">
+  <h3 class="m-k">{{ H | safe }}</h3>
+  <div aria-hidden="true">
+    <div class="m-anrede__brief"><small>Kundeninformation</small><p>{{ D.foermlich }}</p></div>
+    <div class="m-anrede__nachricht"><div class="m-anrede__von"><i></i><div><b>Jana Wolf</b><small>jetzt</small></div></div><p>{{ D.persoenlich | replace("Hallo Anna,", "<strong>Hallo Anna,</strong>") | safe }}</p></div>
+  </div>
+</div>

@@ -1,0 +1,23 @@
+{#- 50 Erinnerung: dieselbe Erinnerung jedes Jahr wieder auf „später“ geschoben, die alten verblasst. -#}
+<style>
+.m-erinnerung .m-k .bw__v{display:block}
+.m-erinnerung__app{position:absolute;left:7cqi;right:7cqi;top:31.5cqi;bottom:6cqi;padding:3.6cqi 5cqi 0;border-radius:4cqi;background:#fff;box-shadow:0 0 0 .3cqi rgba(29,29,31,.05),0 4cqi 10cqi -4cqi rgba(20,0,60,.28);overflow:hidden}
+.m-erinnerung__titel{margin:0 0 1.6cqi;font:700 4.6cqi/1 "BW Tight",sans-serif;letter-spacing:-.02em;color:var(--tinte)}
+.m-erinnerung__zeile{display:grid;grid-template-columns:auto 1fr auto;column-gap:3cqi;align-items:center;padding:1.3cqi 0;border-top:.25cqi solid #ececf0}
+.m-erinnerung__zeile i{width:4.4cqi;height:4.4cqi;border-radius:50%;box-shadow:inset 0 0 0 .35cqi #c7c7cc}
+.m-erinnerung__zeile b{display:block;font:600 3.2cqi/1.15 "BW Inter",sans-serif;color:var(--tinte)}
+.m-erinnerung__zeile span{display:block;margin-top:.5cqi;font:400 2.4cqi/1 "BW Inter",sans-serif;color:var(--grau)}
+.m-erinnerung__zeile em{font:600 3cqi/1 "BW Inter",sans-serif;font-style:normal;color:#a1a1a6}
+.m-erinnerung__zeile--jetzt b{font-size:3.4cqi}
+.m-erinnerung__zeile--jetzt em{font:700 4.4cqi/1 "BW Tight",sans-serif;background:linear-gradient(100deg,#0b9fbd,#8613a1);-webkit-background-clip:text;background-clip:text;color:transparent}
+.m-erinnerung__zeile--jetzt i{box-shadow:inset 0 0 0 .4cqi #8613a1}
+</style>
+<div class="po m m--hellmesh m-erinnerung" aria-label="Posting {{ x.nr }}">
+  <h3 class="m-k">{{ H | safe }}</h3>
+  <div class="m-erinnerung__app" aria-hidden="true">
+    <p class="m-erinnerung__titel">Erinnerungen</p>
+    {%- for j in D.jahre %}
+    <div class="m-erinnerung__zeile{% if loop.last %} m-erinnerung__zeile--jetzt{% endif %}" style="opacity:{% if loop.last %}1{% else %}{{ (0.3 + loop.index0 * 0.075) | round(2) }}{% endif %}"><i></i><div><b>{{ D.erinnerung }}</b><span>Später erinnern</span></div><em>{{ j }}</em></div>
+    {%- endfor %}
+  </div>
+</div>

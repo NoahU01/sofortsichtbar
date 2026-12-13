@@ -1,0 +1,210 @@
+---
+layout: layouts/base.njk
+navReduziert: true
+title: "AVRG – Redaktionsplan – Entwicklung"
+description: "Redaktionsplan der eigenen AVRG-Postings und Reels von sofort sichtbar: Woche für Woche, je Tag LinkedIn, Facebook und Instagram."
+permalink: /entwicklung/kampagnen/avrg/redaktionsplan/index.html
+---
+{#- AVRG-Redaktionsplan (Daniel, 13.12.2026): Aufbau wie der empiria-Redaktionsplan (eine Zeile je Woche, Mo–So, Status, Großansicht beim Antippen),
+    Gestaltung im Look von sofort sichtbar. Oben die kommenden Wochen, unten das Archiv. Daten: redaktionsplan.11tydata.json,
+    erzeugt mit werkzeuge/avrg_redaktionsplan.py (nicht von Hand ändern). -#}
+{%- set F = "/entwicklung/storyboard/story7/assets/fonts" -%}
+<style>
+@font-face{font-family:"BW Inter";font-weight:400;src:url("{{ F }}/inter-latin-400-normal.woff2") format("woff2")}
+@font-face{font-family:"BW Inter";font-weight:400;src:url("{{ F }}/inter-latin-ext-400-normal.woff2") format("woff2");unicode-range:U+0100-024F,U+1E00-1EFF,U+20A0-20CF}
+@font-face{font-family:"BW Inter";font-weight:600;src:url("{{ F }}/inter-latin-600-normal.woff2") format("woff2")}
+@font-face{font-family:"BW Inter";font-weight:600;src:url("{{ F }}/inter-latin-ext-600-normal.woff2") format("woff2");unicode-range:U+0100-024F,U+1E00-1EFF,U+20A0-20CF}
+@font-face{font-family:"BW Tight";font-weight:700;src:url("{{ F }}/inter-tight-latin-700-normal.woff2") format("woff2")}
+@font-face{font-family:"BW Tight";font-weight:700;src:url("{{ F }}/inter-tight-latin-ext-700-normal.woff2") format("woff2");unicode-range:U+0100-024F,U+1E00-1EFF,U+20A0-20CF}
+.rp{--tinte:#1d1d1f;--grau:#6e6e73;--linie:#e3e3e8;--hell:#f5f5f7;--verlauf:linear-gradient(100deg,#0b9fbd,#8613a1);
+  background:var(--hell);color:var(--tinte);font-family:"BW Inter",system-ui,sans-serif;padding:clamp(72px,9vw,120px) 0 clamp(80px,10vw,140px)}
+.rp__in{width:min(1320px,100% - 2*max(16px,env(safe-area-inset-left,0px)));margin:0 auto}
+.rp__zurueck{display:inline-block;color:var(--grau);font-size:.9rem;font-weight:600;text-decoration:none;margin-bottom:2rem}
+.rp__kicker{margin:0;color:var(--grau);font-size:1rem;font-weight:600}
+.rp h1{margin:.6rem 0 0;font:700 clamp(2.4rem,5vw,4.2rem)/1.02 "BW Tight",system-ui,sans-serif;letter-spacing:-.035em;text-wrap:balance}
+.rp__v{background:var(--verlauf);-webkit-background-clip:text;background-clip:text;color:transparent}
+.rp__lead{max-width:46rem;margin:1.2rem 0 0;color:#424245;font-size:clamp(1rem,1.3vw,1.12rem);line-height:1.55}
+.rp__karte{margin-top:clamp(32px,4vw,48px);padding:clamp(20px,2.4vw,32px);border-radius:22px;background:#fff;box-shadow:0 1px 0 rgba(0,0,0,.03),0 18px 40px -28px rgba(0,0,0,.25)}
+.rp__kanaele{display:flex;flex-wrap:wrap;gap:10px 28px;margin:0;padding:0;list-style:none;font-size:.9rem;color:var(--grau)}
+.rp__kanaele b{color:var(--tinte);font-weight:600}
+.rp__legende{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.rp-status{display:inline-flex;align-items:center;gap:5px;padding:4px 10px;border-radius:99px;font:600 .7rem/1.2 "BW Inter",sans-serif;white-space:nowrap}
+.rp-status--offen{background:var(--verlauf);color:#fff}
+.rp-status--frei{background:#fff;color:var(--tinte);box-shadow:inset 0 0 0 1.5px var(--tinte)}
+.rp-status--buffer{background:var(--tinte);color:#fff}
+.rp-status--archiv{background:#ececf0;color:#55555a}
+.rp-status--frei::before,.rp-status--archiv::before{content:"✓"}
+/* Wochen */
+.rp-woche{margin-top:clamp(36px,4vw,52px)}
+.rp-woche:first-child{margin-top:20px}
+.rp-woche__kopf{display:flex;align-items:baseline;gap:12px;margin:0 0 14px;padding-bottom:10px;border-bottom:1px solid var(--linie);font:700 1.5rem/1 "BW Tight",sans-serif;letter-spacing:-.02em}
+.rp-woche__kopf span{font:500 .9rem "BW Inter",sans-serif;color:var(--grau);letter-spacing:0}
+.rp-tage{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:14px}
+.rp-tag{display:flex;flex-direction:column;gap:8px;min-width:0}
+.rp-tag__kopf{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:4px 6px;min-height:24px}
+.rp-tag__datum{font:600 .86rem "BW Inter",sans-serif}
+.rp-k{position:relative;display:block;width:100%;aspect-ratio:4/5;padding:0;border:0;border-radius:10px;overflow:hidden;background:#d9d9df;cursor:pointer}
+.rp-k img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .2s}
+.rp-k:hover img{transform:scale(1.03)}
+.rp-k:focus-visible{outline:2px solid #0b9fbd;outline-offset:2px}
+.rp-k__marke{position:absolute;left:6px;bottom:6px;padding:3px 7px;border-radius:99px;background:rgba(0,0,0,.62);color:#fff;font:600 .62rem/1.2 "BW Inter",sans-serif;backdrop-filter:blur(6px)}
+.rp-k__play{position:absolute;inset:0;display:grid;place-items:center}
+.rp-k__play i{width:34%;max-width:46px;aspect-ratio:1;border-radius:50%;background:rgba(0,0,0,.55);display:grid;place-items:center;backdrop-filter:blur(6px)}
+.rp-k__play svg{width:42%;height:42%;color:#fff;margin-left:6%}
+.rp-k--leer{display:grid;place-items:center;background:transparent;box-shadow:inset 0 0 0 1.5px var(--linie);cursor:default;font-size:.75rem;color:var(--grau)}
+.rp-tag__titel{margin:0;font:600 .78rem/1.3 "BW Inter",sans-serif;color:var(--tinte);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.rp-neben{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-top:2px}
+.rp-neben .rp-k{border-radius:7px}
+.rp-neben .rp-k__marke{left:4px;bottom:4px;padding:2px 6px;font-size:.58rem}
+.rp-neben .rp-k__play i{width:42%}
+.rp-archiv{margin-top:clamp(64px,7vw,96px)}
+.rp-archiv__kopf{margin:0 0 4px;font:700 clamp(1.6rem,2.6vw,2.1rem)/1.1 "BW Tight",sans-serif;letter-spacing:-.025em}
+.rp-archiv__text{margin:0;color:var(--grau);font-size:.95rem}
+.rp__links{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+.rp__links a{display:inline-flex;padding:9px 16px;border-radius:99px;background:var(--tinte);color:#fff;font:600 .85rem "BW Inter",sans-serif;text-decoration:none}
+.rp__links a.rp__links--hell{background:#fff;color:var(--tinte);box-shadow:inset 0 0 0 1.5px var(--linie)}
+@media (max-width:1100px){.rp-tag__titel{font-size:.72rem}}
+@media (max-width:900px){
+  .rp-tage{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:44%;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px;scrollbar-width:none}
+  .rp-tage::-webkit-scrollbar{display:none}
+  .rp-tag{scroll-snap-align:start}
+}
+@media (max-width:520px){.rp-tage{grid-auto-columns:62%}}
+/* Großansicht */
+.rp-modal{width:min(1080px,calc(100vw - 32px));max-height:calc(100dvh - 32px);padding:0;border:0;border-radius:22px;background:#fff;color:var(--tinte,#1d1d1f);overflow:hidden;font-family:"BW Inter",system-ui,sans-serif}
+.rp-modal::backdrop{background:rgba(10,10,20,.62);backdrop-filter:blur(4px)}
+.rp-modal__innen{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);max-height:calc(100dvh - 32px)}
+.rp-modal__bild{background:#f0f0f3;display:flex;align-items:center;justify-content:center;min-height:0}
+.rp-modal__bild img,.rp-modal__bild video{display:block;max-width:100%;max-height:calc(100dvh - 32px);width:auto;height:auto}
+.rp-modal__text{display:flex;flex-direction:column;min-height:0;overflow:auto;padding:22px 24px}
+.rp-modal__kopf{display:flex;align-items:flex-start;justify-content:space-between;gap:12px}
+.rp-modal__kopf small{display:block;color:#6e6e73;font-size:.8rem;font-weight:600}
+.rp-modal__kopf b{display:block;margin-top:4px;font:700 1.25rem/1.15 "BW Tight",sans-serif;letter-spacing:-.02em}
+.rp-zu{flex:none;width:36px;height:36px;border:0;border-radius:50%;background:#f0f0f3;font-size:1.3rem;line-height:1;cursor:pointer}
+.rp-wahl{display:inline-flex;margin:16px 0 0;padding:3px;border-radius:99px;background:#f0f0f3;gap:2px}
+.rp-wahl button{border:0;padding:7px 14px;border-radius:99px;background:transparent;font:600 .8rem "BW Inter",sans-serif;color:#55555a;cursor:pointer}
+.rp-wahl button[aria-pressed="true"]{background:#fff;color:#1d1d1f;box-shadow:0 1px 3px rgba(0,0,0,.12)}
+.rp-modal__caption{margin:14px 0 0;white-space:pre-line;font-size:.95rem;line-height:1.55}
+.rp-modal__kom{margin:18px 0 0;padding:14px 16px;border-radius:14px;background:#f5f5f7;font-size:.88rem;line-height:1.5;white-space:pre-line}
+.rp-modal__kom b{display:block;margin-bottom:4px;font-size:.75rem;color:#6e6e73}
+.rp-modal__aktionen{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto;padding-top:18px}
+.rp-modal__aktionen a,.rp-modal__aktionen button{display:inline-flex;align-items:center;padding:9px 14px;border:0;border-radius:99px;background:#1d1d1f;color:#fff;font:600 .8rem "BW Inter",sans-serif;text-decoration:none;cursor:pointer}
+.rp-modal__aktionen .rp-hell{background:#f0f0f3;color:#1d1d1f}
+@media (max-width:760px){.rp-modal__innen{grid-template-columns:minmax(0,1fr);overflow:auto}.rp-modal__bild img,.rp-modal__bild video{max-height:62dvh}.rp-modal__text{overflow:visible}}
+</style>
+
+{%- macro kachel(id, kanal, klein) -%}
+{%- set b = rp.bausteine[id] -%}
+{%- if b -%}
+<button type="button" class="rp-k" data-id="{{ id }}" data-kanal="{{ kanal.k }}" aria-label="{{ kanal.name }}: {{ b.titel }}">
+  <img src="{{ b.thumb }}" alt="" loading="lazy">
+  {%- if b.art == "reel" %}<span class="rp-k__play"><i><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.5v13l10.5-6.5z"/></svg></i></span>{% endif %}
+  <span class="rp-k__marke">{% if klein %}{{ "LI" if kanal.k == "li" else ("FB" if kanal.k == "fb" else "IG") }}{% else %}{{ kanal.name }} · {{ kanal.zeit }}{% endif %}</span>
+</button>
+{%- else -%}<span class="rp-k rp-k--leer">offen</span>{%- endif -%}
+{%- endmacro -%}
+
+{%- macro woche(w) -%}
+<section class="rp-woche">
+  <h2 class="rp-woche__kopf">{{ w.kw }} <span>{{ w.spanne }}{% if w.jahr > 2026 %}{{ w.jahr }}{% endif %}</span></h2>
+  <div class="rp-tage">
+    {%- for t in w.tage %}
+    <div class="rp-tag">
+      <div class="rp-tag__kopf"><span class="rp-tag__datum">{{ t.datum }}</span>
+        {%- if t.status == "offen" %}<span class="rp-status rp-status--offen">Zur Freigabe</span>
+        {%- elif t.status == "frei" %}<span class="rp-status rp-status--frei">Freigegeben</span>
+        {%- elif t.status == "buffer" %}<span class="rp-status rp-status--buffer">In Buffer</span>
+        {%- elif t.status == "archiv" %}<span class="rp-status rp-status--archiv">Veröffentlicht</span>{% endif %}
+      </div>
+      {%- if t.leer %}<span class="rp-k rp-k--leer">–</span>
+      {%- else %}
+      {%- set li = t.kanaele[0] %}
+      {{ kachel(li.id, li, false) }}
+      <p class="rp-tag__titel">{% if rp.bausteine[li.id] %}{{ "Reel " if rp.bausteine[li.id].art == "reel" else "Nr. " }}{{ rp.bausteine[li.id].nr }} · {{ rp.bausteine[li.id].titel }}{% endif %}</p>
+      <div class="rp-neben">{{ kachel(t.kanaele[1].id, t.kanaele[1], true) }}{{ kachel(t.kanaele[2].id, t.kanaele[2], true) }}</div>
+      {%- endif %}
+    </div>
+    {%- endfor %}
+  </div>
+</section>
+{%- endmacro -%}
+
+<section class="rp">
+  <div class="rp__in">
+    <a class="rp__zurueck" href="/entwicklung/kampagnen/avrg/">← AVRG</a>
+    <p class="rp__kicker">AVRG · eigene Postings und Reels von sofort sichtbar</p>
+    <h1>Der Redaktionsplan. <span class="rp__v">Woche für Woche.</span></h1>
+    <p class="rp__lead">Jede Zeile ist eine Woche, Montag bis Sonntag. Groß steht, was auf LinkedIn läuft, darunter klein Facebook und Instagram, die am selben Tag ein anderes Posting zeigen. Bild antippen zum Lesen. „Zur Freigabe“ heißt: wartet auf dein „passt“ oder einen Satz, was nicht stimmt. Freigegebenes plane ich in Buffer ein.</p>
+    <div class="rp__karte">
+      <ul class="rp__kanaele">
+        <li><b>LinkedIn</b> Mo–Fr 7:45 · Sa/So 9:30</li>
+        <li><b>Facebook</b> Mo–Fr 12:15 · Sa/So 10:00</li>
+        <li><b>Instagram</b> Mo–Fr 19:30 · Sa/So 10:30</li>
+        <li>Link immer im ersten Kommentar</li>
+      </ul>
+      <div class="rp__legende"><span class="rp-status rp-status--offen">Zur Freigabe</span><span class="rp-status rp-status--frei">Freigegeben</span><span class="rp-status rp-status--buffer">In Buffer</span><span class="rp-status rp-status--archiv">Veröffentlicht</span></div>
+      <div class="rp__links"><a href="/entwicklung/kampagnen/avrg/serie-2/">Serie 2 · Postings 36–70</a><a href="/entwicklung/kampagnen/avrg/reels-2/">Reels</a><a class="rp__links--hell" href="/entwicklung/kampagnen/avrg/black-week/">Serie 1 · Postings 1–35</a></div>
+    </div>
+
+    <div class="rp-wochen">
+      {%- for w in rp.wochen %}{{ woche(w) }}{% endfor %}
+    </div>
+
+    {%- if rp.archiv | length %}
+    <section class="rp-archiv" id="archiv">
+      <h2 class="rp-archiv__kopf">Archiv. <span class="rp__v">Veröffentlicht.</span></h2>
+      <p class="rp-archiv__text">Ist eine Woche komplett erschienen, wandert sie hierher.</p>
+      <div class="rp-wochen">{%- for w in rp.archiv %}{{ woche(w) }}{% endfor %}</div>
+    </section>
+    {%- endif %}
+  </div>
+</section>
+
+<dialog class="rp-modal" id="rp-modal" aria-label="Posting in Großansicht">
+  <div class="rp-modal__innen">
+    <div class="rp-modal__bild" id="rp-bild"></div>
+    <div class="rp-modal__text">
+      <div class="rp-modal__kopf"><div><small id="rp-meta"></small><b id="rp-titel"></b></div><button type="button" class="rp-zu" id="rp-zu" aria-label="Schließen">×</button></div>
+      <div class="rp-wahl" role="group" aria-label="Kanal"><button type="button" data-t="li" aria-pressed="true">LinkedIn</button><button type="button" data-t="fb" aria-pressed="false">Facebook &amp; Instagram</button></div>
+      <p class="rp-modal__caption" id="rp-text"></p>
+      <p class="rp-modal__kom" id="rp-kom"><b>Erster Kommentar</b><span></span></p>
+      <div class="rp-modal__aktionen"><button type="button" id="rp-kopieren">Text kopieren</button><a id="rp-laden" class="rp-hell" href="#" download>Bild herunterladen</a><button type="button" class="rp-hell" id="rp-zurueck">← Vorheriges</button><button type="button" class="rp-hell" id="rp-vor">Nächstes →</button></div>
+    </div>
+  </div>
+</dialog>
+<script type="application/json" id="rp-daten">{{ rp.bausteine | dump | safe }}</script>
+<script>
+(function () {
+  var B = JSON.parse(document.getElementById('rp-daten').textContent);
+  var m = document.getElementById('rp-modal'), alle = [].slice.call(document.querySelectorAll('.rp-k[data-id]')), pos = 0, text = 'li';
+  function zeige(i) {
+    pos = (i + alle.length) % alle.length;
+    var k = alle[pos], b = B[k.dataset.id], kanal = k.dataset.kanal;
+    text = kanal === 'li' ? 'li' : 'fb';
+    var bild = document.getElementById('rp-bild');
+    bild.innerHTML = b.art === 'reel' ? '<video src="' + b.video + '" poster="' + b.bild + '" controls playsinline preload="metadata"></video>' : '<img src="' + b.bild + '" alt="">';
+    document.getElementById('rp-meta').textContent = (b.art === 'reel' ? 'Reel ' : 'Posting ') + b.nr + ' · ' + k.getAttribute('aria-label').split(':')[0];
+    document.getElementById('rp-titel').textContent = b.titel;
+    var l = document.getElementById('rp-laden'); l.href = b.art === 'reel' ? b.video : b.bild; l.textContent = b.art === 'reel' ? 'Video herunterladen' : 'Bild herunterladen';
+    schreibe();
+  }
+  function schreibe() {
+    var b = B[alle[pos].dataset.id];
+    document.getElementById('rp-text').textContent = b[text] || '';
+    var kom = document.getElementById('rp-kom'); kom.hidden = !b.ko; kom.querySelector('span').textContent = b.ko || '';
+    [].forEach.call(m.querySelectorAll('.rp-wahl button'), function (x) { x.setAttribute('aria-pressed', x.dataset.t === text ? 'true' : 'false'); });
+  }
+  alle.forEach(function (k, i) { k.addEventListener('click', function () { zeige(i); m.showModal(); }); });
+  [].forEach.call(m.querySelectorAll('.rp-wahl button'), function (x) { x.addEventListener('click', function () { text = x.dataset.t; schreibe(); }); });
+  document.getElementById('rp-zu').addEventListener('click', function () { m.close(); });
+  m.addEventListener('click', function (e) { if (e.target === m) m.close(); });
+  m.addEventListener('close', function () { var v = m.querySelector('video'); if (v) v.pause(); });
+  document.getElementById('rp-vor').addEventListener('click', function () { zeige(pos + 1); });
+  document.getElementById('rp-zurueck').addEventListener('click', function () { zeige(pos - 1); });
+  document.getElementById('rp-kopieren').addEventListener('click', function () {
+    var b = B[alle[pos].dataset.id], t = b[text] || '';
+    if (navigator.clipboard) navigator.clipboard.writeText(t).then(function () { var x = document.getElementById('rp-kopieren'); x.textContent = 'Kopiert'; setTimeout(function () { x.textContent = 'Text kopieren'; }, 1400); });
+  });
+  document.addEventListener('keydown', function (e) { if (!m.open) return; if (e.key === 'ArrowRight') zeige(pos + 1); if (e.key === 'ArrowLeft') zeige(pos - 1); });
+})();
+</script>

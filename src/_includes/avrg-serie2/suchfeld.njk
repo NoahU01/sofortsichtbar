@@ -1,0 +1,33 @@
+{#- 65 Suchfeld: Suche am Handy mit „reicht meine rente“ und Vorschlägen, nichts zum Depot. Tastatur unten angeschnitten. -#}
+<style>
+.m-suchfeld .m-k{text-wrap:balance}
+.m-suchfeld .m-k .bw__v{display:block}
+.m-suchfeld__blatt{position:absolute;left:7cqi;right:7cqi;top:47cqi;bottom:-3cqi;border-radius:5cqi 5cqi 0 0;background:#fff;color:var(--tinte);overflow:hidden;box-shadow:0 5cqi 12cqi -3cqi rgba(0,20,40,.45)}
+.m-suchfeld__feld{position:absolute;left:4.4cqi;right:4.4cqi;top:4.6cqi;display:flex;align-items:center;gap:2.2cqi;height:10.4cqi;padding:0 3.6cqi;border-radius:99px;background:#f0f0f3;font:400 4cqi/1 "BW Inter",sans-serif}
+.m-suchfeld__feld svg{width:4.4cqi;height:4.4cqi;color:#8e8e93;flex:none}
+.m-suchfeld__cursor{display:inline-block;width:.5cqi;height:5cqi;margin-left:-1.6cqi;border-radius:.3cqi;background:#0b9fbd}
+.m-suchfeld__liste{position:absolute;left:4.4cqi;right:4.4cqi;top:18cqi;margin:0;padding:0;list-style:none}
+.m-suchfeld__liste li{display:flex;align-items:center;gap:3cqi;height:8.4cqi;padding-left:2cqi;border-bottom:.25cqi solid #ececf0;font:400 3.7cqi/1 "BW Inter",sans-serif;color:#3a3a3c}
+.m-suchfeld__liste li:last-child{border-bottom:0}
+.m-suchfeld__liste svg{width:3.6cqi;height:3.6cqi;color:#aeaeb2;flex:none}
+.m-suchfeld__liste b{font-weight:600;color:var(--tinte)}
+.m-suchfeld__tasten{position:absolute;left:0;right:0;top:56cqi;bottom:0;padding:2.4cqi 1.2cqi;background:#d4d6dc;display:grid;align-content:start;gap:2.4cqi}
+.m-suchfeld__reihe{display:flex;justify-content:center;gap:1.2cqi}
+.m-suchfeld__reihe span{width:7.2cqi;height:9.6cqi;border-radius:1.2cqi;background:#fff;box-shadow:0 .3cqi 0 #8e9097;display:grid;place-items:center;font:400 4cqi/1 "BW Inter",sans-serif;color:var(--tinte)}
+</style>
+<div class="po m m--petrolmesh m-suchfeld" aria-label="Posting {{ x.nr }}">
+  <h3 class="m-k">{{ H | safe }}</h3>
+  <div class="m-suchfeld__blatt" aria-hidden="true">
+    <p class="m-suchfeld__feld"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg>{{ D.eingabe }}<i class="m-suchfeld__cursor"></i></p>
+    <ul class="m-suchfeld__liste">
+      {%- for v in D.vorschlaege %}
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg>
+        {%- if v.indexOf(D.eingabe) == 0 %}<span>{{ D.eingabe }}<b>{{ v.slice(D.eingabe.length) }}</b></span>{% else %}<span><b>{{ v }}</b></span>{% endif %}</li>
+      {%- endfor %}
+    </ul>
+    <div class="m-suchfeld__tasten">
+      <div class="m-suchfeld__reihe">{% for t in "qwertzuiop".split("") %}<span>{{ t }}</span>{% endfor %}</div>
+      <div class="m-suchfeld__reihe">{% for t in "asdfghjkl".split("") %}<span>{{ t }}</span>{% endfor %}</div>
+    </div>
+  </div>
+</div>

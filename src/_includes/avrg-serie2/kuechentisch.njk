@@ -1,0 +1,21 @@
+{#- 61 Küchentisch: Frage am Küchentisch, zwei mögliche Antworten, die schwache durchgestrichen, die starke im Verlauf. -#}
+<style>
+.m-kuechentisch .m-k{font-size:7.8cqi}
+.m-kuechentisch__gespraech{position:absolute;left:7cqi;right:7cqi;top:45cqi;display:grid;gap:4cqi}
+.m-kuechentisch__blase{position:relative;margin:0;max-width:82%;padding:4.4cqi 5.4cqi;border-radius:5.4cqi;font:600 4.6cqi/1.25 "BW Inter",sans-serif}
+.m-kuechentisch__blase::after{content:"";position:absolute;bottom:0;width:5cqi;height:5cqi}
+.m-kuechentisch__frage{justify-self:start;background:#fff;color:var(--tinte);border-bottom-left-radius:1.2cqi;box-shadow:0 2cqi 5cqi -2cqi rgba(30,0,60,.22)}
+.m-kuechentisch__wer{display:block;margin-bottom:1.4cqi;font:600 2.6cqi/1 "BW Inter",sans-serif;color:var(--grau)}
+.m-kuechentisch__schlecht{justify-self:end;background:rgba(255,255,255,.55);color:#9a9aa2;border-bottom-right-radius:1.2cqi;box-shadow:inset 0 0 0 .3cqi rgba(29,29,31,.08)}
+.m-kuechentisch__schlecht{font-size:4.2cqi}
+.m-kuechentisch__schlecht s{text-decoration-thickness:.45cqi;text-decoration-color:#6e6e73}
+.m-kuechentisch__gut{justify-self:end;font:700 5.6cqi/1.1 "BW Tight",sans-serif;letter-spacing:-.02em;color:#fff;background:linear-gradient(110deg,#0b9fbd,#8613a1);border-bottom-right-radius:1.2cqi;box-shadow:0 3cqi 7cqi -2cqi rgba(134,19,161,.45)}
+</style>
+<div class="po m m--hellmesh m-kuechentisch" aria-label="Posting {{ x.nr }}">
+  <h3 class="m-k">{{ H | safe }}</h3>
+  <div class="m-kuechentisch__gespraech" aria-hidden="true">
+    <p class="m-kuechentisch__blase m-kuechentisch__frage"><span class="m-kuechentisch__wer">Zu Hause, am Abend</span>{{ D.frage }}</p>
+    <p class="m-kuechentisch__blase m-kuechentisch__schlecht"><s>{{ D.schlecht }}</s></p>
+    <p class="m-kuechentisch__blase m-kuechentisch__gut">{{ D.gut }}</p>
+  </div>
+</div>

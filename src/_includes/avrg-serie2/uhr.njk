@@ -1,0 +1,26 @@
+{#- 40 Uhr: Timer-Ring, die Hälfte (30 von 60 Minuten) im Verlauf. Darunter die drei Fragen, die danach beantwortet sind. -#}
+<style>
+.m-uhr .m-k .bw__v{display:block}
+.m-uhr__ring{position:absolute;left:50%;top:41cqi;width:50cqi;height:50cqi;transform:translateX(-50%);border-radius:50%;
+  background:conic-gradient(from 0deg,#12c4ec,#a93fe8 50%,#26262b 50% 100%);
+  -webkit-mask:radial-gradient(closest-side,transparent calc(100% - 4.2cqi),#000 calc(100% - 4.1cqi));mask:radial-gradient(closest-side,transparent calc(100% - 4.2cqi),#000 calc(100% - 4.1cqi))}
+.m-uhr__mitte{position:absolute;left:50%;top:66cqi;transform:translate(-50%,-50%);display:grid;justify-items:center;gap:1.4cqi;color:#fff}
+.m-uhr__mitte b{font:700 12cqi/.9 "BW Tight",sans-serif;letter-spacing:-.05em;font-variant-numeric:tabular-nums}
+.m-uhr__mitte span{font:600 3cqi/1 "BW Inter",sans-serif;color:#a1a1a6}
+.m-uhr__fragen{position:absolute;left:7cqi;right:7cqi;bottom:8cqi;margin:0;padding:0;list-style:none;display:grid;gap:2.6cqi}
+.m-uhr__fragen li{display:flex;align-items:center;gap:2.8cqi;font:600 4cqi/1.1 "BW Inter",sans-serif;color:#fff}
+.m-uhr__fragen i{flex:none;width:5.6cqi;height:5.6cqi;border-radius:50%;background:linear-gradient(135deg,#12c4ec,#a93fe8);display:grid;place-items:center}
+.m-uhr__fragen svg{width:3.4cqi;height:3.4cqi;color:#fff}
+</style>
+<div class="po m m--schwarz m-uhr" aria-label="Posting {{ x.nr }}">
+  <h3 class="m-k">{{ H | safe }}</h3>
+  <div aria-hidden="true">
+    <div class="m-uhr__ring"></div>
+    <div class="m-uhr__mitte"><b>30:00</b><span>Minuten</span></div>
+    <ul class="m-uhr__fragen">
+      {%- for f in D.fragen %}
+      <li><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></i>{{ f }}</li>
+      {%- endfor %}
+    </ul>
+  </div>
+</div>

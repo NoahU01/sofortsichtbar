@@ -1,0 +1,24 @@
+{#- 49 Punkte: Raster aus Kunden, ein Drittel im Verlauf (mitnehmen), der Rest grau mit Haken (abhaken). -#}
+{%- set an = [2,5,9,11,16,18,22,27,29,31,34] -%}
+<style>
+.m-punkte .m-k .bw__v{display:block}
+.m-punkte__raster{position:absolute;left:7cqi;right:7cqi;top:43cqi;display:grid;grid-template-columns:repeat(7,1fr);gap:3.8cqi 0;justify-items:center}
+.m-punkte__p{width:8.8cqi;height:8.8cqi;border-radius:50%;display:grid;place-items:center;background:rgba(255,255,255,.08);box-shadow:inset 0 0 0 .3cqi rgba(255,255,255,.1)}
+.m-punkte__p svg{width:4.2cqi;height:4.2cqi;color:rgba(255,255,255,.34)}
+.m-punkte__p--an{background:linear-gradient(135deg,#12c4ec,#a93fe8);box-shadow:0 0 5cqi -1cqi rgba(169,63,232,.55)}
+.m-punkte__p--an svg{width:5cqi;height:5cqi;color:#fff}
+.m-punkte__legende{position:absolute;left:7cqi;bottom:8cqi;display:flex;gap:6cqi;margin:0;font:600 3cqi/1 "BW Inter",sans-serif;color:#c4c4d2}
+.m-punkte__legende span{display:flex;align-items:center;gap:2cqi}
+.m-punkte__legende i{display:grid;place-items:center;width:3.6cqi;height:3.6cqi;border-radius:50%;background:rgba(255,255,255,.1);box-shadow:inset 0 0 0 .3cqi rgba(255,255,255,.16)}
+.m-punkte__legende span:first-child i{background:linear-gradient(135deg,#12c4ec,#a93fe8);box-shadow:none}
+</style>
+<div class="po m m--nacht m-punkte" aria-label="Posting {{ x.nr }}">
+  <h3 class="m-k">{{ H | safe }}</h3>
+  <div class="m-punkte__raster" aria-hidden="true">
+    {%- for i in range(0, 35) %}
+    {%- if i in an %}<i class="m-punkte__p m-punkte__p--an"><svg viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="8.2" r="4.2"/><path d="M4.2 20.5c.6-4.3 3.9-6.8 7.8-6.8s7.2 2.5 7.8 6.8z"/></svg></i>
+    {%- else %}<i class="m-punkte__p"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5.5 12.5l4.2 4.2 8.8-9.4"/></svg></i>{% endif %}
+    {%- endfor %}
+  </div>
+  <p class="m-punkte__legende"><span><i></i>{{ D.legende[0] }}</span><span><i><svg viewBox="0 0 24 24" fill="none" stroke="rgba(255,255,255,.5)" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" style="width:2.2cqi;height:2.2cqi"><path d="M5.5 12.5l4.2 4.2 8.8-9.4"/></svg></i>{{ D.legende[1] }}</span></p>
+</div>

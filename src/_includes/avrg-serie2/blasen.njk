@@ -1,0 +1,27 @@
+{#- 36 Blasen: Stimmen aus Kantine, Elternchat, Familie, Podcast, Büro. In der Mitte eine leere Blase „Du?“. -#}
+{%- set Q = ["Kantine", "Elternchat", "Familie", "Büro", "Podcast"] -%}
+<style>
+.m-blasen .m-k .bw__v{display:block}
+.m-blasen__feld{position:absolute;left:0;right:0;top:0;bottom:0}
+.m-blasen__b{position:absolute;max-width:41cqi;display:grid;gap:1.3cqi}
+.m-blasen__b small{font:600 2.3cqi/1 "BW Inter",sans-serif;color:rgba(255,255,255,.7)}
+.m-blasen__b p{position:relative;margin:0;padding:2.6cqi 3.4cqi;border-radius:3.4cqi;background:rgba(255,255,255,.94);color:var(--tinte);font:400 3.1cqi/1.28 "BW Inter",sans-serif;box-shadow:0 2cqi 5cqi -2cqi rgba(0,20,40,.45)}
+.m-blasen__b p::after{content:"";position:absolute;bottom:-1.6cqi;right:4cqi;border-style:solid;border-width:1.8cqi 0 0 2.2cqi;border-color:rgba(255,255,255,.94) transparent transparent transparent}
+.m-blasen__b--r{text-align:left}
+.m-blasen__b--r p::after{right:auto;left:4cqi;border-width:1.8cqi 2.2cqi 0 0}
+.m-blasen__b--1{left:7cqi;top:42cqi}
+.m-blasen__b--2{right:7cqi;top:46cqi}
+.m-blasen__b--3{left:7cqi;top:85cqi}
+.m-blasen__b--4{right:7cqi;top:89cqi}
+.m-blasen__b--5{left:7cqi;top:105cqi}
+.m-blasen__du{position:absolute;left:50%;top:74cqi;transform:translate(-50%,-50%);width:34cqi;height:17.5cqi;display:grid;place-items:center;border-radius:5cqi;border:.6cqi dashed rgba(255,255,255,.85);font:700 9cqi/1 "BW Tight",sans-serif;letter-spacing:-.03em;color:#fff}
+</style>
+<div class="po m m--petrolmesh m-blasen" aria-label="Posting {{ x.nr }}">
+  <h3 class="m-k">{{ H | safe }}</h3>
+  <div class="m-blasen__feld" aria-hidden="true">
+    {%- for b in D.blasen %}
+    <div class="m-blasen__b m-blasen__b--{{ loop.index }}{% if loop.index is even %} m-blasen__b--r{% endif %}"><small>{{ Q[loop.index0] }}</small><p>{{ b }}</p></div>
+    {%- endfor %}
+    <div class="m-blasen__du">Du?</div>
+  </div>
+</div>

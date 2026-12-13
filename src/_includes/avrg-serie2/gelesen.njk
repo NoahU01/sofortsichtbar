@@ -1,0 +1,26 @@
+{#- 56 Gelesen: Kundenfrage gelesen um 14:02, deine Antwort kommt am Freitag, der Kunde hat sich längst anders entschieden. Ansicht vom Handy des Kunden. -#}
+<style>
+.m-gelesen .m-k .bw__v{display:block}
+.m-gelesen__chat{position:absolute;left:7cqi;right:7cqi;top:34cqi;bottom:7cqi;display:flex;flex-direction:column;gap:2cqi;padding:0 4.4cqi 4.4cqi;border-radius:4cqi;background:#fff;box-shadow:0 0 0 .3cqi rgba(29,29,31,.05),0 4cqi 10cqi -4cqi rgba(20,0,60,.28);overflow:hidden}
+.m-gelesen__kopf{display:flex;align-items:center;gap:2.4cqi;margin:0 -4.4cqi .6cqi;padding:2.6cqi 4.4cqi;border-bottom:.25cqi solid #ececf0;font:600 3cqi/1 "BW Inter",sans-serif;color:var(--tinte)}
+.m-gelesen__kopf i{display:grid;place-items:center;width:6.6cqi;height:6.6cqi;border-radius:50%;background:#e4e8f0;color:#2b4a8b;font:700 2.8cqi/1 "BW Inter",sans-serif;font-style:normal}
+.m-gelesen__b{max-width:76%;margin:0;padding:2.6cqi 3.6cqi;border-radius:3.6cqi;font:400 3cqi/1.3 "BW Inter",sans-serif}
+.m-gelesen__ich{align-self:flex-end;border-bottom-right-radius:1cqi;background:linear-gradient(100deg,#0b9fbd,#8613a1);color:#fff}
+.m-gelesen__er{align-self:flex-start;border-bottom-left-radius:1cqi;background:#f0f0f3;color:var(--tinte)}
+.m-gelesen__status{align-self:flex-end;margin:-.6cqi 0 0;display:flex;align-items:center;gap:1cqi;font:600 2.4cqi/1 "BW Inter",sans-serif;color:var(--grau)}
+.m-gelesen__status svg{width:4cqi;height:3cqi;color:#0b9fbd}
+.m-gelesen__tag{align-self:center;margin:1cqi 0;padding:1.4cqi 3cqi;border-radius:99px;background:#f0f0f3;font:600 2.4cqi/1 "BW Inter",sans-serif;color:var(--grau)}
+.m-gelesen__zeit{display:block;margin-top:1.2cqi;font-size:2.2cqi;color:var(--grau)}
+.m-gelesen__ich .m-gelesen__zeit{color:rgba(255,255,255,.75)}
+</style>
+<div class="po m m--hellmesh m-gelesen" aria-label="Posting {{ x.nr }}">
+  <h3 class="m-k">{{ H | safe }}</h3>
+  <div class="m-gelesen__chat" aria-hidden="true">
+    <p class="m-gelesen__kopf"><i>V</i>Mein Versicherungsbüro</p>
+    <p class="m-gelesen__b m-gelesen__ich">{{ D.frage }}</p>
+    <p class="m-gelesen__status"><svg viewBox="0 0 32 20" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M2 10.5l5 5L18 4M14 15.5L25.5 4"/></svg>Gelesen 14:02</p>
+    <p class="m-gelesen__tag">Freitag</p>
+    <p class="m-gelesen__b m-gelesen__er">Hallo Frau Wagner, danke für Ihre Frage. Ob das neue Depot Sie betrifft, hängt von Ihrem Riester-Vertrag ab. Wollen wir kurz sprechen?</p>
+    <p class="m-gelesen__b m-gelesen__ich">{{ D.spaet }}</p>
+  </div>
+</div>

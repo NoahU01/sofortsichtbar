@@ -1,0 +1,32 @@
+{#- 60 Anruf: Handy mit zwei Knöpfen, oben grau „Anrufen“, unten groß im Verlauf „Termin auswählen“ mit Tipp-Kreis. -#}
+<style>
+.m-anruf .m-k{text-wrap:balance}
+.m-anruf .m-k .bw__v{display:block}
+.m-anruf__handy{position:absolute;left:50%;top:40cqi;width:74cqi;height:104cqi;transform:translateX(-50%);padding:1.8cqi;border-radius:10cqi;background:#1b1b22;box-shadow:inset 0 0 0 .5cqi #3a3a46,0 6cqi 14cqi -4cqi rgba(0,0,0,.7)}
+.m-anruf__glas{position:relative;height:100%;border-radius:8.4cqi;overflow:hidden;background:#fff;color:var(--tinte)}
+.m-anruf__insel{position:absolute;left:50%;top:2.8cqi;width:17cqi;height:4.8cqi;border-radius:3cqi;background:#000;transform:translateX(-50%)}
+.m-anruf__kopf{position:absolute;left:6cqi;right:6cqi;top:13cqi;display:flex;align-items:center;gap:2.4cqi;font:600 3cqi/1 "BW Inter",sans-serif}
+.m-anruf__kopf i{width:6cqi;height:6cqi;border-radius:1.6cqi;background:linear-gradient(135deg,#0b9fbd,#8613a1)}
+.m-anruf__text{position:absolute;left:6cqi;right:6cqi;top:25cqi;display:grid;gap:1.8cqi}
+.m-anruf__text i{display:block;height:2cqi;border-radius:1cqi;background:#e6e6eb}
+.m-anruf__text i:nth-child(2){width:86%}.m-anruf__text i:nth-child(3){width:62%}
+.m-anruf__knoepfe{position:absolute;left:5cqi;right:5cqi;top:42cqi;display:grid;gap:3cqi}
+.m-anruf__knopf{position:relative;display:flex;align-items:center;justify-content:flex-start;gap:2.6cqi;height:13cqi;padding:0 5.4cqi;border-radius:99px;font:600 4.2cqi/1 "BW Inter",sans-serif}
+.m-anruf__knopf svg{width:4.6cqi;height:4.6cqi;flex:none}
+.m-anruf__knopf--grau{background:#f0f0f3;color:#8e8e93}
+.m-anruf__knopf--voll{height:16cqi;font:700 4.5cqi/1 "BW Tight",sans-serif;letter-spacing:-.02em;color:#fff;background:linear-gradient(100deg,#0b9fbd,#8613a1);box-shadow:0 3cqi 6cqi -2cqi rgba(134,19,161,.55)}
+.m-anruf__tipp{position:absolute;right:1.8cqi;top:50%;width:10cqi;height:10cqi;transform:translateY(-50%);border-radius:50%;background:rgba(255,255,255,.28);box-shadow:0 0 0 2.6cqi rgba(255,255,255,.14)}
+.m-anruf__tipp::after{content:"";position:absolute;left:50%;top:50%;width:5cqi;height:5cqi;margin:-2.5cqi;border-radius:50%;background:rgba(255,255,255,.9)}
+</style>
+<div class="po m m--nacht m-anruf" aria-label="Posting {{ x.nr }}">
+  <h3 class="m-k">{{ H | safe }}</h3>
+  <div class="m-anruf__handy" aria-hidden="true"><div class="m-anruf__glas">
+    <i class="m-anruf__insel"></i>
+    <p class="m-anruf__kopf"><i></i>Deine Agentur</p>
+    <div class="m-anruf__text"><i></i><i></i><i></i></div>
+    <div class="m-anruf__knoepfe">
+      <span class="m-anruf__knopf m-anruf__knopf--grau"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M5 3.5h3.6l1.8 4.6-2.3 1.5a11 11 0 0 0 6.3 6.3l1.5-2.3 4.6 1.8V19a1.6 1.6 0 0 1-1.7 1.6A16.5 16.5 0 0 1 3.4 5.2 1.6 1.6 0 0 1 5 3.5z"/></svg>{{ D.knoepfe[0] }}</span>
+      <span class="m-anruf__knopf m-anruf__knopf--voll"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><rect x="3.5" y="5" width="17" height="15" rx="2.5"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg>{{ D.knoepfe[1] }}<i class="m-anruf__tipp"></i></span>
+    </div>
+  </div></div>
+</div>

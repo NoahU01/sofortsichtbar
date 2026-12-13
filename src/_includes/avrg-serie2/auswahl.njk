@@ -1,0 +1,21 @@
+{#- 66 Auswahl: Optionen in drei Gruppen, alle Auswahlkreise leer, der Knopf „Weiter“ bleibt grau. -#}
+<style>
+.m-auswahl .m-k .bw__v{display:block}
+.m-auswahl__formular{position:absolute;left:7cqi;right:7cqi;top:32cqi;display:grid;gap:3.4cqi}
+.m-auswahl__gruppe{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:2cqi}
+.m-auswahl__titel{grid-column:1 / -1;margin:0 0 .4cqi;font:600 2.8cqi/1 "BW Inter",sans-serif;color:#a1a1aa}
+.m-auswahl__option{grid-column:span 2;position:relative;display:flex;align-items:flex-end;height:11.6cqi;padding:0 2.6cqi 2.2cqi;border-radius:2.6cqi;background:rgba(255,255,255,.07);box-shadow:inset 0 0 0 .3cqi rgba(255,255,255,.14);font:400 3.1cqi/1 "BW Inter",sans-serif;color:#ececf1;white-space:nowrap}
+.m-auswahl__option i{position:absolute;right:2.2cqi;top:2cqi;width:3cqi;height:3cqi;border-radius:50%;box-shadow:inset 0 0 0 .4cqi #8e8e98}
+.m-auswahl__gruppe--2 .m-auswahl__option{grid-column:span 3}
+.m-auswahl__weiter{position:absolute;left:7cqi;right:7cqi;bottom:7cqi;display:grid;place-items:center;height:12cqi;border-radius:99px;background:rgba(255,255,255,.08);font:600 4.2cqi/1 "BW Inter",sans-serif;color:#5d5d66}
+</style>
+<div class="po m m--nacht m-auswahl" aria-label="Posting {{ x.nr }}">
+  <h3 class="m-k">{{ H | safe }}</h3>
+  {%- set o = D.optionen %}
+  <div class="m-auswahl__formular" aria-hidden="true">
+    <div class="m-auswahl__gruppe"><p class="m-auswahl__titel">Anbieter</p>{% for t in o.slice(0,5) %}<span class="m-auswahl__option"><i></i>{{ t }}</span>{% endfor %}</div>
+    <div class="m-auswahl__gruppe"><p class="m-auswahl__titel">Anlagestrategie</p>{% for t in o.slice(5,8) %}<span class="m-auswahl__option"><i></i>{{ t }}</span>{% endfor %}</div>
+    <div class="m-auswahl__gruppe m-auswahl__gruppe--2"><p class="m-auswahl__titel">Garantie</p>{% for t in o.slice(8,10) %}<span class="m-auswahl__option"><i></i>{{ t }}</span>{% endfor %}</div>
+  </div>
+  <span class="m-auswahl__weiter" aria-hidden="true">Weiter</span>
+</div>

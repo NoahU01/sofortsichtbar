@@ -1,0 +1,31 @@
+{#- 41 Schwager: Gruppenchat „Familie“ im Dunkelmodus. Tobi empfiehlt die App, die Förderung ist ihm egal. -#}
+<style>
+.m-schwager .m-k .bw__v{display:block}
+.m-schwager__chat{position:absolute;left:7cqi;right:7cqi;top:43cqi;bottom:8cqi;border-radius:4cqi;background:#141418;overflow:hidden;box-shadow:0 5cqi 12cqi -4cqi rgba(20,0,50,.45)}
+.m-schwager__kopf{display:flex;align-items:center;gap:2.6cqi;padding:3.4cqi 4.4cqi;background:#1f1f24;border-bottom:.25cqi solid #2c2c33}
+.m-schwager__kopf i{width:7cqi;height:7cqi;border-radius:50%;background:linear-gradient(135deg,#0b9fbd,#8613a1)}
+.m-schwager__kopf b{display:block;font:600 3.3cqi/1.1 "BW Inter",sans-serif;color:#fff}
+.m-schwager__kopf small{display:block;margin-top:.6cqi;font:400 2.3cqi/1.2 "BW Inter",sans-serif;color:#8e8e93}
+.m-schwager__verlauf{display:flex;flex-direction:column;gap:3cqi;padding:4.4cqi}
+.m-schwager__z{display:flex;align-items:flex-end;gap:2cqi;max-width:92%}
+.m-schwager__z > i{flex:none;width:5.4cqi;height:5.4cqi;border-radius:50%;background:#3a3a44;display:grid;place-items:center;font:600 2.4cqi/1 "BW Inter",sans-serif;font-style:normal;color:#e5e5ea}
+.m-schwager__z p{margin:0;padding:2.2cqi 3cqi;border-radius:3cqi 3cqi 3cqi .8cqi;background:#2a2a31;color:#f2f2f7;font:400 3.2cqi/1.3 "BW Inter",sans-serif;text-wrap:pretty}
+.m-schwager__z p small{display:block;margin-bottom:.8cqi;font:600 2.3cqi/1 "BW Inter",sans-serif;color:#5fd3ea}
+.m-schwager__z--ich{align-self:flex-end;max-width:74%}
+.m-schwager__z--ich p{border-radius:3cqi 3cqi .8cqi 3cqi;background:linear-gradient(120deg,#0b9fbd,#6a2bb0);color:#fff}
+</style>
+<div class="po m m--hellmesh m-schwager" aria-label="Posting {{ x.nr }}">
+  <h3 class="m-k">{{ H | safe }}</h3>
+  <div class="m-schwager__chat" aria-hidden="true">
+    <div class="m-schwager__kopf"><i></i><div><b>Familie</b><small>Mama, Papa, Tobi, Lena, du</small></div></div>
+    <div class="m-schwager__verlauf">
+      {%- for c in D.chat %}
+      {%- if c[1] == "ich" %}
+      <div class="m-schwager__z m-schwager__z--ich"><p>{{ c[0] }}</p></div>
+      {%- else %}
+      <div class="m-schwager__z"><i>{{ c[2] | first }}</i><p><small>{{ c[2] }}</small>{{ c[0] }}</p></div>
+      {%- endif %}
+      {%- endfor %}
+    </div>
+  </div>
+</div>

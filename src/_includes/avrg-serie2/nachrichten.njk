@@ -1,0 +1,29 @@
+{#- 43 Nachrichten: Fernseher mit Nachrichtensendung, abstraktes Studio, Bauchbinde und Laufband. Kein Sender-Logo. -#}
+<style>
+.m-nachrichten .m-k .bw__v{display:block}
+.m-nachrichten__tv{position:absolute;left:6cqi;right:6cqi;top:53cqi;padding:1.2cqi;border-radius:2.4cqi;background:#16161b;box-shadow:inset 0 0 0 .35cqi #33333d,0 6cqi 14cqi -4cqi rgba(0,0,0,.8)}
+.m-nachrichten__bild{position:relative;aspect-ratio:16/9;border-radius:1.3cqi;overflow:hidden;background:radial-gradient(60% 70% at 78% 30%,rgba(18,196,236,.55),transparent 70%),radial-gradient(60% 70% at 15% 20%,rgba(134,19,161,.55),transparent 70%),linear-gradient(180deg,#0f2440,#0a1428)}
+.m-nachrichten__wand{position:absolute;right:8%;top:10%;width:46%;aspect-ratio:16/10;border-radius:.8cqi;background:linear-gradient(140deg,rgba(255,255,255,.2),rgba(255,255,255,.05));box-shadow:inset 0 0 0 .25cqi rgba(255,255,255,.25);display:grid;place-items:center;font:700 8cqi/1 "BW Tight",sans-serif;letter-spacing:-.03em;color:rgba(255,255,255,.9)}
+.m-nachrichten__person{position:absolute;left:24%;bottom:0;width:26%;height:66%}
+.m-nachrichten__person::before{content:"";position:absolute;left:50%;top:0;width:36%;aspect-ratio:1;transform:translateX(-50%);border-radius:50%;background:#c9a58a}
+.m-nachrichten__person::after{content:"";position:absolute;left:0;right:0;bottom:0;height:58%;border-radius:45% 45% 0 0;background:#1d2a44;box-shadow:inset 0 0 0 .2cqi rgba(255,255,255,.08)}
+.m-nachrichten__binde{position:absolute;left:4%;right:10%;bottom:15%}
+.m-nachrichten__binde b{display:block;padding:1.6cqi 2.4cqi;background:#fff;color:var(--tinte);font:700 4.2cqi/1.05 "BW Tight",sans-serif;letter-spacing:-.02em}
+.m-nachrichten__binde span{display:inline-block;padding:1.2cqi 2.4cqi;background:linear-gradient(100deg,#0b9fbd,#8613a1);color:#fff;font:600 2.7cqi/1 "BW Inter",sans-serif}
+.m-nachrichten__band{position:absolute;left:0;right:0;bottom:0;display:flex;align-items:center;height:10%;background:#0b0b10;white-space:nowrap;overflow:hidden}
+.m-nachrichten__band em{flex:none;height:100%;display:grid;place-items:center;padding:0 2cqi;background:#fff;color:var(--tinte);font:700 2.3cqi/1 "BW Inter",sans-serif;font-style:normal}
+.m-nachrichten__band span{padding-left:2cqi;font:600 2.4cqi/1 "BW Inter",sans-serif;color:#e5e5ea}
+.m-nachrichten__fuss{position:absolute;left:50%;top:100%;width:22cqi;height:5cqi;transform:translateX(-50%);background:linear-gradient(180deg,#22222a,#121216);clip-path:polygon(38% 0,62% 0,72% 100%,28% 100%)}
+.m-nachrichten__sockel{position:absolute;left:50%;top:calc(100% + 5cqi);width:30cqi;height:1.4cqi;transform:translateX(-50%);border-radius:1cqi;background:#22222a}
+</style>
+<div class="po m m--nacht m-nachrichten" aria-label="Posting {{ x.nr }}">
+  <h3 class="m-k">{{ H | safe }}</h3>
+  <div class="m-nachrichten__tv" aria-hidden="true">
+    <div class="m-nachrichten__bild">
+      <div class="m-nachrichten__wand">2027</div>
+      <div class="m-nachrichten__binde"><b>{{ D.bauchbinde[0] }}</b><span>{{ D.bauchbinde[1] }}</span></div>
+      <div class="m-nachrichten__band"><em>19:00</em><span>{{ D.band }} · {{ D.band }}</span></div>
+    </div>
+    <div class="m-nachrichten__fuss"></div><div class="m-nachrichten__sockel"></div>
+  </div>
+</div>

@@ -1,0 +1,32 @@
+{#- 39 Banktermin: Tagesansicht im Kalender. 16 Uhr steht die Hausbank, um 14 Uhr ein leerer grauer Platz „Du“. -#}
+<style>
+.m-banktermin .m-k .bw__v{display:block}
+.m-banktermin__kal{position:absolute;left:7cqi;right:7cqi;top:44cqi;border-radius:4cqi;background:#fff;color:var(--tinte);box-shadow:0 5cqi 12cqi -4cqi rgba(30,0,60,.55);overflow:hidden}
+.m-banktermin__kopf{display:flex;align-items:baseline;gap:2cqi;padding:4.4cqi 5cqi 3.4cqi;border-bottom:.3cqi solid #ececf0}
+.m-banktermin__kopf b{font:700 5cqi/1 "BW Tight",sans-serif;letter-spacing:-.02em}
+.m-banktermin__kopf span{font:600 3cqi/1 "BW Inter",sans-serif;color:var(--grau)}
+.m-banktermin__tag{position:relative;margin:0 5cqi;height:58cqi}
+.m-banktermin__std{position:absolute;left:0;right:0;height:0;border-top:.25cqi solid #ececf0}
+.m-banktermin__std small{position:absolute;left:0;top:-1.3cqi;font:400 2.4cqi/1 "BW Inter",sans-serif;color:#8e8e93;background:#fff;padding-right:1.6cqi}
+.m-banktermin__e{position:absolute;left:11cqi;right:0;display:grid;align-content:start;gap:1.2cqi;padding:2.6cqi 3cqi;border-radius:1.8cqi}
+.m-banktermin__e--bank{top:37.4cqi;height:15.6cqi;background:#e3f4f8;box-shadow:inset .9cqi 0 0 #0b9fbd}
+.m-banktermin__e--bank b{font:600 3.3cqi/1.15 "BW Inter",sans-serif;color:#0a5466}
+.m-banktermin__e--bank span{font:400 2.6cqi/1.2 "BW Inter",sans-serif;color:#2c6c7c}
+.m-banktermin__e--bank em{display:flex;align-items:center;gap:1.2cqi;font:600 2.4cqi/1 "BW Inter",sans-serif;font-style:normal;color:#0a7d6a}
+.m-banktermin__e--bank em svg{width:2.8cqi;height:2.8cqi}
+.m-banktermin__e--du{top:4.4cqi;height:15.6cqi;place-content:center start;border:.4cqi dashed #c7c7cc}
+.m-banktermin__e--du b{font:600 3.3cqi/1 "BW Inter",sans-serif;color:#a1a1a6}
+</style>
+<div class="po m m--tief m-banktermin" aria-label="Posting {{ x.nr }}">
+  <h3 class="m-k">{{ H | safe }}</h3>
+  <div class="m-banktermin__kal" aria-hidden="true">
+    <div class="m-banktermin__kopf"><b>Donnerstag</b><span>14. Januar</span></div>
+    <div class="m-banktermin__tag">
+      {%- for h in [14,15,16,17] %}
+      <div class="m-banktermin__std" style="top:{{ 4 + loop.index0 * 16.5 }}cqi"><small>{{ h }}:00</small></div>
+      {%- endfor %}
+      <div class="m-banktermin__e m-banktermin__e--du"><b>Du</b></div>
+      <div class="m-banktermin__e m-banktermin__e--bank"><b>{{ D.termin[0] }}</b><span>{{ D.termin[1] }}</span><em><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>{{ D.termin[2] }}</em></div>
+    </div>
+  </div>
+</div>

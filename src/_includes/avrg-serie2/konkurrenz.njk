@@ -1,0 +1,26 @@
+{#- 57 Konkurrenz: Beitrag eines anderen Versicherungsbüros zum Depot, darunter die Likes, hervorgehoben „Familie Becker“. -#}
+<style>
+.m-konkurrenz .m-k .bw__v{display:block}
+.m-konkurrenz__beitrag{position:absolute;left:12cqi;right:12cqi;top:39cqi;border-radius:3.6cqi;background:#fff;color:var(--tinte);overflow:hidden;box-shadow:0 6cqi 16cqi -4cqi rgba(0,0,0,.8)}
+.m-konkurrenz__kopf{display:flex;align-items:center;gap:2.4cqi;padding:3.4cqi 4cqi}
+.m-konkurrenz__kopf i{display:grid;place-items:center;width:7cqi;height:7cqi;border-radius:50%;background:#dfe5ee;color:#3d5a80;font:700 3cqi/1 "BW Inter",sans-serif;font-style:normal}
+.m-konkurrenz__kopf b{display:block;font:600 3cqi/1.1 "BW Inter",sans-serif}
+.m-konkurrenz__kopf span{display:block;margin-top:.6cqi;font:400 2.3cqi/1 "BW Inter",sans-serif;color:var(--grau)}
+.m-konkurrenz__bild{display:flex;flex-direction:column;justify-content:flex-end;aspect-ratio:1.55;padding:5.4cqi 6cqi;background:linear-gradient(160deg,#3d5a80,#2a3f5f);color:#fff}
+.m-konkurrenz__bild small{font:600 2.6cqi/1 "BW Inter",sans-serif;color:rgba(255,255,255,.7)}
+.m-konkurrenz__bild b{margin-top:2.4cqi;font:700 6.4cqi/1.02 "BW Tight",sans-serif;letter-spacing:-.03em}
+.m-konkurrenz__likes{display:flex;align-items:center;gap:2.4cqi;padding:3.4cqi 4cqi 3.8cqi;font:400 2.9cqi/1.2 "BW Inter",sans-serif;color:var(--grau)}
+.m-konkurrenz__likes i{flex:none;display:grid;place-items:center;width:5.4cqi;height:5.4cqi;border-radius:50%;background:#3d5a80;color:#fff}
+.m-konkurrenz__likes i svg{width:3cqi;height:3cqi}
+.m-konkurrenz__likes mark{padding:.3cqi 1cqi;margin:0 -.4cqi;border-radius:1cqi;background:linear-gradient(100deg,rgba(18,196,236,.22),rgba(169,63,232,.22));color:var(--tinte);font-weight:600}
+</style>
+<div class="po m m--schwarz m-konkurrenz" aria-label="Posting {{ x.nr }}">
+  <h3 class="m-k">{{ H | safe }}</h3>
+  {%- set teil = D.beitrag.split(": ") %}
+  {%- set nm = D.likes.split(" und ") %}
+  <div class="m-konkurrenz__beitrag" aria-hidden="true">
+    <div class="m-konkurrenz__kopf"><i>{{ D.absender[0] }}</i><div><b>{{ D.absender }}</b><span>2 Std.</span></div></div>
+    <div class="m-konkurrenz__bild"><small>{{ teil[0] }}</small><b>{{ teil[1] if teil[1] else D.beitrag }}</b></div>
+    <p class="m-konkurrenz__likes"><i><svg viewBox="0 0 24 24" fill="currentColor"><path d="M2 10h4v11H2zM8 21h9.5a2.5 2.5 0 0 0 2.4-1.9l1.5-6.6A2.5 2.5 0 0 0 19 9.5h-5l.8-4a2 2 0 0 0-3.6-1.4L8 9z"/></svg></i><span><mark>{{ nm[0] }}</mark> und {{ nm[1] }}</span></p>
+  </div>
+</div>

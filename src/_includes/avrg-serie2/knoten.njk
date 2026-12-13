@@ -1,0 +1,16 @@
+{#- 58 Knoten: links die Reform als wirres Knäuel, rechts eine einzige gerade Linie im Verlauf bis zum Punkt „30 Minuten“. -#}
+<style>
+.m-knoten .m-k .bw__v{display:block}
+.m-knoten__bild{position:absolute;left:4cqi;right:4cqi;top:44cqi;width:92cqi;height:auto;overflow:visible}
+.m-knoten__ende{position:absolute;right:5cqi;top:79cqi;margin:0;text-align:right;font:700 5.6cqi/1 "BW Tight",sans-serif;letter-spacing:-.02em;color:var(--tinte)}
+</style>
+<div class="po m m--hellmesh m-knoten" aria-label="Posting {{ x.nr }}">
+  <h3 class="m-k">{{ H | safe }}</h3>
+  <svg class="m-knoten__bild" viewBox="0 0 920 560" aria-hidden="true">
+    <defs><linearGradient id="m-knoten-v" x1="480" y1="0" x2="860" y2="0" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#0b9fbd"/><stop offset="1" stop-color="#8613a1"/></linearGradient></defs>
+    <path d="M40 300C67 277 155 189 200 161C245 134 299 122 311 135C323 147 306 210 272 234C239 259 138 279 110 283C81 286 102 281 103 257C103 234 92 119 114 141C136 163 231 384 234 391C237 399 121 179 132 186C144 193 278 422 303 432C329 442 266 296 286 245C306 194 406 132 422 126C438 120 429 204 382 208C335 213 170 120 139 150C108 180 193 361 195 387C197 414 133 333 151 308C170 283 269 233 307 237C345 240 358 322 380 330C402 338 423 293 440 285C457 277 460 281 480 280" fill="none" stroke="#1d1d1f" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" opacity=".8"/>
+    <path d="M480 280H860" fill="none" stroke="url(#m-knoten-v)" stroke-width="9" stroke-linecap="round"/>
+    <circle cx="860" cy="280" r="22" fill="#8613a1"/><circle cx="860" cy="280" r="40" fill="#8613a1" opacity=".16"/>
+  </svg>
+  <p class="m-knoten__ende">{{ D.ende }}</p>
+</div>

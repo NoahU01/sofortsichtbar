@@ -1,0 +1,42 @@
+{#- 63 Route: Kartenausschnitt mit langer Route und „40 Min.“, darüber die Karte „Videogespräch · 30 Min.“ -#}
+<style>
+.m-route .m-k .bw__v{display:block}
+.m-route__karte{position:absolute;left:7cqi;top:38cqi;width:86cqi;height:62cqi;border-radius:4cqi;overflow:hidden;background:#eceef1;box-shadow:0 0 0 .3cqi rgba(29,29,31,.06),0 4cqi 10cqi -4cqi rgba(20,0,60,.3)}
+.m-route__karte > svg{position:absolute;inset:0;width:100%;height:100%}
+.m-route__zeit{position:absolute;left:47cqi;top:21cqi;display:flex;align-items:center;gap:1.4cqi;padding:1.8cqi 2.8cqi;border-radius:99px;background:#1d1d1f;color:#fff;font:600 3.4cqi/1 "BW Inter",sans-serif;box-shadow:0 1.4cqi 3cqi -1cqi rgba(0,0,0,.4)}
+.m-route__zeit svg{width:3.8cqi;height:3.8cqi}
+.m-route__video{position:absolute;left:13cqi;right:13cqi;top:89cqi;display:grid;grid-template-columns:auto 1fr;column-gap:3.4cqi;row-gap:1cqi;align-items:center;padding:4.4cqi 5cqi;border-radius:4cqi;background:#fff;box-shadow:0 0 0 .3cqi rgba(29,29,31,.05),0 5cqi 12cqi -4cqi rgba(20,0,60,.4)}
+.m-route__video i{grid-row:span 2;display:grid;place-items:center;width:11cqi;height:11cqi;border-radius:3cqi;background:linear-gradient(135deg,#0b9fbd,#8613a1)}
+.m-route__video i svg{width:6cqi;height:6cqi;color:#fff}
+.m-route__video b{font:700 5cqi/1 "BW Tight",sans-serif;letter-spacing:-.02em;color:var(--tinte)}
+.m-route__video span{font:400 3.1cqi/1.2 "BW Inter",sans-serif;color:var(--grau)}
+</style>
+<div class="po m m--hellmesh m-route" aria-label="Posting {{ x.nr }}">
+  <h3 class="m-k">{{ H | safe }}</h3>
+  <div class="m-route__karte" aria-hidden="true">
+    <svg viewBox="0 0 86 62" preserveAspectRatio="none">
+      <path d="M-2 44 Q20 38 30 46 T60 50 L90 54 V64 H-2Z" fill="#d3e5ef"/>
+      <rect x="58" y="4" width="20" height="14" rx="2" fill="#dcebd8"/>
+      <rect x="4" y="8" width="14" height="10" rx="2" fill="#dcebd8"/>
+      <g stroke="#fff" stroke-linecap="round" fill="none">
+        <path d="M-2 26 H90" stroke-width="2.6"/>
+        <path d="M24 -2 V64" stroke-width="2.6"/>
+        <path d="M52 -2 L46 64" stroke-width="2"/>
+        <path d="M-2 10 L40 20 L90 12" stroke-width="1.6"/>
+        <path d="M70 -2 V64" stroke-width="1.6"/>
+        <path d="M-2 36 H24 M52 36 H90" stroke-width="1.4"/>
+        <path d="M10 -2 V26 M38 26 V58" stroke-width="1.2"/>
+      </g>
+      <path d="M11 40 H24 V26 H70 V8" fill="none" stroke="#fff" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M11 40 H24 V26 H70 V8" fill="none" stroke="#0b9fbd" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="11" cy="40" r="2.6" fill="#fff" stroke="#1d1d1f" stroke-width="1.2"/>
+      <circle cx="70" cy="8" r="3.2" fill="#8613a1" stroke="#fff" stroke-width="1.2"/>
+    </svg>
+    <span class="m-route__zeit"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 16v-3.5l2-5A2 2 0 0 1 7.9 6h8.2a2 2 0 0 1 1.9 1.5l2 5V16"/><path d="M3 16h18v2.5H3zM6 18.5V20M18 18.5V20"/><circle cx="7.5" cy="13" r=".6" fill="currentColor"/><circle cx="16.5" cy="13" r=".6" fill="currentColor"/></svg>{{ D.anfahrt }}</span>
+  </div>
+  <div class="m-route__video" aria-hidden="true">
+    <i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"><rect x="2.5" y="6" width="13" height="12" rx="2.5"/><path d="M15.5 10.5 21 7v10l-5.5-3.5z"/></svg></i>
+    <b>Videogespräch</b>
+    <span>30 Min. · ohne Anfahrt</span>
+  </div>
+</div>

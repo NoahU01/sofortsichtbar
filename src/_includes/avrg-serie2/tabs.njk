@@ -1,0 +1,35 @@
+{#- 45 Tabs: Browser mit Tab-Leiste an der Seite. 14 Tabs offen, alle zur selben Frage, die Seite bleibt leer. -#}
+<style>
+.m-tabs .m-k .bw__v{display:block}
+.m-tabs__fenster{position:absolute;left:7cqi;right:-10cqi;top:42cqi;bottom:8cqi;border-radius:3cqi 0 0 3cqi;background:#fff;color:var(--tinte);overflow:hidden;box-shadow:0 5cqi 12cqi -4cqi rgba(30,0,60,.55);display:grid;grid-template-columns:58cqi minmax(0,1fr);grid-template-rows:auto minmax(0,1fr)}
+.m-tabs__leiste{grid-column:1 / -1;display:flex;align-items:center;gap:1.4cqi;padding:2.6cqi 3.4cqi;background:#f2f2f7;border-bottom:.25cqi solid #e5e5ea}
+.m-tabs__leiste i{width:1.9cqi;height:1.9cqi;border-radius:50%;background:#d1d1d6}
+.m-tabs__leiste span{margin-left:2.6cqi;flex:1;height:4.6cqi;border-radius:1.4cqi;background:#fff;box-shadow:inset 0 0 0 .25cqi #e5e5ea}
+.m-tabs__seite{padding:3cqi 2.4cqi;background:#f7f7fa;border-right:.25cqi solid #e5e5ea;display:grid;align-content:start;gap:.9cqi}
+.m-tabs__zahl{display:flex;align-items:center;justify-content:space-between;padding:0 1.6cqi 1.8cqi;font:600 2.6cqi/1 "BW Inter",sans-serif;color:var(--grau)}
+.m-tabs__zahl b{min-width:5.4cqi;height:5.4cqi;padding:0 1.2cqi;border-radius:1.4cqi;box-shadow:inset 0 0 0 .45cqi var(--tinte);display:grid;place-items:center;font:700 3cqi/1 "BW Inter",sans-serif;color:var(--tinte)}
+.m-tabs__tab{display:flex;align-items:center;gap:1.8cqi;padding:2.2cqi 1.8cqi;border-radius:1.4cqi;font:400 3.2cqi/1 "BW Inter",sans-serif;white-space:nowrap;overflow:hidden}
+.m-tabs__tab i{flex:none;width:3cqi;height:3cqi;border-radius:.8cqi;background:#d1d1d6}
+.m-tabs__tab span{overflow:hidden;text-overflow:ellipsis}
+.m-tabs__tab--aktiv{background:#fff;box-shadow:0 .3cqi 1cqi rgba(0,0,0,.08);font-weight:600}
+.m-tabs__tab--aktiv i{background:linear-gradient(135deg,#0b9fbd,#8613a1)}
+.m-tabs__mehr{padding:1.4cqi 1.6cqi 0;font:400 2.5cqi/1 "BW Inter",sans-serif;color:#8e8e93}
+.m-tabs__inhalt{padding:5cqi 4cqi;display:grid;align-content:start;gap:2cqi}
+.m-tabs__inhalt i{display:block;height:1.6cqi;border-radius:1cqi;background:#ececf0}
+.m-tabs__inhalt i:first-child{height:3.4cqi;width:80%;margin-bottom:2cqi}
+.m-tabs__inhalt i:nth-child(3n){width:70%}
+</style>
+<div class="po m m--tief m-tabs" aria-label="Posting {{ x.nr }}">
+  <h3 class="m-k">{{ H | safe }}</h3>
+  <div class="m-tabs__fenster" aria-hidden="true">
+    <div class="m-tabs__leiste"><i></i><i></i><i></i><span></span></div>
+    <div class="m-tabs__seite">
+      <div class="m-tabs__zahl">Offene Tabs<b>14</b></div>
+      {%- for t in D.tabs %}
+      <div class="m-tabs__tab{% if loop.last %} m-tabs__tab--aktiv{% endif %}"><i></i><span>{{ t }}</span></div>
+      {%- endfor %}
+      <div class="m-tabs__mehr">und 7 weitere</div>
+    </div>
+    <div class="m-tabs__inhalt"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+  </div>
+</div>

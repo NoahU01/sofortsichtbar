@@ -1,0 +1,28 @@
+{#- 53 Zwei Karten: links „Du“ mit allem, was du über den Kunden weißt, rechts „App“ mit leeren Feldern. -#}
+<style>
+.m-zweikarten .m-k .bw__v{display:block}
+.m-zweikarten__paar{position:absolute;left:7cqi;right:7cqi;top:46cqi;display:grid;grid-template-columns:1fr 1fr;gap:4cqi;align-items:stretch}
+.m-zweikarten__karte{padding:5cqi 4.6cqi;border-radius:4cqi;background:#fff;box-shadow:0 0 0 .3cqi rgba(29,29,31,.05),0 4cqi 10cqi -4cqi rgba(20,0,60,.28)}
+.m-zweikarten__kopf{display:flex;align-items:center;gap:2.6cqi;margin:0 0 4.4cqi}
+.m-zweikarten__kopf i{display:grid;place-items:center;width:8.4cqi;height:8.4cqi;border-radius:50%;background:linear-gradient(135deg,#0b9fbd,#8613a1);color:#fff;font:700 3.4cqi/1 "BW Tight",sans-serif;font-style:normal}
+.m-zweikarten__kopf b{font:700 5.2cqi/1 "BW Tight",sans-serif;letter-spacing:-.02em;color:var(--tinte)}
+.m-zweikarten__app .m-zweikarten__kopf i{background:#e5e5ea;color:#8e8e93}
+.m-zweikarten__app .m-zweikarten__kopf i svg{width:4.4cqi;height:4.4cqi}
+.m-zweikarten__liste{display:grid;gap:0;margin:0;padding:0;list-style:none}
+.m-zweikarten__liste li{display:flex;align-items:center;gap:2cqi;min-height:9cqi;border-top:.25cqi solid #ececf0;font:600 3cqi/1.15 "BW Inter",sans-serif;color:var(--tinte)}
+.m-zweikarten__liste svg{flex:none;width:3.6cqi;height:3.6cqi;color:#8613a1}
+.m-zweikarten__liste li.leer::before{content:"";flex:1;height:2.2cqi;border-radius:1cqi;background:#f0f0f3}
+</style>
+<div class="po m m--hellmesh m-zweikarten" aria-label="Posting {{ x.nr }}">
+  <h3 class="m-k">{{ H | safe }}</h3>
+  <div class="m-zweikarten__paar" aria-hidden="true">
+    <div class="m-zweikarten__karte">
+      <p class="m-zweikarten__kopf"><i><svg viewBox="0 0 24 24" fill="currentColor" style="width:4.6cqi;height:4.6cqi"><circle cx="12" cy="8.2" r="4.2"/><path d="M4.2 20.5c.6-4.3 3.9-6.8 7.8-6.8s7.2 2.5 7.8 6.8z"/></svg></i><b>Du</b></p>
+      <ul class="m-zweikarten__liste">{% for t in D.du %}<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>{{ t }}</li>{% endfor %}</ul>
+    </div>
+    <div class="m-zweikarten__karte m-zweikarten__app">
+      <p class="m-zweikarten__kopf"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><rect x="6" y="2.5" width="12" height="19" rx="3"/><path d="M10.5 18.5h3" stroke-linecap="round"/></svg></i><b>App</b></p>
+      <ul class="m-zweikarten__liste">{% for t in D.app %}<li style="color:var(--grau)">{{ t }}</li>{% endfor %}{% for i in range(0, D.du.length - D.app.length) %}<li class="leer"></li>{% endfor %}</ul>
+    </div>
+  </div>
+</div>

@@ -54,6 +54,10 @@
           "href": "/zielgruppen/avrg/",
           "children": [
             {
+              "label": "Redaktionsplan · Postings und Reels (neu)",
+              "href": "/entwicklung/kampagnen/avrg/redaktionsplan/"
+            },
+            {
               "label": "LIVE · Landingpage /zielgruppen/avrg (aus Black Week 3.0)",
               "href": "/zielgruppen/avrg/"
             },

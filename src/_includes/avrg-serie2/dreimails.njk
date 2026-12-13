@@ -1,0 +1,21 @@
+{#- 59 Drei Mails: Posteingang des Kunden mit genau drei Mails von dir, nummeriert 1 · 2 · 3, jede mit Knopf „Termin“. -#}
+{%- set vorschau = ["Was 2027 kommt und für wen.","Was sich für Ihren Vertrag ändert.","Zehn Minuten, dann wissen Sie es."] -%}
+<style>
+.m-dreimails .m-k .bw__v{display:block}
+.m-dreimails__liste{position:absolute;left:7cqi;right:7cqi;top:46cqi;border-radius:3.6cqi;background:#fff;color:var(--tinte);overflow:hidden;box-shadow:0 5cqi 12cqi -4cqi rgba(0,20,40,.5)}
+.m-dreimails__zeile{display:grid;grid-template-columns:auto minmax(0,1fr) auto;grid-template-rows:auto auto auto;column-gap:3.4cqi;row-gap:.9cqi;align-items:center;padding:4.2cqi 4.4cqi;border-bottom:.25cqi solid #ececf0}
+.m-dreimails__zeile:last-child{border-bottom:0}
+.m-dreimails__zeile i{grid-row:span 3;align-self:start;display:grid;place-items:center;width:8cqi;height:8cqi;border-radius:50%;background:linear-gradient(135deg,#0b9fbd,#8613a1);color:#fff;font:700 3.8cqi/1 "BW Tight",sans-serif;font-style:normal}
+.m-dreimails__zeile em{grid-column:2;font:600 2.5cqi/1 "BW Inter",sans-serif;font-style:normal;color:var(--grau)}
+.m-dreimails__zeile b{grid-column:2;font:600 3.3cqi/1.15 "BW Inter",sans-serif}
+.m-dreimails__zeile span{grid-column:2;font:400 2.7cqi/1.2 "BW Inter",sans-serif;color:var(--grau);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.m-dreimails__zeile a{grid-column:3;grid-row:1 / span 3;padding:2cqi 3.4cqi;border-radius:99px;background:#f0eef8;color:#8613a1;font:600 2.7cqi/1 "BW Inter",sans-serif;text-decoration:none}
+</style>
+<div class="po m m--petrolmesh m-dreimails" aria-label="Posting {{ x.nr }}">
+  <h3 class="m-k">{{ H | safe }}</h3>
+  <div class="m-dreimails__liste" aria-hidden="true">
+    {%- for m in D.mails %}
+    <div class="m-dreimails__zeile"><i>{{ loop.index }}</i><em>Du</em><b>{{ m }}</b><span>{{ vorschau[loop.index0] }}</span><a>Termin</a></div>
+    {%- endfor %}
+  </div>
+</div>

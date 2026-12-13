@@ -1,0 +1,27 @@
+{#- 46 Pingpong: Mailverlauf über eine Woche, jede Antwort eine Stufe weiter eingerückt. Unten der Knopf „Termin wählen“. -#}
+<style>
+.m-pingpong .m-k .bw__v{display:block}
+.m-pingpong__betreff{position:absolute;left:7cqi;right:7cqi;top:35cqi;font:600 3cqi/1 "BW Inter",sans-serif;color:#86868b}
+.m-pingpong__liste{position:absolute;left:7cqi;right:7cqi;top:41cqi;display:grid;gap:2cqi}
+.m-pingpong__mail{display:grid;grid-template-columns:auto minmax(0,1fr) auto;column-gap:2.6cqi;row-gap:.9cqi;align-items:center;padding:2.8cqi 3.4cqi;border-radius:2.6cqi;background:#1c1c21;box-shadow:inset 0 0 0 .25cqi #2c2c33}
+.m-pingpong__mail i{grid-row:span 2;width:6cqi;height:6cqi;border-radius:50%;display:grid;place-items:center;font:600 2.5cqi/1 "BW Inter",sans-serif;font-style:normal;color:#fff;background:#3a3a44}
+.m-pingpong__mail--du i{background:linear-gradient(135deg,#0b9fbd,#8613a1)}
+.m-pingpong__mail b{font:600 2.6cqi/1 "BW Inter",sans-serif;color:#a1a1a6}
+.m-pingpong__mail small{grid-column:3;grid-row:1;font:400 2.4cqi/1 "BW Inter",sans-serif;color:#86868b}
+.m-pingpong__mail span{grid-column:2 / span 2;font:400 3.3cqi/1.25 "BW Inter",sans-serif;color:#f2f2f7}
+.m-pingpong__knopf{position:absolute;left:7cqi;right:7cqi;bottom:8cqi;display:flex;align-items:center;justify-content:center;gap:2cqi;padding:4cqi;border-radius:99px;background:linear-gradient(100deg,#0b9fbd,#8613a1);box-shadow:0 3cqi 8cqi -2cqi rgba(134,19,161,.6);font:700 5cqi/1 "BW Tight",sans-serif;letter-spacing:-.02em;color:#fff}
+.m-pingpong__knopf svg{width:5cqi;height:5cqi}
+</style>
+<div class="po m m--schwarz m-pingpong" aria-label="Posting {{ x.nr }}">
+  <h3 class="m-k">{{ H | safe }}</h3>
+  <div aria-hidden="true">
+    <p class="m-pingpong__betreff">Re: Re: Re: Termin</p>
+    <div class="m-pingpong__liste">
+      {%- for m in D.mails %}
+      {%- set du = loop.index is odd %}
+      <div class="m-pingpong__mail{% if du %} m-pingpong__mail--du{% endif %}" style="margin-left:{{ loop.index0 * 4 }}cqi"><i>{% if not du %}K{% endif %}</i><b>{% if du %}Du{% else %}Herr Krüger{% endif %}</b><small>{{ m[1] }}</small><span>{{ m[0] }}</span></div>
+      {%- endfor %}
+    </div>
+    <div class="m-pingpong__knopf"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><rect x="3.5" y="5" width="17" height="15" rx="2.5"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg>Termin wählen</div>
+  </div>
+</div>

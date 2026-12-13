@@ -1,0 +1,26 @@
+{#- 47 Fortschritt: senkrechter Zeitstrahl ab Januar. „Heute“ leuchtet weit vorn, danach verblasst der Weg bis zum Sommer. -#}
+<style>
+.m-fortschritt .m-k .bw__v{display:block}
+.m-fortschritt__strahl{position:absolute;left:7cqi;right:7cqi;top:42cqi;bottom:9cqi}
+.m-fortschritt__linie{position:absolute;left:3cqi;top:2cqi;bottom:2cqi;width:1cqi;margin-left:-.5cqi;border-radius:1cqi;background:linear-gradient(180deg,#0b9fbd 0%,#8613a1 22%,rgba(29,29,31,.14) 22.1%,rgba(29,29,31,.06) 100%)}
+.m-fortschritt__p{position:absolute;left:0;display:flex;align-items:center;gap:5cqi}
+.m-fortschritt__p i{flex:none;width:6cqi;height:6cqi;border-radius:50%;background:#f3f2f9;box-shadow:inset 0 0 0 .6cqi rgba(29,29,31,.2)}
+.m-fortschritt__p span{font:600 4.8cqi/1 "BW Inter",sans-serif;color:rgba(29,29,31,.4)}
+.m-fortschritt__p--start i{background:#0b9fbd;box-shadow:none}
+.m-fortschritt__p--start span{color:var(--tinte)}
+.m-fortschritt__p--heute i{width:6cqi;height:6cqi;background:linear-gradient(135deg,#0b9fbd,#8613a1);box-shadow:0 0 0 1.8cqi rgba(134,19,161,.16)}
+.m-fortschritt__p--heute span{font:700 7cqi/1 "BW Tight",sans-serif;letter-spacing:-.03em;background:linear-gradient(100deg,#0b9fbd,#8613a1);-webkit-background-clip:text;background-clip:text;color:transparent}
+.m-fortschritt__p--spaet span{color:rgba(29,29,31,.26)}
+.m-fortschritt__p--naechst span{color:rgba(29,29,31,.55)}
+</style>
+<div class="po m m--hellmesh m-fortschritt" aria-label="Posting {{ x.nr }}">
+  <h3 class="m-k">{{ H | safe }}</h3>
+  <div class="m-fortschritt__strahl" aria-hidden="true">
+    <i class="m-fortschritt__linie"></i>
+    <div class="m-fortschritt__p m-fortschritt__p--start" style="top:0"><i></i><span>{{ D.marken[0] }}</span></div>
+    <div class="m-fortschritt__p m-fortschritt__p--heute" style="top:14cqi"><i></i><span>Heute</span></div>
+    <div class="m-fortschritt__p m-fortschritt__p--naechst" style="top:34cqi"><i></i><span>{{ D.marken[1] }}</span></div>
+    <div class="m-fortschritt__p" style="top:51cqi"><i></i><span>{{ D.marken[2] }}</span></div>
+    <div class="m-fortschritt__p m-fortschritt__p--spaet" style="top:68cqi"><i></i><span>{{ D.marken[3] }}</span></div>
+  </div>
+</div>

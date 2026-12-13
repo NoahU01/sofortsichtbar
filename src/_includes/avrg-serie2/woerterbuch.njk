@@ -1,0 +1,21 @@
+{#- 38 Wörterbuch: links „Du sagst“, rechts „Dein Kunde hört“. -#}
+<style>
+.m-woerter__tafel{position:absolute;left:6cqi;right:6cqi;top:42cqi;display:grid;grid-template-columns:minmax(0,1.2fr) 9cqi minmax(0,1fr);grid-auto-rows:auto;align-content:start;row-gap:0;border-radius:4cqi;background:#fff;box-shadow:0 0 0 .3cqi rgba(29,29,31,.06),0 4cqi 10cqi -4cqi rgba(20,0,60,.3);padding:5cqi 5.4cqi 2cqi}
+.m-woerter__kopf{font:600 2.6cqi/1 "BW Inter",sans-serif;color:var(--grau);padding-bottom:3.4cqi}
+.m-woerter__kopf--r{text-align:left}
+.m-woerter__zeile{display:contents}
+.m-woerter__zeile > *{padding:4.4cqi 0;border-top:.3cqi solid #ececf0}
+.m-woerter__du{font:600 4.1cqi/1.1 "BW Inter",sans-serif;color:var(--tinte)}
+.m-woerter__pfeil{display:flex;align-items:center;justify-content:center}
+.m-woerter__pfeil svg{width:5cqi;height:5cqi;color:#a1a1aa;flex:none}
+.m-woerter__hoert{font:700 5.8cqi/1 "BW Tight",sans-serif;letter-spacing:-.02em;background:linear-gradient(100deg,#0b9fbd,#8613a1);-webkit-background-clip:text;background-clip:text;color:transparent}
+</style>
+<div class="po m m--hellmesh m-woerter" aria-label="Posting {{ x.nr }}">
+  <h3 class="m-k">{{ H | safe }}</h3>
+  <div class="m-woerter__tafel" aria-hidden="true">
+    <span class="m-woerter__kopf">Du sagst</span><span></span><span class="m-woerter__kopf m-woerter__kopf--r">Dein Kunde hört</span>
+    {%- for w in D.paare %}
+    <div class="m-woerter__zeile"><b class="m-woerter__du">{{ w[0] }}</b><span class="m-woerter__pfeil"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span><b class="m-woerter__hoert">{{ w[1] }}</b></div>
+    {%- endfor %}
+  </div>
+</div>

@@ -1,0 +1,24 @@
+{#- 64 Frageknopf: zwei Fragen, zwei Antworten. Oben „Haben Sie Interesse?“ → „Nein, danke.“ (grau), unten „Betrifft Sie das?“ → Antwort im Verlauf. -#}
+<style>
+.m-frageknopf .m-k .bw__v{display:block}
+.m-frageknopf__verlauf{position:absolute;left:7cqi;right:7cqi;top:43cqi;display:grid;gap:2.4cqi}
+.m-frageknopf__b{margin:0;max-width:72%;padding:3.4cqi 4.4cqi;border-radius:4.6cqi;font:400 4cqi/1.25 "BW Inter",sans-serif}
+.m-frageknopf__du{justify-self:end;background:#2c2c2e;color:#fff;border-bottom-right-radius:1.2cqi}
+.m-frageknopf__kunde{justify-self:start;background:#1c1c1e;color:#f5f5f7;border-bottom-left-radius:1.2cqi;box-shadow:inset 0 0 0 .3cqi #2c2c2e}
+.m-frageknopf__alt{opacity:.42;display:grid;gap:2.4cqi}
+.m-frageknopf__alt .m-frageknopf__kunde{color:#a1a1a6}
+.m-frageknopf__trenner{height:5cqi}
+.m-frageknopf__gut{font:700 5.6cqi/1.1 "BW Tight",sans-serif;letter-spacing:-.02em;color:#fff;background:linear-gradient(110deg,#0b9fbd,#8613a1);box-shadow:0 3cqi 9cqi -2cqi rgba(134,19,161,.55)}
+</style>
+<div class="po m m--schwarz m-frageknopf" aria-label="Posting {{ x.nr }}">
+  <h3 class="m-k">{{ H | safe }}</h3>
+  <div class="m-frageknopf__verlauf" aria-hidden="true">
+    <div class="m-frageknopf__alt">
+      <p class="m-frageknopf__b m-frageknopf__du">Haben Sie Interesse an unserem neuen Depot?</p>
+      <p class="m-frageknopf__b m-frageknopf__kunde">{{ D.antworten[0] }}</p>
+    </div>
+    <i class="m-frageknopf__trenner"></i>
+    <p class="m-frageknopf__b m-frageknopf__du">Betrifft Sie das neue Altersvorsorgedepot?</p>
+    <p class="m-frageknopf__b m-frageknopf__kunde m-frageknopf__gut">{{ D.antworten[1] }}</p>
+  </div>
+</div>

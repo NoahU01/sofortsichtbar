@@ -1,0 +1,48 @@
+{#- 67 Profil: Social-Profil im Handy, 0 Beiträge, viele Follower, Knopf „Folge ich“, darunter „Noch keine Beiträge“. -#}
+<style>
+.m-profil .m-k{text-wrap:balance}
+.m-profil .m-k .bw__v{display:block}
+.m-profil__handy{position:absolute;left:50%;top:40cqi;width:72cqi;height:104cqi;transform:translateX(-50%);padding:1.8cqi;border-radius:10cqi;background:#1b1b22;box-shadow:inset 0 0 0 .5cqi #3a3a46,0 6cqi 14cqi -4cqi rgba(20,0,60,.55)}
+.m-profil__glas{position:relative;height:100%;border-radius:8.4cqi;overflow:hidden;background:#fff;color:var(--tinte)}
+.m-profil__insel{position:absolute;left:50%;top:2.8cqi;width:17cqi;height:4.8cqi;border-radius:3cqi;background:#000;transform:translateX(-50%)}
+.m-profil__kopf{position:absolute;left:5cqi;right:5cqi;top:12cqi;display:grid;grid-template-columns:auto 1fr;column-gap:4cqi;align-items:center}
+.m-profil__bild{width:15cqi;height:15cqi;border-radius:50%;padding:.7cqi;background:linear-gradient(135deg,#0b9fbd,#8613a1)}
+.m-profil__bild span{display:grid;place-items:center;width:100%;height:100%;border-radius:50%;border:.6cqi solid #fff;background:#1d1d1f;color:#fff;font:700 4.4cqi/1 "BW Tight",sans-serif;letter-spacing:-.02em}
+.m-profil__zahlen{display:grid;grid-template-columns:repeat(3,1fr);text-align:center}
+.m-profil__zahlen b{display:block;font:700 4.4cqi/1 "BW Tight",sans-serif;letter-spacing:-.02em}
+.m-profil__zahlen small{display:block;margin-top:1cqi;font:400 2.4cqi/1 "BW Inter",sans-serif;color:var(--grau)}
+.m-profil__name{position:absolute;left:5cqi;right:5cqi;top:30cqi;margin:0;font:600 3.2cqi/1.2 "BW Inter",sans-serif}
+.m-profil__name small{display:block;font:400 2.7cqi/1.3 "BW Inter",sans-serif;color:var(--grau)}
+.m-profil__knoepfe{position:absolute;left:5cqi;right:5cqi;top:41cqi;display:grid;grid-template-columns:1fr 1fr;gap:1.6cqi}
+.m-profil__knoepfe span{display:flex;align-items:center;justify-content:center;gap:1cqi;height:7cqi;border-radius:1.8cqi;background:#efeff2;font:600 2.8cqi/1 "BW Inter",sans-serif}
+.m-profil__knoepfe svg{width:3cqi;height:3cqi}
+.m-profil__reiter{position:absolute;left:0;right:0;top:49cqi;display:grid;grid-template-columns:repeat(3,1fr);border-bottom:.25cqi solid #e5e5ea}
+.m-profil__reiter i{display:grid;place-items:center;height:7cqi;color:#c7c7cc}
+.m-profil__reiter i:first-child{color:var(--tinte);box-shadow:inset 0 -.5cqi 0 var(--tinte)}
+.m-profil__reiter svg{width:3.6cqi;height:3.6cqi}
+.m-profil__leer{position:absolute;left:0;right:0;top:60cqi;display:grid;justify-items:center;gap:2.4cqi;text-align:center}
+.m-profil__leer i{display:grid;place-items:center;width:12cqi;height:12cqi;border-radius:50%;box-shadow:inset 0 0 0 .45cqi var(--tinte)}
+.m-profil__leer svg{width:5.6cqi;height:5.6cqi}
+.m-profil__leer b{font:700 4.6cqi/1 "BW Tight",sans-serif;letter-spacing:-.02em}
+</style>
+<div class="po m m--hellmesh m-profil" aria-label="Posting {{ x.nr }}">
+  <h3 class="m-k">{{ H | safe }}</h3>
+  <div class="m-profil__handy" aria-hidden="true"><div class="m-profil__glas">
+    <i class="m-profil__insel"></i>
+    <div class="m-profil__kopf">
+      <span class="m-profil__bild"><span>DA</span></span>
+      <p class="m-profil__zahlen">{% for z in D.zahlen %}<span><b>{{ z }}</b><small>{{ D.beschriftung[loop.index0] }}</small></span>{% endfor %}</p>
+    </div>
+    <p class="m-profil__name">Deine Agentur<small>Versicherungen und Vorsorge</small></p>
+    <div class="m-profil__knoepfe"><span>Folge ich<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></span><span>Nachricht</span></div>
+    <div class="m-profil__reiter">
+      <i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3.5" y="3.5" width="17" height="17" rx="1.5"/><path d="M9.2 3.5v17M14.8 3.5v17M3.5 9.2h17M3.5 14.8h17"/></svg></i>
+      <i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><rect x="3.5" y="3.5" width="17" height="17" rx="4"/><path d="m10 8.5 5.5 3.5-5.5 3.5z"/></svg></i>
+      <i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><rect x="3.5" y="3.5" width="17" height="17" rx="4"/><circle cx="12" cy="10" r="3"/><path d="M6.5 18.5a6 6 0 0 1 11 0"/></svg></i>
+    </div>
+    <div class="m-profil__leer">
+      <i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M3 8.5A2 2 0 0 1 5 6.5h2.2L9 4h6l1.8 2.5H19a2 2 0 0 1 2 2V18a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><circle cx="12" cy="13" r="3.8"/></svg></i>
+      <b>Noch keine Beiträge</b>
+    </div>
+  </div></div>
+</div>

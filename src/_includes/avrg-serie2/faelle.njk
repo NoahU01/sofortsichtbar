@@ -1,0 +1,25 @@
+{#- 55 Fälle: Kartenstapel mit echten Kundenfällen, vorne „Dein Kunde“; ganz hinten blass die Beispielrechnung „Max Mustermann, 35“. -#}
+<style>
+.m-faelle .m-k .bw__v{display:inline}
+.m-faelle__stapel{position:absolute;left:7cqi;right:7cqi;top:44cqi;display:grid}
+.m-faelle__karte{grid-area:1/1;display:flex;align-items:flex-start;justify-content:space-between;height:40cqi;padding:3.6cqi 5cqi;border-radius:4cqi;background:#fff;color:var(--tinte);box-shadow:0 -1cqi 3cqi -1cqi rgba(20,0,60,.18)}
+.m-faelle__karte b{font:600 3.4cqi/1 "BW Inter",sans-serif}
+.m-faelle__karte span{font:400 3cqi/1 "BW Inter",sans-serif;color:var(--grau)}
+.m-faelle__muster{background:rgba(255,255,255,.28);box-shadow:inset 0 0 0 .3cqi rgba(255,255,255,.35);color:rgba(255,255,255,.85)}
+.m-faelle__muster b,.m-faelle__muster span{color:rgba(255,255,255,.85);text-decoration:line-through;text-decoration-thickness:.25cqi}
+.m-faelle__vorn{display:block;height:auto;padding:5cqi 5.4cqi;box-shadow:0 -1cqi 3cqi -1cqi rgba(20,0,60,.2),0 6cqi 14cqi -4cqi rgba(20,0,60,.55)}
+.m-faelle__vorn small{display:inline-block;padding:1.4cqi 2.6cqi;border-radius:99px;background:linear-gradient(100deg,#0b9fbd,#8613a1);color:#fff;font:600 2.6cqi/1 "BW Inter",sans-serif}
+.m-faelle__vorn b{display:block;margin-top:4.4cqi;font:700 8cqi/1 "BW Tight",sans-serif;letter-spacing:-.03em}
+.m-faelle__vorn span{display:block;margin-top:2cqi;font:600 4cqi/1.15 "BW Inter",sans-serif;color:#424245}
+</style>
+<div class="po m m--tief m-faelle" aria-label="Posting {{ x.nr }}">
+  <h3 class="m-k">{{ H | safe }}</h3>
+  <div class="m-faelle__stapel" aria-hidden="true">
+    <div class="m-faelle__karte m-faelle__muster" style="margin-top:0"><b>Max Mustermann, 35</b><span>Beispielrechnung</span></div>
+    {%- set hinten = D.karten.slice(1) | reverse %}
+    {%- for k in hinten %}
+    <div class="m-faelle__karte" style="margin-top:{{ loop.index * 7.6 }}cqi"><b>{{ k[0] }}</b><span>{{ k[1] }}</span></div>
+    {%- endfor %}
+    <div class="m-faelle__karte m-faelle__vorn" style="margin-top:{{ (hinten.length + 1) * 7.6 }}cqi"><small>Dein Kunde</small><b>{{ D.karten[0][0] }}</b><span>{{ D.karten[0][1] }}</span></div>
+  </div>
+</div>

@@ -1,0 +1,27 @@
+{#- 42 Signatur: Antwort auf eine Schadenmeldung, darunter die Signatur. Neu darin eine Zeile mit Frage und Knopf „Termin wählen“. -#}
+{%- set Z = D.zeile.split(": ") -%}
+<style>
+.m-signatur .m-k{font-size:7.4cqi}
+.m-signatur .m-k .bw__v{display:block}
+.m-signatur__mail{position:absolute;left:7cqi;right:7cqi;top:43cqi;border-radius:4cqi;background:#fff;color:var(--tinte);box-shadow:0 5cqi 12cqi -4cqi rgba(0,30,50,.55);overflow:hidden}
+.m-signatur__betreff{padding:3.6cqi 5cqi 3.2cqi;border-bottom:.25cqi solid #ececf0}
+.m-signatur__betreff b{display:block;font:600 3.4cqi/1.15 "BW Inter",sans-serif}
+.m-signatur__betreff small{display:block;margin-top:1cqi;font:400 2.4cqi/1.2 "BW Inter",sans-serif;color:var(--grau)}
+.m-signatur__text{padding:3.6cqi 5cqi 0;display:grid;gap:2cqi;font:400 3.1cqi/1.38 "BW Inter",sans-serif;color:#3a3a3c}
+.m-signatur__text p{margin:0}
+.m-signatur__sig{margin:3.4cqi 5cqi 0;padding-top:3cqi;border-top:.25cqi solid #ececf0;display:grid;gap:.9cqi;font:400 2.5cqi/1.3 "BW Inter",sans-serif;color:var(--grau)}
+.m-signatur__sig b{font:600 2.9cqi/1.2 "BW Inter",sans-serif;color:var(--tinte)}
+.m-signatur__neu{margin:3cqi 3cqi 3cqi;padding:3cqi 3.4cqi;border-radius:2.8cqi;background:linear-gradient(100deg,rgba(11,159,189,.1),rgba(134,19,161,.1));box-shadow:inset 0 0 0 .35cqi rgba(106,43,176,.35);display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:1cqi 3cqi}
+.m-signatur__neu small{font:600 2.4cqi/1 "BW Inter",sans-serif;color:#6a2bb0}
+.m-signatur__neu b{grid-column:1;font:600 3.4cqi/1.2 "BW Inter",sans-serif;color:var(--tinte)}
+.m-signatur__neu span{grid-column:2;grid-row:1 / span 2;padding:2.4cqi 3.6cqi;border-radius:99px;background:linear-gradient(100deg,#0b9fbd,#8613a1);color:#fff;font:600 2.9cqi/1 "BW Inter",sans-serif;white-space:nowrap}
+</style>
+<div class="po m m--petrolmesh m-signatur" aria-label="Posting {{ x.nr }}">
+  <h3 class="m-k">{{ H | safe }}</h3>
+  <div class="m-signatur__mail" aria-hidden="true">
+    <div class="m-signatur__betreff"><b>{{ D.mail[0] }}</b></div>
+    <div class="m-signatur__text"><p>{{ D.mail[1] | replace(", der", ",</p><p>der") | safe }}</p><p>Viele Grüße</p></div>
+    <div class="m-signatur__sig"><b>Jana Wolf · Versicherungsagentur Wolf</b><span>Hauptstraße 12 · 70173 Stuttgart · Telefon 0711 123 45 67</span></div>
+    <div class="m-signatur__neu"><small>{{ Z[0] }}</small><b>{{ Z[1] }}</b><span>{{ D.knopf }} ›</span></div>
+  </div>
+</div>

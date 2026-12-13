@@ -1,0 +1,639 @@
+{
+ "s2": {
+  "postings": [
+   {
+    "nr": 36,
+    "motiv": "blasen",
+    "h": "Jeder redet darüber. <v>Mit wem redet dein Kunde?</v>",
+    "idee": "Viele Sprechblasen aus Nachrichten, Kantine, Elternchat, Podcast (Zitate wie „Lohnt sich das?“, „Hab gehört, man kriegt was vom Staat“, „Muss ich da jetzt was machen?“), in der Mitte eine leere Blase mit „Du?“",
+    "li": "Mit dem Start des Altersvorsorgedepots läuft das Thema überall. In den Nachrichten, in der Kantine, im Elternchat.\n\nDein Kunde bekommt viele Meinungen und wenige Antworten. Am Ende redet er mit dem, der gerade da ist.\n\nSei du derjenige, mit einem klaren Angebot. 30 Minuten, in denen er erfährt, ob ihn das betrifft.\n\nDamit er das Angebot findet, brauchst du nur drei Dinge. Postings, die zeigen, dass du dich auskennst, eine Mail an deine Bestandskunden und eine Seite, auf der er direkt bucht.",
+    "fb": "Mit dem Start des Altersvorsorgedepots redet jeder darüber. Dein Kunde bekommt viele Meinungen und wenige Antworten.\n\nSei der, der ihm in 30 Minuten sagt, ob ihn das betrifft.",
+    "ko": "Viele Meinungen hat dein Kunde schon, eine Antwort fehlt ihm noch.",
+    "daten": {
+     "blasen": [
+      "Lohnt sich das?",
+      "Man kriegt da was vom Staat, oder?",
+      "Muss ich da jetzt was machen?",
+      "Mein Kollege hat das schon.",
+      "Ist das wie Riester?"
+     ]
+    }
+   },
+   {
+    "nr": 37,
+    "motiv": "sperrbild",
+    "h": "Termin gebucht. <v>Um 22:47 Uhr.</v>",
+    "idee": "iPhone-Sperrbildschirm nachts (dunkel, Uhrzeit 22:47 groß), darauf eine Mitteilung „Neuer Termin gebucht · Altersvorsorgedepot · Do., 10:30 Uhr“",
+    "li": "Wann denkt dein Kunde über seine Altersvorsorge nach? Sicher nicht dienstags um zehn, wenn dein Büro offen hat.\n\nEr denkt abends darüber nach, auf dem Sofa, wenn die Kinder schlafen. Genau dann liest er etwas über das Altersvorsorgedepot und fragt sich, ob ihn das betrifft.\n\nFindet er dann nur deine Telefonnummer, will er morgen anrufen. Meistens vergisst er es bis dahin.\n\nMit einer eigenen Seite zum Thema bucht er sich seinen Termin sofort, um 22:47 Uhr, ohne dass du ans Telefon musst.\n\nAm Morgen steht der Termin in deinem Kalender.",
+    "fb": "Wann denkt dein Kunde über seine Altersvorsorge nach? Abends auf dem Sofa, wenn dein Büro längst zu hat.\n\nMit einer eigenen Seite bucht er seinen Termin genau dann, und am Morgen steht er in deinem Kalender.",
+    "ko": "Dein Büro schließt um sechs, deine Seite nimmt auch um 22:47 Uhr Termine an.",
+    "daten": {
+     "uhr": "22:47",
+     "datum": "Mittwoch, 13. Januar",
+     "mitteilung": [
+      "Neuer Termin gebucht",
+      "Altersvorsorgedepot · Do., 10:30"
+     ]
+    }
+   },
+   {
+    "nr": 38,
+    "motiv": "woerterbuch",
+    "h": "Du sagst Förderung. <v>Dein Kunde hört Formular.</v>",
+    "idee": "Zwei Spalten wie ein Wörterbuch: links „Du sagst“, rechts „Dein Kunde hört“. Förderung → Formular, Zulage → Antrag, Günstigerprüfung → Steuerkram, Eigenbeitrag → Kosten",
+    "li": "Für dich ist Förderung ein gutes Wort. Es heißt Geld vom Staat, und das klingt nach Vorteil.\n\nDein Kunde hört etwas anderes. Er hört Formular, Antrag und Frist, und er denkt an die Zulage, die er bei Riester jedes Jahr vergessen hat.\n\nSo geht es mit vielen Begriffen. Was für dich ein Argument ist, ist für ihn Arbeit.\n\nAchte im nächsten Gespräch darauf, welche Wörter du benutzt. Sage nicht Förderung, sage, was er davon hat. Sage nicht Günstigerprüfung, sage, dass das Finanzamt für ihn rechnet.\n\nDann hört er, was du meinst.",
+    "fb": "Du sagst Förderung, dein Kunde hört Formular und Frist.\n\nSage nicht Förderung, sage, was er davon hat.",
+    "ko": "Was für dich ein Argument ist, ist für deinen Kunden oft Arbeit.",
+    "daten": {
+     "paare": [
+      [
+       "Förderung",
+       "Formular"
+      ],
+      [
+       "Zulage",
+       "Antrag"
+      ],
+      [
+       "Günstigerprüfung",
+       "Steuerkram"
+      ],
+      [
+       "Eigenbeitrag",
+       "Kosten"
+      ]
+     ]
+    }
+   },
+   {
+    "nr": 39,
+    "motiv": "banktermin",
+    "h": "Dein Kunde hat schon einen Termin. <v>Bei seiner Bank.</v>",
+    "idee": "Kalender-Eintrag auf dem Handy (Wochenansicht oder Termindetail): „Hausbank · Neue Altersvorsorge“, Do., 16:00 Uhr, „Einladung angenommen“. Daneben grau ein leerer Platz „Du“",
+    "li": "Die Hausbank deines Kunden hat schon eingeladen. Neue Altersvorsorge, persönliches Gespräch, Donnerstag um 16 Uhr.\n\nDein Kunde geht hin, weil er gefragt wurde. Ob die Bank seinen alten Riester-Vertrag und seine Familie kennt, spielt dabei keine Rolle. Sie war zuerst da.\n\nDu kennst ihn besser. Das nützt dir aber nur, wenn du dich auch meldest.\n\nWarte nicht, bis er von sich aus anruft. Schreibe ihm, biete ihm 30 Minuten an und lasse ihn den Termin selbst wählen.\n\nDie Bank hat einen Serienbrief geschickt. Du kannst ihm etwas Persönliches schicken.",
+    "fb": "Die Hausbank deines Kunden hat schon zum Gespräch über das Altersvorsorgedepot eingeladen.\n\nDu kennst ihn besser, aber das nützt nur, wenn du dich auch meldest.",
+    "ko": "Die Bank war zuerst da, weil sie gefragt hat.",
+    "daten": {
+     "termin": [
+      "Hausbank · Neue Altersvorsorge",
+      "Donnerstag, 16:00–17:00 Uhr",
+      "Einladung angenommen"
+     ]
+    }
+   },
+   {
+    "nr": 40,
+    "motiv": "uhr",
+    "h": "30 Minuten. <v>Dann weiß dein Kunde Bescheid.</v>",
+    "idee": "Große runde Uhr oder Küchenwecker mit einem Halbkreis-Segment im Verlauf (30 Minuten), daneben drei Häkchen-Zeilen: Betrifft mich das? · Wenn ja, wie? · Habe ich einen Vorteil?",
+    "li": "Wie lange dauert dein erstes Gespräch zum Altersvorsorgedepot? Wenn du ehrlich bist, eine Stunde, mit Unterlagen, Beispielrechnung und allem, was dazugehört.\n\nFür deinen Kunden ist das zu viel. Er will nicht alles wissen, er will wissen, ob es ihn betrifft.\n\nBiete ihm deshalb 30 Minuten an, in denen ihr drei Fragen klärt, nämlich ob es ihn betrifft, wie genau und ob er einen Vorteil hat.\n\nAm Ende nimmt er es mit oder hakt es ab, und beides ist ein klares Ergebnis.\n\n30 Minuten sagt man leichter zu als eine Stunde. Das merkst du an der Zahl der Termine.",
+    "fb": "Biete deinem Kunden 30 Minuten statt einer Stunde an, in denen ihr klärt, ob es ihn betrifft, wie genau und ob er einen Vorteil hat.\n\n30 Minuten sagt man leichter zu als eine Stunde.",
+    "ko": "Eine Stunde verschiebt man, 30 Minuten bucht man.",
+    "daten": {
+     "fragen": [
+      "Betrifft mich das?",
+      "Wenn ja, wie?",
+      "Habe ich einen Vorteil?"
+     ]
+    }
+   },
+   {
+    "nr": 41,
+    "motiv": "schwager",
+    "h": "Der Schwager hat einen Tipp. <v>Leider nicht dich.</v>",
+    "idee": "Chatverlauf „Familie“ wie bei Posting 4, aber anderer Aufbau: Nachrichten vom Schwager („Depot? Mach das über eine App, hat bei mir fünf Minuten gedauert 👍“), Antwort („Und die Förderung?“), Schwager („Keine Ahnung, egal 😅“)",
+    "li": "Beim Familienessen kommt das Altersvorsorgedepot auf. Der Schwager hat sofort eine Meinung. Er hat das über eine App gemacht, in fünf Minuten.\n\nOb das für deinen Kunden passt, weiß keiner am Tisch. Mit Kindern, mit einem alten Riester-Vertrag oder als Selbstständiger sieht die Sache ganz anders aus.\n\nDu weißt das. Nur sitzt du nicht mit am Tisch.\n\nDamit dein Name fällt, muss dein Kunde wissen, dass du dich mit dem Thema auskennst. Das schafft kein Flyer im Büro, das schaffen Postings, eine Mail und eine Seite, die er weiterschicken kann.\n\nDann heißt es beim nächsten Essen: Frage doch mal bei dem nach.",
+    "fb": "Beim Familienessen hat der Schwager einen Tipp zum Altersvorsorgedepot. Er hat es über eine App gemacht, in fünf Minuten.\n\nOb das für deinen Kunden passt, weiß nur einer, und der sitzt nicht am Tisch. Sorge dafür, dass dein Name fällt.",
+    "ko": "Wenn du nicht mit am Tisch sitzt, redet der Schwager.",
+    "daten": {
+     "chat": [
+      [
+       "Depot? Mach das über eine App, hat bei mir fünf Minuten gedauert 👍",
+       "er",
+       "Tobi"
+      ],
+      [
+       "Und die Förderung? Wir haben ja zwei Kinder.",
+       "ich",
+       ""
+      ],
+      [
+       "Keine Ahnung, egal 😅",
+       "er",
+       "Tobi"
+      ]
+     ]
+    }
+   },
+   {
+    "nr": 42,
+    "motiv": "signatur",
+    "h": "Unter jeder Mail steht deine Signatur. <v>Lasse sie eine Frage stellen.</v>",
+    "idee": "Ausschnitt einer Mail (Antwort zu einer Schadenmeldung), darunter die Signatur mit Name, Adresse, Telefon, und darüber neu eine farbige Zeile „Neu ab 2027: Betrifft Sie das Altersvorsorgedepot? Termin wählen ›“",
+    "li": "Rechne mal kurz durch, wie viele Mails du in der Woche an Kunden schreibst. Schadenmeldungen, Rückfragen, Vertragsänderungen.\n\nJede davon wird gelesen, und unter jeder steht deine Signatur. Meistens mit Adresse, Telefon und Öffnungszeiten.\n\nSetze eine Zeile darüber, die fragt, ob das neue Altersvorsorgedepot deinen Kunden betrifft, und verlinke sie mit deiner Seite.\n\nDu musst dafür keinem Kunden extra schreiben. Die Frage läuft bei jeder Mail mit, und wer neugierig ist, klickt.\n\nDas kostet dich einmal fünf Minuten und arbeitet danach bei jeder Mail für dich.",
+    "fb": "Unter jeder Mail an deine Kunden steht deine Signatur. Setze eine Zeile darüber, die fragt, ob das Altersvorsorgedepot sie betrifft, und verlinke deine Seite.\n\nEinmal fünf Minuten, danach arbeitet sie bei jeder Mail für dich.",
+    "ko": "Deine Signatur liest jeder Kunde, also stelle ihm dort eine Frage.",
+    "daten": {
+     "mail": [
+      "Re: Schadenmeldung Wasserrohrbruch",
+      "Hallo Frau Becker, der Gutachter meldet sich morgen bei Ihnen."
+     ],
+     "zeile": "Neu ab 2027: Betrifft Sie das Altersvorsorgedepot?",
+     "knopf": "Termin wählen"
+    }
+   },
+   {
+    "nr": 43,
+    "motiv": "nachrichten",
+    "h": "Die Nachrichten machen deine Werbung. <v>Den Termin machst du.</v>",
+    "idee": "Fernsehbild einer Nachrichtensendung (abstrakter Sprecher-Platz als Fläche, kein echtes Logo), unten Bauchbinde „Neue Altersvorsorge startet · Was Sparer jetzt wissen müssen“, Laufband",
+    "li": "Kein Berater kann sich die Aufmerksamkeit kaufen, die das Altersvorsorgedepot gerade bekommt. Es läuft in den Nachrichten, in den Zeitungen und auf jedem Kanal.\n\nDein Kunde hört davon und denkt, da sollte ich mal was machen. Dieser Moment hält ein paar Tage, dann ist er wieder weg.\n\nWer in diesen Tagen ein klares Angebot hat, bekommt den Termin. Wer erst einen Flyer bestellt, kommt zu spät.\n\nDu brauchst dafür keine Kampagne. Eine Seite, auf der dein Kunde seinen Termin bucht, und ein paar Postings, die ihn dorthin bringen, reichen.",
+    "fb": "Die Nachrichten bringen das Altersvorsorgedepot gerade jedem nahe. Dein Kunde denkt, da sollte ich mal was machen.\n\nWer in diesen Tagen ein klares Angebot hat, bekommt den Termin.",
+    "ko": "Die Aufmerksamkeit ist umsonst, den Termin musst du dir holen.",
+    "daten": {
+     "bauchbinde": [
+      "Neue Altersvorsorge startet",
+      "Was Sparer jetzt wissen sollten"
+     ],
+     "band": "Altersvorsorgedepot · Förderung ab 2027 · Riester-Sparer fragen nach"
+    }
+   },
+   {
+    "nr": 44,
+    "motiv": "kontakt",
+    "h": "Seit 2012 Riester-Kunde. <v>Wartet auf deinen Anruf.</v>",
+    "idee": "Kontaktkarte im Handy-Stil: Familie Kaya, Notiz „Riester seit 2012 · 2 Kinder“, darunter Anrufliste mit „Letzter Anruf · 2023“; ein Knopf „Anrufen“ im Verlauf",
+    "li": "Deine Riester-Kunden lesen gerade überall, dass sich bei der Altersvorsorge etwas ändert. Die meisten verstehen nur, dass es ihren Vertrag betrifft.\n\nWas passiert jetzt mit meinem Riester? Diese Frage stellen sie sich, ob du dich meldest oder nicht.\n\nMeldest du dich nicht, fragen sie ihre Bank oder ein Portal. Meldest du dich, bist du der, der sich kümmert, und zwar ohne Panik zu machen.\n\nEine kurze Mail reicht, ruhig im Ton und mit dem Angebot, in 30 Minuten draufzuschauen.\n\nDiese Mail ist bei unserer AVRG-Strecke dabei, fertig geschrieben für deine Riester-Kunden.",
+    "fb": "Deine Riester-Kunden fragen sich gerade, was mit ihrem Vertrag passiert.\n\nMeldest du dich nicht, fragen sie ihre Bank. Eine ruhige Mail mit dem Angebot, in 30 Minuten draufzuschauen, reicht.",
+    "ko": "Wer seinen Riester-Kunden jetzt schreibt, ist der, der sich kümmert.",
+    "daten": {
+     "name": "Familie Kaya",
+     "notiz": "Riester seit 2012 · 2 Kinder",
+     "letzter": "Letzter Kontakt · März 2023"
+    }
+   },
+   {
+    "nr": 45,
+    "motiv": "tabs",
+    "h": "14 Tabs offen. <v>Keine Antwort.</v>",
+    "idee": "Browser mit vielen gestapelten Tabs (Titel abgeschnitten): „Altersvorsorgedepot Erfahrungen“, „… Nachteile“, „Depot oder Riester?“, „Förderung berechnen“, „… mit Kindern“, „… Kosten“ usw., Zähler „14“",
+    "li": "Dein Kunde hat sich schon informiert. Er hat gegoogelt, drei Artikel gelesen, ein Video geschaut und im Forum gestöbert.\n\nJetzt hat er 14 Tabs offen und mehr Fragen als vorher. Jeder Artikel erklärt etwas anderes, und keiner sagt ihm, was das für ihn heißt.\n\nHier kommst du ins Spiel. Du musst ihm nichts mehr erklären, was im Netz steht. Du sagst ihm, welcher Teil davon für ihn zählt.\n\nGenau das sollte dein Angebot versprechen, Klarheit in 30 Minuten statt noch einer Information.\n\nWer 14 Tabs offen hat, bucht so einen Termin gern.",
+    "fb": "Dein Kunde hat gegoogelt und hat jetzt 14 Tabs offen und mehr Fragen als vorher.\n\nDu musst ihm nichts mehr erklären. Sage ihm, welcher Teil davon für ihn zählt.",
+    "ko": "Information hat dein Kunde genug, Klarheit fehlt ihm.",
+    "daten": {
+     "tabs": [
+      "Altersvorsorgedepot Erfahrungen",
+      "Altersvorsorgedepot Nachteile",
+      "Depot oder Riester?",
+      "Förderung berechnen",
+      "Altersvorsorgedepot mit Kindern",
+      "Altersvorsorgedepot Kosten",
+      "Lohnt sich das?"
+     ]
+    }
+   },
+   {
+    "nr": 46,
+    "motiv": "pingpong",
+    "h": "Passt dir Dienstag? <v>Leider nicht. Mittwoch?</v>",
+    "idee": "Mailverlauf mit vielen eingerückten Antworten übereinander (Re: Re: Re: Termin), Zeitstempel über eine Woche, ganz unten ein Knopf „Termin wählen“ im Verlauf",
+    "li": "Fünf Mails, bis ein einziger Termin steht. Kennst du das?\n\nDu schlägst Dienstag vor, dein Kunde kann nicht. Er schlägt Mittwoch vor, da bist du unterwegs. Nach einer Woche hat einer von beiden keine Lust mehr.\n\nBeim Altersvorsorgedepot passiert das ständig, weil der Kunde nur kurz neugierig ist. Jede Mail hin und her kostet dich einen Teil davon.\n\nLasse ihn selbst wählen. Ein Link, deine freien Zeiten, ein Klick, und der Termin steht.\n\nAuf der Seite deiner AVRG-Strecke ist die Terminwahl eingebaut. Dein Kunde bucht, während er noch neugierig ist.",
+    "fb": "Fünf Mails, bis ein Termin steht, und nach einer Woche hat keiner mehr Lust.\n\nLasse deinen Kunden selbst wählen. Ein Link, deine freien Zeiten, ein Klick.",
+    "ko": "Jede Mail hin und her kostet dich ein Stück Neugier deines Kunden.",
+    "daten": {
+     "mails": [
+      [
+       "Passt Ihnen Dienstag, 10 Uhr?",
+       "Mo."
+      ],
+      [
+       "Leider nicht. Mittwoch?",
+       "Di."
+      ],
+      [
+       "Mittwoch bin ich unterwegs. Freitag?",
+       "Mi."
+      ],
+      [
+       "Freitag schlecht. Nächste Woche?",
+       "Fr."
+      ]
+     ]
+    }
+   },
+   {
+    "nr": 47,
+    "motiv": "fortschritt",
+    "h": "Du bist nicht zu spät. <v>Noch nicht.</v>",
+    "idee": "Ladebalken oder Zeitstrahl der Wochen ab Januar, ein Punkt „Heute“ noch im vorderen Drittel; Marken wie „Kunden fragen“, „Kunden entscheiden“; der Rest verblasst",
+    "li": "Das Altersvorsorgedepot ist gestartet, und du hast noch nichts dazu gemacht? Dann geht es dir wie vielen Beratern.\n\nDie gute Nachricht ist, dass auch die meisten Kunden noch nichts gemacht haben. Sie warten, lesen und fragen sich, ob es sie betrifft.\n\nDie Zeit, in der sie sich entscheiden, läuft jetzt. Wer sich in diesen Wochen meldet, ist dabei. Wer bis zum Sommer wartet, erklärt dann, warum er nicht früher angerufen hat.\n\nDu brauchst für den Start keinen großen Plan. Eine Seite, drei Mails und regelmäßige Postings, fertig eingerichtet in deinem Auftritt.\n\nDamit kannst du nächste Woche loslegen.",
+    "fb": "Du hast zum Altersvorsorgedepot noch nichts gemacht? Die meisten deiner Kunden auch nicht.\n\nWer sich in diesen Wochen meldet, ist dabei.",
+    "ko": "Deine Kunden entscheiden sich jetzt, also melde dich jetzt.",
+    "daten": {
+     "marken": [
+      "Januar",
+      "Kunden fragen",
+      "Kunden entscheiden",
+      "Sommer"
+     ]
+    }
+   },
+   {
+    "nr": 48,
+    "motiv": "anrede",
+    "h": "Die Bank schreibt „Sehr geehrte Kundin“. <v>Du schreibst „Hallo Anna“.</v>",
+    "idee": "Zwei Briefe/Mails übereinander: hinten grau und förmlich („Sehr geehrte Kundin, sehr geehrter Kunde, im Rahmen der gesetzlichen Neuregelung …“), vorne warm und persönlich („Hallo Anna, kurze Frage …“) mit kleinem Foto",
+    "li": "Öffne mal die letzte Mail deiner Bank. Sehr geehrte Kundin, sehr geehrter Kunde, im Rahmen der gesetzlichen Neuregelung möchten wir Sie informieren.\n\nLiest das jemand zu Ende? Kaum einer.\n\nDu hast etwas, das die Bank nicht hat. Du kennst deine Kunden mit Namen, viele duzt du, und du weißt, was bei ihnen los ist.\n\nNutze das. Schreibe deine Mail zum Altersvorsorgedepot so, wie du am Telefon mit Anna reden würdest, mit Namen, kurz und mit einer Frage.\n\nDiese eine persönliche Zeile bringt mehr Antworten als eine Hochglanzbroschüre.",
+    "fb": "Die Bank schreibt Sehr geehrte Kundin. Du kennst Anna seit Jahren.\n\nSchreibe deine Mail zum Altersvorsorgedepot so, wie du mit ihr am Telefon redest.",
+    "ko": "Die Bank kennt eine Kundennummer, du kennst Anna.",
+    "daten": {
+     "foermlich": "Sehr geehrte Kundin, sehr geehrter Kunde, im Rahmen der gesetzlichen Neuregelung der privaten Altersvorsorge möchten wir Sie über die Änderungen informieren …",
+     "persoenlich": "Hallo Anna, kurze Frage zum neuen Altersvorsorgedepot. Weißt du schon, ob es euch betrifft? Ich schaue es mir gern mit dir an, 30 Minuten reichen."
+    }
+   },
+   {
+    "nr": 49,
+    "motiv": "punkte",
+    "h": "Du musst nicht jeden überzeugen. <v>Nur die, die es betrifft.</v>",
+    "idee": "Raster aus vielen kleinen Kreisen (Kunden), etwa ein Drittel davon im Verlauf eingefärbt, die anderen hellgrau mit kleinem Haken (abgehakt)",
+    "li": "Viele Berater wollen beim Altersvorsorgedepot jeden Kunden mitnehmen. Das kostet Zeit und Nerven, und am Ende sind alle müde.\n\nFür einen Teil deiner Kunden lohnt es sich, für einen anderen nicht. Das ist in Ordnung.\n\nSage das auch so. Biete jedem 30 Minuten an, mit dem klaren Versprechen, dass am Ende auch ein ehrliches „Brauchst du nicht“ stehen kann.\n\nDie, die es betrifft, nimmst du mit. Die anderen haken es ab und wissen, dass sie dir vertrauen können.\n\nBeides bringt dich weiter, das eine sofort und das andere beim nächsten Thema.",
+    "fb": "Du musst beim Altersvorsorgedepot nicht jeden überzeugen.\n\nBiete jedem 30 Minuten an. Wen es betrifft, den nimmst du mit, die anderen vertrauen dir beim nächsten Thema.",
+    "ko": "Ein ehrliches „Brauchst du nicht“ ist auch ein gutes Gespräch.",
+    "daten": {
+     "legende": [
+      "Mitnehmen",
+      "Abhaken"
+     ]
+    }
+   },
+   {
+    "nr": 50,
+    "motiv": "erinnerung",
+    "h": "Erinnere mich später. <v>Seit 2019.</v>",
+    "idee": "Erinnerungen-App: dieselbe Erinnerung „Um Altersvorsorge kümmern“ mehrfach untereinander, jede mit „Später erinnern“ und Jahreszahl 2019, 2020 … 2026, die oberen verblasst",
+    "li": "Dein Kunde hat sich das Thema Altersvorsorge schon oft vorgenommen. Jedes Jahr wieder, meistens im Januar.\n\nEr schiebt es auf, obwohl es ihm wichtig ist. Es klingt nach viel Arbeit, nach Formularen, Vergleichen und einem langen Gespräch.\n\nMache es ihm so leicht, dass Aufschieben schwerer ist als Buchen. 30 Minuten, drei Fragen, am Ende mitnehmen oder abhaken.\n\nMit dem Altersvorsorgedepot hat er einen Anlass, und mit dir einen klaren nächsten Schritt.\n\nDann wird aus später endlich ein Termin.",
+    "fb": "Dein Kunde schiebt die Altersvorsorge seit Jahren auf, weil es nach viel Arbeit klingt.\n\nMache es ihm leicht. 30 Minuten, drei Fragen, mitnehmen oder abhaken.",
+    "ko": "Mache das Buchen leichter als das Aufschieben.",
+    "daten": {
+     "erinnerung": "Um Altersvorsorge kümmern",
+     "jahre": [
+      2019,
+      2020,
+      2021,
+      2022,
+      2023,
+      2024,
+      2025,
+      2026
+     ]
+    }
+   },
+   {
+    "nr": 51,
+    "motiv": "kundenliste",
+    "h": "800 Bestandskunden. <v>Wie viele wissen Bescheid?</v>",
+    "idee": "Kundenliste wie in einer Verwaltungssoftware (Name, Sparte: Kfz, Hausrat, Haftpflicht …), Spalte „Weiß, dass du beim Depot hilfst“ fast überall leer, Zähler „3 von 800“",
+    "li": "Wie viele Kunden hast du im Bestand? 500, 800 oder mehr?\n\nJetzt die ehrliche Frage. Wie viele davon wissen, dass du ihnen beim Altersvorsorgedepot hilfst?\n\nDie meisten kennen dich von der Hausratversicherung oder vom Auto. An dich als Ansprechpartner für die Altersvorsorge denken sie nicht, weil du es ihnen nie gesagt hast.\n\nDiese Kunden musst du nicht neu gewinnen. Du musst ihnen nur Bescheid geben.\n\nDrei Mails reichen dafür. Eine an alle, eine an die Riester-Kunden und eine Erinnerung, mit einem Knopf, über den jeder direkt einen Termin bucht.",
+    "fb": "800 Bestandskunden, und die meisten kennen dich von der Kfz-Versicherung.\n\nSage ihnen, dass du beim Altersvorsorgedepot hilfst. Drei Mails reichen.",
+    "ko": "Deine Bestandskunden musst du nicht gewinnen, nur informieren.",
+    "daten": {
+     "zeilen": [
+      [
+       "Becker, Anna",
+       "Hausrat, Kfz"
+      ],
+      [
+       "Kaya, Deniz",
+       "Riester, Haftpflicht"
+      ],
+      [
+       "Schmidt, Jonas",
+       "Kfz"
+      ],
+      [
+       "Wagner, Lena",
+       "BU, Hausrat"
+      ],
+      [
+       "Yilmaz, Emre",
+       "Kfz, Rechtsschutz"
+      ]
+     ],
+     "zaehler": "3 von 800"
+    }
+   },
+   {
+    "nr": 52,
+    "motiv": "leerblase",
+    "h": "Dein Kunde fragt, ob es sich lohnt. <v>Was antwortest du in einem Satz?</v>",
+    "idee": "Chat oder Sprechblase mit der Kundenfrage „Lohnt sich das für mich?“, darunter eine leere Antwortblase mit blinkendem Cursor und Tippen-Punkten",
+    "li": "Dein Kunde stellt dir genau eine Frage. Lohnt sich das Altersvorsorgedepot für mich?\n\nBeginnt deine Antwort mit „Das kommt darauf an“, hast du ihn verloren. Er hört nur, dass es kompliziert wird.\n\nAntworte mit einem Satz, der ihm einen Weg zeigt. „Das klären wir in 30 Minuten, danach weißt du, ob du es mitnimmst oder abhakst.“\n\nDein Fachwissen brauchst du trotzdem, nur im Termin und nicht in der ersten Antwort.\n\nÜbe diesen einen Satz, bis er sitzt. Er wird dir in den nächsten Wochen oft begegnen.",
+    "fb": "Lohnt sich das für mich? Beginnt deine Antwort mit „Das kommt darauf an“, hast du deinen Kunden verloren.\n\nAntworte mit einem Satz, der ihm einen Weg zeigt.",
+    "ko": "„Kommt darauf an“ ist keine Antwort, „Das klären wir in 30 Minuten“ schon.",
+    "daten": {
+     "frage": "Lohnt sich das für mich?"
+    }
+   },
+   {
+    "nr": 53,
+    "motiv": "zweikarten",
+    "h": "Dich kennt er seit 15 Jahren. <v>Die App seit 5 Minuten.</v>",
+    "idee": "Zwei Karten nebeneinander: links „Du“ mit Notizen (Kunde seit 2011, 2 Kinder, Partnerin selbstständig, Riester seit 2012), rechts „App“ mit nur „Kunde seit heute“ und leeren Feldern",
+    "li": "Dein Kunde sieht gerade überall Werbung von Apps, mit denen er sein Altersvorsorgedepot in fünf Minuten eröffnet. Schnell, einfach, bunt.\n\nWas die App nicht weiß, weißt du. Dass er zwei Kinder hat, dass seine Partnerin selbstständig ist und dass seit 2012 ein Riester-Vertrag läuft.\n\nGenau dieses Wissen ist dein Vorteil. Nur nützt es dir nichts, wenn dein Kunde nicht an dich denkt, bevor er auf Herunterladen tippt.\n\nMelde dich, bevor er sich entscheidet. Mit einer kurzen Mail, einem Posting und einem Angebot von 30 Minuten, nach denen er weiß, was für ihn passt.",
+    "fb": "Die App kennt dein Kunde seit fünf Minuten, dich seit 15 Jahren.\n\nDu weißt, was die App nicht weiß. Melde dich, bevor er auf Herunterladen tippt.",
+    "ko": "Die App kennt seine Kinder nicht, du schon.",
+    "daten": {
+     "du": [
+      "Kunde seit 2011",
+      "2 Kinder",
+      "Partnerin selbstständig",
+      "Riester seit 2012"
+     ],
+     "app": [
+      "Kunde seit heute"
+     ]
+    }
+   },
+   {
+    "nr": 54,
+    "motiv": "visitenkarte",
+    "h": "Deine Visitenkarte kann mehr. <v>Gib ihr einen QR-Code.</v>",
+    "idee": "Visitenkarte schräg im Raum, Rückseite mit QR-Code und „Betrifft Sie das neue Altersvorsorgedepot?“, daneben ein Handy, das den Code scannt (Scan-Rahmen)",
+    "li": "Wie oft gibst du im Monat deine Visitenkarte weiter? Beim Kunden, im Verein, auf dem Geburtstag.\n\nWas passiert danach mit ihr? Sie liegt in der Schublade, bis jemand eine Frage hat, und dann ist sie weg.\n\nDrucke auf die Rückseite einen QR-Code zu deiner Seite zum Altersvorsorgedepot, darunter eine Frage. Betrifft Sie das?\n\nWer neugierig ist, scannt, liest zwei Minuten und bucht direkt einen Termin bei dir.\n\nDen gleichen Code kannst du auf den Aufsteller im Büro und unter jeden Brief an deine Kunden setzen. Eine Seite, überall derselbe Weg zum Termin.",
+    "fb": "Drucke auf die Rückseite deiner Visitenkarte einen QR-Code zu deiner Seite zum Altersvorsorgedepot.\n\nWer neugierig ist, scannt und bucht direkt einen Termin bei dir.",
+    "ko": "Eine Visitenkarte in der Schublade bringt keinen Termin, ein QR-Code schon.",
+    "daten": {
+     "frage": "Betrifft Sie das neue Altersvorsorgedepot?"
+    }
+   },
+   {
+    "nr": 55,
+    "motiv": "faelle",
+    "h": "Dein Kunde will kein Beispiel. <v>Er will seinen Fall.</v>",
+    "idee": "Stapel aus Personen-Karten (Familie mit zwei Kindern, Selbstständige, 52 mit Riester, Berufsstart), die oberste hervorgehoben mit „Dein Kunde“; dahinter blass die Beispielrechnung „Max Mustermann, 35“",
+    "li": "Max Mustermann, 35, verheiratet, zwei Kinder, kennst du diese Beispielrechnung?\n\nDein Kunde heißt nicht Max. Er ist 52, hat einen alten Riester-Vertrag und fragt sich, ob er wechseln soll. Oder sie ist selbstständig und weiß nicht, ob sie überhaupt dazugehört.\n\nJede allgemeine Rechnung lässt ihn mit der Frage zurück, was das für ihn heißt.\n\nDeshalb fängt ein gutes Gespräch bei seiner Lage an, mit der Frage, ob ihn das betrifft und wie. Erst dann kommen Zahlen, und zwar seine.\n\nGenau so ist unsere AVRG-Strecke aufgebaut, von der ersten Zeile im Posting bis zum Termin.",
+    "fb": "Die Beispielrechnung zeigt Max Mustermann mit zwei Kindern, aber dein Kunde heißt nicht Max.\n\nFange bei seiner Lage an. Erst dann kommen Zahlen, und zwar seine.",
+    "ko": "Beispielrechnungen überzeugen keinen, seine eigenen Zahlen schon.",
+    "daten": {
+     "karten": [
+      [
+       "52 Jahre",
+       "Riester seit 2009"
+      ],
+      [
+       "Selbstständig",
+       "Gehört sie dazu?"
+      ],
+      [
+       "Familie",
+       "Zwei Kinder"
+      ],
+      [
+       "Berufsstart",
+       "Erstes Gehalt"
+      ]
+     ]
+    }
+   },
+   {
+    "nr": 56,
+    "motiv": "gelesen",
+    "h": "Gelesen um 14:02. <v>Antwort am Freitag.</v>",
+    "idee": "Messenger-Ansicht: Kundenfrage „Kurze Frage: Betrifft mich das neue Depot?“ mit Häkchen „Gelesen 14:02“, darunter Datumstrenner „Freitag“ und eine lange Antwort, die zu spät kommt (Kunde: „Danke, habe schon was gefunden.“)",
+    "li": "Dein Kunde schreibt dir eine kurze Frage zum Altersvorsorgedepot. Du liest sie, willst ordentlich antworten und schiebst es auf, bis du Zeit hast.\n\nAm Freitag schreibst du eine gute, ausführliche Antwort. Dein Kunde hat sich da schon bei jemand anderem informiert.\n\nNeugier hält nicht lange. Wer zuerst antwortet, bekommt das Gespräch, auch wenn die Antwort kürzer ist.\n\nDu musst nicht alles sofort beantworten. Schicke ihm sofort einen Link, über den er sich einen Termin aussucht, und kläre den Rest im Gespräch.\n\nSo verlierst du keinen Kunden mehr an die Zeit zwischen Lesen und Antworten.",
+    "fb": "Gelesen um 14:02, Antwort am Freitag. Da hat sich dein Kunde längst woanders informiert.\n\nSchicke ihm sofort einen Link zum Termin und kläre den Rest im Gespräch.",
+    "ko": "Wer zuerst antwortet, bekommt das Gespräch.",
+    "daten": {
+     "frage": "Kurze Frage, betrifft mich das neue Depot?",
+     "spaet": "Danke, habe schon woanders einen Termin 👍"
+    }
+   },
+   {
+    "nr": 57,
+    "motiv": "konkurrenz",
+    "h": "Dein Mitbewerber postet. <v>Deine Kunden liken es.</v>",
+    "idee": "Social-Media-Beitrag eines anderen Beraters („Versicherungsbüro Nachbarort“, Grafik zum Altersvorsorgedepot), darunter Likes mit Namen „Familie Becker und 23 weitere“ hervorgehoben",
+    "li": "Scrolle mal durch deinen Feed. Irgendwo postet gerade ein Kollege aus deiner Stadt zum Altersvorsorgedepot.\n\nDarunter steht ein Like von Familie Becker. Die hat ihre Versicherungen bei dir.\n\nDas ist kein Verrat. Familie Becker hat einfach gesehen, wer sich mit dem Thema auskennt, und das warst nicht du.\n\nDein Kunde bleibt dir treu, solange er nicht merkt, dass ein anderer das Thema besser erklärt. Sichtbar zu sein ist deshalb Bestandspflege.\n\nMit unseren Postings bist du jede Woche da, mit deinem Gesicht und deinen Worten.",
+    "fb": "Irgendwo postet gerade ein Kollege zum Altersvorsorgedepot, und Familie Becker, deine Kundin, likt es.\n\nSichtbar zu sein ist Bestandspflege.",
+    "ko": "Deine Kunden sehen, wer sich auskennt, auch wenn du es nicht bist.",
+    "daten": {
+     "absender": "Versicherungsbüro am Markt",
+     "beitrag": "Altersvorsorgedepot: Betrifft es Sie?",
+     "likes": "Familie Becker und 23 weitere"
+    }
+   },
+   {
+    "nr": 58,
+    "motiv": "knoten",
+    "h": "Die Reform ist kompliziert. <v>Dein Angebot nicht.</v>",
+    "idee": "Eine verknotete, wirre Linie (Reform) links, die rechts in eine einzige gerade Linie im Verlauf übergeht, am Ende ein Punkt „30 Minuten“",
+    "li": "Das Altersvorsorgedepot bringt neue Regeln, neue Begriffe und viele Sonderfälle. Das kannst du nicht einfacher machen, als es ist.\n\nDein Angebot dagegen schon. Dein Kunde muss die Reform nicht verstehen, um bei dir einen Termin zu buchen.\n\nEr muss nur eine Frage verstehen, nämlich ob ihn das betrifft, und einen Schritt, nämlich 30 Minuten mit dir.\n\nAlles, was komplizierter ist, gehört in den Termin. Vorher hält es ihn nur auf.\n\nPrüfe mal deine Seite, deine letzte Mail und dein letztes Posting. Steht da eine Frage und ein Schritt oder ein ganzes Merkblatt?",
+    "fb": "Die Reform ist kompliziert, dein Angebot muss es nicht sein.\n\nEine Frage, ob es ihn betrifft, und ein Schritt, 30 Minuten mit dir. Alles andere gehört in den Termin.",
+    "ko": "Kompliziert darf die Reform sein, dein Angebot nicht.",
+    "daten": {
+     "ende": "30 Minuten"
+    }
+   },
+   {
+    "nr": 59,
+    "motiv": "dreimails",
+    "h": "Drei Mails. <v>Mehr braucht dein Bestand nicht.</v>",
+    "idee": "Posteingang mit genau drei Mails von „Du“ (Betreffs: „Neue Altersvorsorge 2027: Betrifft Sie das?“, „Ihr Riester-Vertrag und die Reform“, „Mitnehmen oder abhaken?“), jede mit kleinem Knopf „Termin“, daneben Zähler 1 · 2 · 3",
+    "li": "Wie viele Mails solltest du deinen Kunden zum Altersvorsorgedepot schicken? Drei.\n\nDie erste geht an alle und fragt, ob es sie betrifft. Die zweite geht an deine Riester-Kunden, ruhig und ohne Panik. Die dritte ist die Erinnerung, für alle, die noch nicht gebucht haben.\n\nMehr braucht es nicht. Jede weitere Mail fühlt sich nach Werbung an, jede fehlende lässt eine Chance liegen.\n\nWichtig ist, dass jede Mail auf denselben Ort führt, deine Seite mit der Terminwahl.\n\nDie drei Mails liegen bei unserer AVRG-Strecke fertig geschrieben bereit. Du setzt nur noch deinen Namen darunter.",
+    "fb": "Drei Mails an deinen Bestand reichen. Eine an alle, eine an die Riester-Kunden, eine Erinnerung.\n\nJede führt auf deine Seite mit der Terminwahl.",
+    "ko": "Eine Mail ist zu wenig, zehn sind Werbung, drei passen.",
+    "daten": {
+     "mails": [
+      "Neue Altersvorsorge 2027: Betrifft Sie das?",
+      "Ihr Riester-Vertrag und die Reform",
+      "Mitnehmen oder abhaken?"
+     ]
+    }
+   },
+   {
+    "nr": 60,
+    "motiv": "anruf",
+    "h": "Dein Kunde will nicht anrufen. <v>Er will klicken.</v>",
+    "idee": "Handy mit zwei Knöpfen übereinander: oben grau „Anrufen“ mit Wählton-Symbol, unten groß im Verlauf „Termin auswählen“ mit Finger-Tipp-Kreis",
+    "li": "„Rufen Sie uns gern an.“ Steht das noch auf deiner Website?\n\nFür viele deiner Kunden ist ein Anruf eine Hürde. Man muss den richtigen Moment erwischen, man muss erklären, worum es geht, und man weiß nicht, wie lange es dauert.\n\nAlso lässt er es, obwohl ihn das Thema interessiert. Der erste Schritt ist ihm zu groß.\n\nMache den ersten Schritt klein. Ein Knopf mit Termin auswählen, deine freien Zeiten, fertig.\n\nWer lieber telefoniert, findet deine Nummer trotzdem. Alle anderen buchen einfach.",
+    "fb": "Für viele Kunden ist ein Anruf eine Hürde, also lassen sie es.\n\nMache den ersten Schritt klein, mit einem Knopf zur Terminwahl und deinen freien Zeiten.",
+    "ko": "Ein Anruf ist eine Hürde, ein Klick ist keine.",
+    "daten": {
+     "knoepfe": [
+      "Anrufen",
+      "Termin auswählen"
+     ]
+    }
+   },
+   {
+    "nr": 61,
+    "motiv": "kuechentisch",
+    "h": "Was erzählt dein Kunde zu Hause <v>über das Gespräch mit dir?</v>",
+    "idee": "Zwei Sprechblasen wie am Küchentisch: „Und, wie war es beim Berater?“ – zwei Antwort-Varianten, eine durchgestrichen („Interessant, aber kompliziert.“), eine im Verlauf („Betrifft uns. Hat er in zehn Minuten erklärt.“)",
+    "li": "Dein Kunde kommt nach Hause und wird gefragt, wie es beim Berater war. Was antwortet er?\n\nSagt er, es war interessant, aber kompliziert, ist das Gespräch verloren. Dann passiert nichts mehr.\n\nSagt er, das betrifft uns, wir machen das, er hat es in zehn Minuten erklärt, dann hast du alles richtig gemacht.\n\nGib deinem Kunden einen Satz mit nach Hause, den er weitererzählen kann. Mitnehmen oder abhaken, und warum.\n\nDieser Satz entscheidet über den Abschluss und darüber, ob er dich weiterempfiehlt.",
+    "fb": "Dein Kunde kommt nach Hause und wird gefragt, wie es beim Berater war.\n\nGib ihm einen Satz mit, den er weitererzählen kann. Mitnehmen oder abhaken, und warum.",
+    "ko": "Der Satz, den dein Kunde zu Hause erzählt, entscheidet.",
+    "daten": {
+     "frage": "Und, wie war es beim Berater?",
+     "schlecht": "Interessant. Aber ziemlich kompliziert.",
+     "gut": "Betrifft uns. Hat er in zehn Minuten erklärt."
+    }
+   },
+   {
+    "nr": 62,
+    "motiv": "schaufenster",
+    "h": "Deine Beratung ist gut. <v>Dein Schaufenster ist leer.</v>",
+    "idee": "Ladenfront mit großem, leerem Schaufenster (nur Preisschild-Halter ohne Schild, Spiegelung), Schild an der Tür „Altersvorsorge? Fragen Sie drinnen.“",
+    "li": "Stelle dir einen Laden mit guter Ware und leerem Schaufenster vor. Wer vorbeigeht, sieht nicht, was es drinnen gibt, und geht weiter.\n\nSo geht es vielen Beratern beim Altersvorsorgedepot. Die Beratung ist gut, nur sieht sie keiner, bevor er drin ist.\n\nDein Schaufenster ist heute online. Deine Postings, deine Seite und alles, was ein Kunde findet, bevor er dich anruft.\n\nLege etwas hinein, das sofort zeigt, worum es geht. Eine klare Frage, ein klares Angebot und ein Knopf zum Termin.\n\nMit der AVRG-Strecke bekommst du genau das, fertig eingerichtet in deinem Auftritt.",
+    "fb": "Gute Beratung, leeres Schaufenster. Wer vorbeigeht, sieht nicht, was es bei dir gibt.\n\nDein Schaufenster ist heute online. Lege etwas hinein, das sofort zeigt, worum es geht.",
+    "ko": "Wer im Schaufenster nichts sieht, geht weiter.",
+    "daten": {
+     "schild": "Altersvorsorge? Fragen Sie drinnen."
+    }
+   },
+   {
+    "nr": 63,
+    "motiv": "route",
+    "h": "30 Minuten Gespräch. <v>40 Minuten Anfahrt.</v>",
+    "idee": "Karten-Ausschnitt mit Route (Linie zwischen zwei Punkten) und Zeitangabe „40 Min.“, darüber eine Karte „Videogespräch · 30 Min.“ mit Kamerasymbol im Verlauf",
+    "li": "Du fährst zu deinem Kunden, 40 Minuten hin und 40 zurück. Das Gespräch selbst dauert 30 Minuten, und am Ende hakt er das Thema ab.\n\nFür deinen Kunden ist das ein gutes Ergebnis, für deinen Kalender ein verlorener Vormittag.\n\nFür die erste Klärung beim Altersvorsorgedepot reicht ein Telefonat oder ein Videogespräch. Ob es ihn betrifft, lässt sich ohne Kaffee und Anfahrt klären.\n\nBiete deinem Kunden bei der Buchung die Wahl an, Telefon, Video oder bei dir im Büro. Viele nehmen gern die einfache Variante.\n\nSo schaffst du an einem Vormittag mehrere Klärungen statt einer, und zu denen, die es betrifft, fährst du danach gern hin.",
+    "fb": "40 Minuten hin, 40 zurück, für 30 Minuten Gespräch.\n\nFür die erste Klärung reicht ein Telefonat oder Video. Biete deinem Kunden bei der Buchung die Wahl an.",
+    "ko": "Ob es ihn betrifft, klärst du auch ohne Anfahrt.",
+    "daten": {
+     "anfahrt": "40 Min.",
+     "alternativen": [
+      "Telefon",
+      "Video",
+      "Im Büro"
+     ]
+    }
+   },
+   {
+    "nr": 64,
+    "motiv": "frageknopf",
+    "h": "Haben Sie Interesse? <v>Betrifft Sie das?</v>",
+    "idee": "Zwei Fragen als Karten untereinander: oben „Haben Sie Interesse?“ mit Antwort „Nein.“ (durchgestrichen/grau), unten „Betrifft Sie das?“ mit Antwort „Weiß ich nicht. Wie finde ich das raus?“ im Verlauf",
+    "li": "Haben Sie Interesse an unserem neuen Altersvorsorgedepot? Auf diese Frage antwortet fast jeder mit Nein.\n\nInteresse klingt nach Verkauf, und wer Nein sagt, ist auf der sicheren Seite. Das Gespräch ist vorbei, bevor es angefangen hat.\n\nStelle eine andere Frage. Betrifft Sie das? Darauf antwortet keiner mit Nein, weil er es nicht weiß. Er will es wissen.\n\nDamit verkaufst du nichts, du bietest eine Klärung an. Das ist für deinen Kunden ein Gewinn, egal wie es ausgeht.\n\nProbiere es diese Woche aus, am Telefon, in der Mail oder im Posting. Du wirst den Unterschied sofort merken.",
+    "fb": "Auf „Haben Sie Interesse?“ sagt fast jeder Nein.\n\nFrage lieber, ob es ihn betrifft, denn das will jeder wissen.",
+    "ko": "Auf „Haben Sie Interesse?“ folgt ein Nein, auf „Betrifft Sie das?“ ein Termin.",
+    "daten": {
+     "antworten": [
+      "Nein, danke.",
+      "Weiß ich nicht. Wie finde ich das raus?"
+     ]
+    }
+   },
+   {
+    "nr": 65,
+    "motiv": "suchfeld",
+    "h": "Dein Kunde sucht nicht nach dem Depot. <v>Er sucht nach seiner Rente.</v>",
+    "idee": "Suchfeld am Handy mit Eingabe „reicht meine rente“ und Vorschlagsliste („reicht meine rente später“, „reicht meine rente für die miete“, „wie viel rente bekomme ich“), kein Treffer zum Depot",
+    "li": "Was tippt dein Kunde abends ins Handy? Altersvorsorgedepot Förderquote? Sicher nicht.\n\nEr tippt „Reicht meine Rente später“ oder „Lohnt sich Sparen noch“.\n\nDein Kunde denkt nicht in Produkten, er denkt in Sorgen. Erzählst du ihm vom Depot, hört er erst zu, wenn klar ist, was es für seine Sorge bedeutet.\n\nHole ihn deshalb bei seiner Frage ab, bei der Rente, und das Depot kommt im Gespräch von allein.\n\nSo sind unsere Postings und Mails geschrieben, aus der Sicht deines Kunden und mit seinen Worten.",
+    "fb": "Dein Kunde tippt abends nicht Altersvorsorgedepot ins Handy. Er tippt „Reicht meine Rente später“.\n\nHole ihn bei seiner Sorge ab, das Depot kommt im Gespräch von allein.",
+    "ko": "Dein Kunde denkt in Sorgen, nicht in Produkten.",
+    "daten": {
+     "eingabe": "reicht meine rente",
+     "vorschlaege": [
+      "reicht meine rente später",
+      "reicht meine rente für die miete",
+      "wie viel rente bekomme ich",
+      "rente mit 67 wie viel"
+     ]
+    }
+   },
+   {
+    "nr": 66,
+    "motiv": "auswahl",
+    "h": "30 Möglichkeiten. <v>Keine Entscheidung.</v>",
+    "idee": "Viele Auswahlkarten/Optionen (Anbieter A–E, Strategie konservativ/ausgewogen/chancenreich, mit/ohne Garantie) als Raster, alle mit leerem Auswahlkreis, keiner gewählt",
+    "li": "Lege deinem Kunden fünf Anbieter, drei Anlagestrategien und zwei Garantievarianten hin. Was passiert?\n\nEr nimmt die Unterlagen mit, will in Ruhe darüber nachdenken und meldet sich nie wieder.\n\nZu viel Auswahl macht unsicher, und wer unsicher ist, entscheidet nichts. Das gilt beim Altersvorsorgedepot genauso wie im Restaurant mit zwölf Seiten Speisekarte.\n\nDeine Aufgabe ist es, die Auswahl für ihn kleiner zu machen. Erst klären, ob ihn das betrifft, dann eine klare Empfehlung, und wenn es nicht passt, ein ehrliches Abhaken.\n\nEine Empfehlung ist mehr wert als zehn Möglichkeiten.",
+    "fb": "Fünf Anbieter, drei Strategien, zwei Garantievarianten. Dein Kunde nimmt alles mit und meldet sich nie wieder.\n\nMache die Auswahl für ihn kleiner. Eine Empfehlung ist mehr wert als zehn Möglichkeiten.",
+    "ko": "Wer zu viel zur Auswahl hat, entscheidet gar nicht.",
+    "daten": {
+     "optionen": [
+      "Anbieter A",
+      "Anbieter B",
+      "Anbieter C",
+      "Anbieter D",
+      "Anbieter E",
+      "Konservativ",
+      "Ausgewogen",
+      "Chancenreich",
+      "Mit Garantie",
+      "Ohne Garantie"
+     ]
+    }
+   },
+   {
+    "nr": 67,
+    "motiv": "profil",
+    "h": "Dein Kunde folgt dir seit Jahren. <v>Gesehen hat er nichts.</v>",
+    "idee": "Social-Profil im Handy-Stil (Platzhalter-Logo „Deine Agentur“), Zähler „0 Beiträge · 412 Follower“, Knopf „Folge ich“, darunter leeres Raster mit „Noch keine Beiträge“",
+    "li": "Viele deiner Kunden folgen dir auf Instagram, Facebook oder LinkedIn. Sie haben irgendwann auf Folgen getippt und seitdem nichts mehr von dir gesehen.\n\nDas ist eine verschenkte Verbindung. Diese Menschen kennen dich, vertrauen dir und würden lesen, was du schreibst.\n\nDu musst ihnen dafür nichts verkaufen. Zeige ihnen jede Woche, dass du dich mit den Themen auskennst, die sie gerade beschäftigen, zum Beispiel mit dem Altersvorsorgedepot.\n\nHaben sie dann eine Frage, wissen sie, an wen sie sich wenden.\n\nDie Postings dafür haben wir fertig. Du musst sie nur noch veröffentlichen.",
+    "fb": "Viele deiner Kunden folgen dir und haben seit Jahren nichts von dir gesehen.\n\nZeige ihnen jede Woche, dass du dich auskennst. Haben sie eine Frage, wissen sie, an wen sie sich wenden.",
+    "ko": "Deine Follower kennen dich schon, sie brauchen nur einen Grund, an dich zu denken.",
+    "daten": {
+     "zahlen": [
+      "0",
+      "412",
+      "38"
+     ],
+     "beschriftung": [
+      "Beiträge",
+      "Follower",
+      "Gefolgt"
+     ]
+    }
+   },
+   {
+    "nr": 68,
+    "motiv": "unscharf",
+    "h": "Wer Klarheit verkauft, <v>muss klar sein.</v>",
+    "idee": "Website-Kopf mit unscharfem, verschwommenem Satz „Ihr kompetenter Partner rund um Versicherungen und Vorsorge“, darüber gestochen scharf eine Zeile „In 30 Minuten weißt du, ob dich das neue Depot betrifft.“",
+    "li": "Schaue dir mal den ersten Satz auf deiner Website an. Versteht ein Kunde nach zwei Sekunden, was er bei dir bekommt?\n\nBei vielen steht dort etwas wie „Ihr kompetenter Partner rund um Versicherungen und Vorsorge“. Das kann jeder sagen, und deshalb merkt es sich keiner.\n\nBeim Altersvorsorgedepot hast du die Chance auf einen klaren Satz. „In 30 Minuten weißt du, ob dich das neue Depot betrifft.“\n\nDieser Satz sagt, was der Kunde bekommt, wie lange es dauert und was am Ende steht.\n\nPrüfe deine Seite, deine Mails und dein Profil auf diesen einen Satz. Ist er drin, verstehen dich deine Kunden sofort.",
+    "fb": "„Ihr kompetenter Partner rund um Vorsorge“ kann jeder sagen.\n\nSage klar, was dein Kunde bekommt. In 30 Minuten weißt du, ob dich das neue Depot betrifft.",
+    "ko": "Ein klarer Satz bringt mehr als jede Imagebroschüre.",
+    "daten": {
+     "unscharf": "Ihr kompetenter Partner rund um Versicherungen und Vorsorge",
+     "scharf": "In 30 Minuten weißt du, ob dich das neue Depot betrifft."
+    }
+   },
+   {
+    "nr": 69,
+    "motiv": "woche",
+    "h": "Montag bis Sonntag. <v>Schon geplant.</v>",
+    "idee": "Wochenraster Mo–So mit sieben kleinen Posting-Vorschaubildern (abstrakte Mini-Postings in Verlauf/Schwarz/Hell), jedes mit Häkchen „geplant“",
+    "li": "Wann schreibst du deine Postings? Meistens dann, wenn dir gerade etwas einfällt, und das ist selten.\n\nSichtbar wirst du so nicht. Dein Kunde merkt sich, wer regelmäßig auftaucht, und regelmäßig heißt jede Woche, nicht wenn Zeit ist.\n\nDeshalb gehört zu unserer AVRG-Strecke ein Redaktionsplan. Für jeden Posting-Tag steht fest, was läuft, fertig geschrieben und gestaltet in deinem Auftritt.\n\nDu musst nicht mehr überlegen, was du sagen sollst. Du schaust in den Plan und drückst auf Posten.\n\nSo bleibst du sichtbar, auch in den Wochen, in denen du keine Minute für Social Media hast.",
+    "fb": "Postings schreibt man meistens, wenn einem etwas einfällt, und das ist selten.\n\nMit einem fertigen Redaktionsplan schaust du nur noch hinein und drückst auf Posten.",
+    "ko": "Regelmäßig heißt nach Plan, nicht wenn Zeit ist.",
+    "daten": {
+     "tage": [
+      "Mo",
+      "Di",
+      "Mi",
+      "Do",
+      "Fr",
+      "Sa",
+      "So"
+     ]
+    }
+   },
+   {
+    "nr": 70,
+    "motiv": "nachtermin",
+    "h": "Die meisten Fragen kommen <v>nach dem Termin.</v>",
+    "idee": "Handy-Mitteilungen am Abend nach dem Termin, Fragen des Kunden als Notizen/Gedankenblasen („Wie war das mit dem Riester?“, „Was, wenn ich mal weniger einzahle?“), darunter eine Mail von dir „Unser Gespräch von heute, kurz zusammengefasst“",
+    "li": "Dein Termin war gut. Der Kunde hat genickt, alles verstanden und will sich das überlegen.\n\nZu Hause kommen die Fragen. Wie war das mit dem Riester-Vertrag? Was passiert, wenn ich mal weniger einzahle? Wer beantwortet sie ihm jetzt?\n\nHört er dann nichts von dir, bleibt das Thema liegen. Aus Überlegen wird Vergessen.\n\nSchicke ihm noch am selben Tag eine kurze Mail. Drei Sätze zum Ergebnis, die Antwort auf die Frage, die er sicher noch hat, und ein Link für das nächste Gespräch.\n\nDamit ist die Entscheidung nur noch einen Klick entfernt.",
+    "fb": "Nach dem Termin kommen zu Hause die Fragen.\n\nSchicke noch am selben Tag eine kurze Mail mit dem Ergebnis und einem Link für das nächste Gespräch.",
+    "ko": "Aus Überlegen wird schnell Vergessen, eine Mail am selben Tag hilft.",
+    "daten": {
+     "fragen": [
+      "Wie war das mit dem Riester?",
+      "Was, wenn ich mal weniger einzahle?"
+     ],
+     "mail": "Unser Gespräch von heute, kurz zusammengefasst"
+    }
+   }
+  ]
+ }
+}
